@@ -6,24 +6,114 @@
     "logo": "/images/logo/eredivisie.png"
   },
   "teams": [
-    { "id": "ado",       "name": "ADO Den Haag",    "city": "Den Haag",   "crest": "/images/crest/ado.png" },
-    { "id": "ajax",      "name": "Ajax",            "city": "Amsterdam",  "crest": "/images/crest/ajax.png" },
-    { "id": "az",        "name": "AZ",              "city": "Alkmaar",    "crest": "/images/crest/az.png" },
-    { "id": "excelsior", "name": "Excelsior",       "city": "Rotterdam",  "crest": "/images/crest/excelsior.png" },
-    { "id": "groningen", "name": "FC Groningen",    "city": "Groningen",  "crest": "/images/crest/groningen.png" },
-    { "id": "twente",    "name": "FC Twente",       "city": "Enschede",   "crest": "/images/crest/twente.png" },
-    { "id": "utrecht",   "name": "FC Utrecht",      "city": "Utrecht",    "crest": "/images/crest/utrecht.png" },
-    { "id": "feyenoord", "name": "Feyenoord",       "city": "Rotterdam",  "crest": "/images/crest/feyenoord.png" },
-    { "id": "fortuna",   "name": "Fortuna Sittard", "city": "Sittard",    "crest": "/images/crest/fortuna.png" },
-    { "id": "goahead",   "name": "Go Ahead Eagles", "city": "Deventer",   "crest": "/images/crest/goahead.png" },
-    { "id": "nec",       "name": "NEC Nijmegen",    "city": "Nijmegen",   "crest": "/images/crest/nec.png" },
-    { "id": "pec",       "name": "PEC Zwolle",      "city": "Zwolle",     "crest": "/images/crest/pec.png" },
-    { "id": "psv",       "name": "PSV",             "city": "Eindhoven",  "crest": "/images/crest/psv.png" },
-    { "id": "cambuur",   "name": "SC Cambuur",      "city": "Leeuwarden", "crest": "/images/crest/cambuur.png" },
-    { "id": "heerenveen","name": "SC Heerenveen",   "city": "Heerenveen", "crest": "/images/crest/heerenveen.png" },
-    { "id": "sparta",    "name": "Sparta Rotterdam", "city": "Rotterdam", "crest": "/images/crest/sparta.png" },
-    { "id": "telstar",    "name": "Telstar",         "city": "Velsen",     "crest": "/images/crest/telstar.png" },
-    { "id": "willem2",   "name": "Willem II",       "city": "Tilburg",    "crest": "/images/crest/willem-ii.png" }
+    {
+      "id": "ado",
+      "name": "ADO Den Haag",
+      "city": "Den Haag",
+      "crest": "/images/crest/ado.png"
+    },
+    {
+      "id": "ajax",
+      "name": "Ajax",
+      "city": "Amsterdam",
+      "crest": "/images/crest/ajax.png"
+    },
+    {
+      "id": "az",
+      "name": "AZ",
+      "city": "Alkmaar",
+      "crest": "/images/crest/az.png"
+    },
+    {
+      "id": "excelsior",
+      "name": "Excelsior",
+      "city": "Rotterdam",
+      "crest": "/images/crest/excelsior.png"
+    },
+    {
+      "id": "groningen",
+      "name": "FC Groningen",
+      "city": "Groningen",
+      "crest": "/images/crest/groningen.png"
+    },
+    {
+      "id": "twente",
+      "name": "FC Twente",
+      "city": "Enschede",
+      "crest": "/images/crest/twente.png"
+    },
+    {
+      "id": "utrecht",
+      "name": "FC Utrecht",
+      "city": "Utrecht",
+      "crest": "/images/crest/utrecht.png"
+    },
+    {
+      "id": "feyenoord",
+      "name": "Feyenoord",
+      "city": "Rotterdam",
+      "crest": "/images/crest/feyenoord.png"
+    },
+    {
+      "id": "fortuna",
+      "name": "Fortuna Sittard",
+      "city": "Sittard",
+      "crest": "/images/crest/fortuna.png"
+    },
+    {
+      "id": "goahead",
+      "name": "Go Ahead Eagles",
+      "city": "Deventer",
+      "crest": "/images/crest/goahead.png"
+    },
+    {
+      "id": "nec",
+      "name": "NEC Nijmegen",
+      "city": "Nijmegen",
+      "crest": "/images/crest/nec.png"
+    },
+    {
+      "id": "pec",
+      "name": "PEC Zwolle",
+      "city": "Zwolle",
+      "crest": "/images/crest/pec.png"
+    },
+    {
+      "id": "psv",
+      "name": "PSV",
+      "city": "Eindhoven",
+      "crest": "/images/crest/psv.png"
+    },
+    {
+      "id": "cambuur",
+      "name": "SC Cambuur",
+      "city": "Leeuwarden",
+      "crest": "/images/crest/cambuur.png"
+    },
+    {
+      "id": "heerenveen",
+      "name": "SC Heerenveen",
+      "city": "Heerenveen",
+      "crest": "/images/crest/heerenveen.png"
+    },
+    {
+      "id": "sparta",
+      "name": "Sparta Rotterdam",
+      "city": "Rotterdam",
+      "crest": "/images/crest/sparta.png"
+    },
+    {
+      "id": "telstar",
+      "name": "Telstar",
+      "city": "Velsen",
+      "crest": "/images/crest/telstar.png"
+    },
+    {
+      "id": "willem2",
+      "name": "Willem II",
+      "city": "Tilburg",
+      "crest": "/images/crest/willem-ii.png"
+    }
   ],
   "fixtures": [
     {
@@ -161,13 +251,6 @@
     },
     {
       "date": "2026-08-22T18:45:00",
-      "homeTeam": "nec",
-      "awayTeam": "excelsior",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Goffertstadion"
-    },
-    {
-      "date": "2026-08-22T20:00:00",
       "homeTeam": "sparta",
       "awayTeam": "utrecht",
       "competition": "Vriendenloterij Eredivisie",
@@ -328,6 +411,20 @@
       "venue": "Cars Jeans Stadion"
     },
     {
+      "date": "2026-09-08T18:45:00",
+      "homeTeam": "nec",
+      "awayTeam": "excelsior",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Goffertstadion"
+    },
+    {
+      "date": "2026-09-09T18:45:00",
+      "homeTeam": "twente",
+      "awayTeam": "telstar",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "De Grolsch Veste"
+    },
+    {
       "date": "2026-09-11T20:00:00",
       "homeTeam": "az",
       "awayTeam": "willem2",
@@ -391,11 +488,18 @@
       "venue": "MAC3PARK Stadion"
     },
     {
-      "date": "2026-09-18T20:00:00",
-      "homeTeam": "sparta",
-      "awayTeam": "heerenveen",
+      "date": "2026-09-15T20:00:00",
+      "homeTeam": "ajax",
+      "awayTeam": "willem2",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Het Kasteel"
+      "venue": "Johan Cruijff ArenA"
+    },
+    {
+      "date": "2026-09-18T20:00:00",
+      "homeTeam": "groningen",
+      "awayTeam": "pec",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Euroborg"
     },
     {
       "date": "2026-09-19T16:30:00",
@@ -406,10 +510,10 @@
     },
     {
       "date": "2026-09-19T18:45:00",
-      "homeTeam": "groningen",
-      "awayTeam": "pec",
+      "homeTeam": "sparta",
+      "awayTeam": "heerenveen",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Euroborg"
+      "venue": "Het Kasteel"
     },
     {
       "date": "2026-09-19T20:00:00",
@@ -721,10 +825,10 @@
     },
     {
       "date": "2026-11-07T18:45:00",
-      "homeTeam": "excelsior",
-      "awayTeam": "goahead",
+      "homeTeam": "ado",
+      "awayTeam": "sparta",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Van Donge en De Roo Stadion"
+      "venue": "Cars Jeans Stadion"
     },
     {
       "date": "2026-11-07T20:00:00",
@@ -735,10 +839,10 @@
     },
     {
       "date": "2026-11-07T21:00:00",
-      "homeTeam": "ado",
-      "awayTeam": "sparta",
+      "homeTeam": "excelsior",
+      "awayTeam": "goahead",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Cars Jeans Stadion"
+      "venue": "Van Donge en De Roo Stadion"
     },
     {
       "date": "2026-11-08T12:15:00",
@@ -1273,63 +1377,63 @@
       "venue": "Het Kasteel"
     },
     {
-      "date": "2027-01-29T14:30:00",
+      "date": "2027-01-30T14:30:00",
       "homeTeam": "ado",
       "awayTeam": "goahead",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Cars Jeans Stadion"
     },
     {
-      "date": "2027-01-29T14:30:00",
+      "date": "2027-01-30T14:30:00",
       "homeTeam": "az",
       "awayTeam": "feyenoord",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "AFAS Stadion"
     },
     {
-      "date": "2027-01-29T14:30:00",
+      "date": "2027-01-30T14:30:00",
       "homeTeam": "groningen",
       "awayTeam": "nec",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Euroborg"
     },
     {
-      "date": "2027-01-29T14:30:00",
+      "date": "2027-01-30T14:30:00",
       "homeTeam": "twente",
       "awayTeam": "cambuur",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "De Grolsch Veste"
     },
     {
-      "date": "2027-01-29T14:30:00",
+      "date": "2027-01-30T14:30:00",
       "homeTeam": "utrecht",
       "awayTeam": "excelsior",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Galgenwaard"
     },
     {
-      "date": "2027-01-29T14:30:00",
+      "date": "2027-01-30T14:30:00",
       "homeTeam": "pec",
       "awayTeam": "fortuna",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "MAC3PARK Stadion"
     },
     {
-      "date": "2027-01-29T14:30:00",
+      "date": "2027-01-30T14:30:00",
       "homeTeam": "heerenveen",
       "awayTeam": "ajax",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Abe Lenstra Stadion"
     },
     {
-      "date": "2027-01-29T14:30:00",
+      "date": "2027-01-30T14:30:00",
       "homeTeam": "sparta",
       "awayTeam": "telstar",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Het Kasteel"
     },
     {
-      "date": "2027-01-29T14:30:00",
+      "date": "2027-01-30T14:30:00",
       "homeTeam": "willem2",
       "awayTeam": "psv",
       "competition": "Vriendenloterij Eredivisie",
