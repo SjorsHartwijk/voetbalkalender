@@ -607,6 +607,8 @@
     font-family: 'DM Sans', sans-serif;
     font-size: 14px;
     font-weight: 600;
+    text-align: center;
+    text-decoration: none;
     transition: all .22s cubic-bezier(.34,1.56,.64,1);
   }
 

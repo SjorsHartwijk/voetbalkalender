@@ -1,0 +1,25 @@
+{
+  "timezone": "Europe/Amsterdam",
+  "competitions": [
+    {
+      "file": "eredivisie.json",
+      "source": "football-data",
+      "code": "DED",
+      "aliases": {}
+    },
+    {
+      "file": "kkd.json",
+      "source": null,
+      "leagueNames": ["Eerste Divisie", "Keuken Kampioen Divisie"],
+      "leagueId": null,
+      "aliases": {}
+    },
+    {
+      "file": "vrouwen.json",
+      "source": null,
+      "leagueNames": ["Eredivisie Women", "Vrouwen Eredivisie", "Eredivisie Vrouwen"],
+      "leagueId": null,
+      "aliases": {}
+    }
+  ]
+}

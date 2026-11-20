@@ -119,10 +119,13 @@
 			<button class="show-more-btn" id="show-more-btn" style="display:none"></button>
 
 			<div class="dl-row">
-				<button class="btn-dl btn-primary" id="btn-google">Download</button>
+				<a class="btn-dl btn-primary" id="btn-google" target="_blank" rel="noopener">Abonneer in Google Agenda</a>
+				<a class="btn-dl btn-secondary" id="btn-apple">Abonneer in Apple Agenda</a>
+				<a class="btn-dl btn-secondary" id="btn-outlook" target="_blank" rel="noopener">Abonneer in Outlook</a>
+				<a class="btn-dl btn-secondary" id="btn-download">Download .ics</a>
 			</div>
-			<p class="hint">Het .ics bestand werkt met Google Calendar, Apple Kalender, Outlook en elke andere
-				agenda-app</p>
+			<p class="hint">Met een abonnement komen gewijzigde speeldata en aftraptijden vanzelf in je agenda.
+				Een gedownload .ics-bestand is een eenmalige kopie die niet meer bijwerkt.</p>
 			<p class="disclaimer">Voetbalkalender is met grote zorg samengesteld. Houd er rekening mee dat plotselinge
 				wijzigingen in speeldata en tijdstippen altijd mogelijk zijn. Raadpleeg de officiële kanalen van jouw
 				club voor de meest up-to-date informatie.</p>
@@ -226,6 +229,7 @@
 					awayId: f.awayTeam,
 					competition: f.competition,
 					venue: f.venue || '',
+					timeTbd: !!f.timeTbd,
 					isHome: f.homeTeam === id,
 				}))
 				.sort((a, b) => new Date(a.date) - new Date(b.date));
@@ -302,7 +306,7 @@
 
 			$('match-list').innerHTML = visible.map(m => `
     <div class="match-row">
-      <div class="match-date">${fmt(m.date)} <span style="opacity:.5">${fmtTime(m.date)}</span></div>
+      <div class="match-date">${fmt(m.date)} <span style="opacity:.5">${m.timeTbd ? 'tijd nnb' : fmtTime(m.date)}</span></div>
       <div class="match-teams">
         <span class="home ${m.isHome ? 'is-home-club' : ''}">${m.home}</span>
         <span class="vs">vs</span>
@@ -347,6 +351,7 @@
 		}
 
 		function updateSelStat() {
+			updateCalendarLinks();
 			const n = filteredMatches().length;
 			$('sel-count').textContent = n;
 			$('sel-count-lbl').textContent = ST.filter === 'home' ? 'Thuiswedstrijden' : 'Wedstrijden';
@@ -478,8 +483,16 @@
 					`UID:${uid}`,
 					`DTSTAMP:${nowStamp}`,
 
-					`DTSTART;TZID=Europe/Amsterdam:${toICSLocal(start)}`,
-					`DTEND;TZID=Europe/Amsterdam:${toICSLocal(end)}`,
+					// aftraptijd nog niet bekend: hele-dag-afspraak in plaats van 00:00
+					...(m.timeTbd
+						? [
+							`DTSTART;VALUE=DATE:${toICSLocal(start).slice(0, 8)}`,
+							`DTEND;VALUE=DATE:${toICSLocal(new Date(start.getTime() + 86400000)).slice(0, 8)}`,
+						]
+						: [
+							`DTSTART;TZID=Europe/Amsterdam:${toICSLocal(start)}`,
+							`DTEND;TZID=Europe/Amsterdam:${toICSLocal(end)}`,
+						]),
 
 					`SUMMARY:${escapeICS(`${m.home} - ${m.away}`)}`,
 
@@ -512,19 +525,26 @@
 			return lines.join('\r\n');
 		}
 
-		function doDownload() {
-
+		// Links naar de agenda-feed (/api/calendar). Abonneren = agenda-app haalt
+		// wijzigingen zelf op; downloaden = eenmalige kopie.
+		function updateCalendarLinks() {
 			if (!ST.club) return;
 
-			const url =
-				`/api/calendar?` +
+			const query =
 				`comp=${encodeURIComponent(ST.comp)}` +
 				`&club=${encodeURIComponent(ST.club.id)}` +
 				`&filter=${encodeURIComponent(ST.filter)}`;
 
-			window.location.href = url;
+			const feed = `${location.origin}/api/calendar?${query}`;
+			const webcal = feed.replace(/^https?:/, 'webcal:');
+			const name = `${ST.club.name} ${ST.filter === 'home' ? 'Thuiswedstrijden' : 'Speelschema'}`;
+
+			$('btn-google').href = `https://calendar.google.com/calendar/render?cid=${encodeURIComponent(webcal)}`;
+			$('btn-apple').href = webcal;
+			$('btn-outlook').href =
+				`https://outlook.live.com/calendar/0/addfromweb?url=${encodeURIComponent(feed)}&name=${encodeURIComponent(name)}`;
+			$('btn-download').href = `/api/calendar?${query}&dl=1`;
 		}
-		$('btn-google').addEventListener('click', doDownload);
 
 		// ─────────────────────────────────────────────────────────
 		// COMPETITION TABS

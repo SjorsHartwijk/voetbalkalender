@@ -38,7 +38,10 @@ function escapeICS(text = "") {
     .replace(/\r?\n/g, "\\n");
 }
 
-function buildICS(matches, clubName) {
+
+const COMPETITIONS = ["eredivisie", "kkd", "vrouwen"];
+
+function buildICS(matches, calendarName) {
 
   const nowStamp = toICSUTC(new Date());
 
@@ -48,21 +51,35 @@ function buildICS(matches, clubName) {
     "PRODID:-//Voetbalkalender//NL",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
-    `X-WR-CALNAME:${escapeICS(clubName)}`,
-    "X-WR-TIMEZONE:Europe/Amsterdam"
+    `X-WR-CALNAME:${escapeICS(calendarName)}`,
+    "X-WR-TIMEZONE:Europe/Amsterdam",
+    // Vraag agenda-apps om een abonnement regelmatig te verversen.
+    "REFRESH-INTERVAL;VALUE=DURATION:PT6H",
+    "X-PUBLISHED-TTL:PT6H"
   ];
 
-  matches.forEach((m, i) => {
+  matches.forEach(m => {
 
     const start = new Date(m.date);
     const end = new Date(start.getTime() + 7200000);
 
+    // Aftraptijd nog niet bekend: hele-dag-afspraak in plaats van 00:00.
+    const day = toICSLocal(start).slice(0, 8);
+    const nextDay = toICSLocal(new Date(start.getTime() + 86400000)).slice(0, 8);
+    const when = m.timeTbd
+      ? [`DTSTART;VALUE=DATE:${day}`, `DTEND;VALUE=DATE:${nextDay}`]
+      : [
+          `DTSTART;TZID=Europe/Amsterdam:${toICSLocal(start)}`,
+          `DTEND;TZID=Europe/Amsterdam:${toICSLocal(end)}`
+        ];
+
     lines.push(
       "BEGIN:VEVENT",
-      `UID:${clubName}-${start.getTime()}-${i}@voetbalkalender.nl`,
+      // UID hangt niet af van de datum: bij een verzette wedstrijd verschuift
+      // de bestaande afspraak in plaats van dat er een dubbele bijkomt.
+      `UID:${m.uid}@voetbalkalender.nl`,
       `DTSTAMP:${nowStamp}`,
-      `DTSTART;TZID=Europe/Amsterdam:${toICSLocal(start)}`,
-      `DTEND;TZID=Europe/Amsterdam:${toICSLocal(end)}`,
+      ...when,
       `SUMMARY:${escapeICS(`${m.home} - ${m.away}`)}`,
       `DESCRIPTION:${escapeICS(m.competition)}`
     );
@@ -84,19 +101,22 @@ export default async function handler(req, res) {
   const {
     comp,
     club,
-    filter = "all"
+    filter = "all",
+    dl
   } = req.query;
 
   if (!comp || !club) {
     return res.status(400).send("Missing parameters");
   }
 
-  const jsonPath = path.join(
-    process.cwd(),
-    `${comp}.json`
-  );
+  if (!COMPETITIONS.includes(comp)) {
+    return res.status(404).send("Competition not found");
+  }
 
-  const raw = fs.readFileSync(jsonPath, "utf8");
+  const raw = fs.readFileSync(
+    path.join(process.cwd(), `${comp}.json`),
+    "utf8"
+  );
   const data = JSON.parse(raw);
 
   const team = data.teams.find(
@@ -107,46 +127,45 @@ export default async function handler(req, res) {
     return res.status(404).send("Club not found");
   }
 
-  let matches = data.fixtures
-    .filter(
-      f =>
-        f.homeTeam === club ||
-        f.awayTeam === club
-    );
+  const teamName = id =>
+    data.teams.find(t => t.id === id)?.name || id;
 
-  if (filter === "home") {
-    matches = matches.filter(
-      f => f.homeTeam === club
-    );
-  }
+  // Wedstrijden tussen dezelfde twee clubs (thuis) nummeren voor een stabiele UID.
+  const seen = {};
 
-  matches = matches.map(f => ({
-    date: f.date,
-    home:
-      data.teams.find(
-        t => t.id === f.homeTeam
-      )?.name,
-    away:
-      data.teams.find(
-        t => t.id === f.awayTeam
-      )?.name,
-    competition: f.competition,
-    venue: f.venue || ""
-  }));
+  const matches = data.fixtures
+    .filter(f => f.homeTeam === club || f.awayTeam === club)
+    .map(f => {
+      const pair = `${f.homeTeam}-${f.awayTeam}`;
+      seen[pair] = (seen[pair] || 0) + 1;
+      return {
+        uid: `${comp}-${data.competition.season.replace("/", "")}-${pair}-${seen[pair]}`,
+        date: f.date,
+        home: teamName(f.homeTeam),
+        away: teamName(f.awayTeam),
+        competition: f.competition,
+        venue: f.venue || "",
+        timeTbd: !!f.timeTbd,
+        isHome: f.homeTeam === club
+      };
+    })
+    .filter(m => filter !== "home" || m.isHome);
 
-  const ics = buildICS(
-    matches,
-    team.name
-  );
+  const calendarName = filter === "home"
+    ? `${team.name} Thuiswedstrijden`
+    : `${team.name} Speelschema`;
 
-  res.setHeader(
-    "Content-Type",
-    "text/calendar; charset=utf-8"
-  );
+  const ics = buildICS(matches, calendarName);
 
+  res.setHeader("Content-Type", "text/calendar; charset=utf-8");
+
+  // Agenda-apps halen dit regelmatig op; Vercel's CDN vangt herhaalde verzoeken een uur af.
+  res.setHeader("Cache-Control", "public, s-maxage=3600, stale-while-revalidate=86400");
+
+  // ?dl=1 → als bestand downloaden; anders inline (voor abonnementen).
   res.setHeader(
     "Content-Disposition",
-    `attachment; filename="${team.name}.ics"`
+    `${dl ? "attachment" : "inline"}; filename="${calendarName.replace(/[^\w .-]/g, "")}.ics"`
   );
 
   return res.status(200).send(ics);
