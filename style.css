@@ -64,6 +64,18 @@
   }
   h2 { font-size: clamp(36px, 6vw, 48px); }
 
+  /* logo (ball and agenda bars) before the name: as tall as the capitals (Bebas Neue's cap height is .7em)
+     and standing on the text's baseline, so its top and bottom line up with the letters'.
+     On a narrow screen the name wraps under it. */
+  .brand {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .12em .2em;
+  }
+  .brand .vk-logo { height: .7em; width: auto; flex: none; }
+  .brand span { color: #fff; }   /* the name stays white; h1 span is the green line of the slogan */
+
   h1 span, h2 span {
     color: var(--green);
     display: block;
