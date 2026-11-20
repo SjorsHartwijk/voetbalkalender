@@ -321,17 +321,17 @@
     },
     {
       "date": "2026-08-30T14:30:00",
-      "homeTeam": "willem2",
-      "awayTeam": "heerenveen",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Koning Willem II Stadion"
-    },
-    {
-      "date": "2026-08-30T14:30:00",
       "homeTeam": "feyenoord",
       "awayTeam": "ado",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Feyenoord Stadion"
+    },
+    {
+      "date": "2026-08-30T14:30:00",
+      "homeTeam": "willem2",
+      "awayTeam": "heerenveen",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Koning Willem II Stadion"
     },
     {
       "date": "2026-08-30T16:45:00",
@@ -360,13 +360,6 @@
       "awayTeam": "feyenoord",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Goffertstadion"
-    },
-    {
-      "date": "2026-09-05T18:45:00",
-      "homeTeam": "utrecht",
-      "awayTeam": "goahead",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Galgenwaard"
     },
     {
       "date": "2026-09-05T20:00:00",
@@ -409,6 +402,13 @@
       "awayTeam": "fortuna",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Cars Jeans Stadion"
+    },
+    {
+      "date": "2026-09-08T14:00:00",
+      "homeTeam": "utrecht",
+      "awayTeam": "goahead",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Galgenwaard"
     },
     {
       "date": "2026-09-08T18:45:00",
@@ -454,10 +454,10 @@
     },
     {
       "date": "2026-09-12T21:00:00",
-      "homeTeam": "heerenveen",
-      "awayTeam": "telstar",
+      "homeTeam": "cambuur",
+      "awayTeam": "nec",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Abe Lenstra Stadion"
+      "venue": "Cambuur Stadion"
     },
     {
       "date": "2026-09-13T12:15:00",
@@ -468,17 +468,10 @@
     },
     {
       "date": "2026-09-13T14:30:00",
-      "homeTeam": "psv",
-      "awayTeam": "sparta",
+      "homeTeam": "heerenveen",
+      "awayTeam": "telstar",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Philips Stadion"
-    },
-    {
-      "date": "2026-09-13T14:30:00",
-      "homeTeam": "cambuur",
-      "awayTeam": "nec",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Cambuur Stadion"
+      "venue": "Abe Lenstra Stadion"
     },
     {
       "date": "2026-09-13T16:45:00",
@@ -486,6 +479,13 @@
       "awayTeam": "feyenoord",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "MAC3PARK Stadion"
+    },
+    {
+      "date": "2026-09-13T20:00:00",
+      "homeTeam": "psv",
+      "awayTeam": "sparta",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Philips Stadion"
     },
     {
       "date": "2026-09-15T20:00:00",
@@ -545,24 +545,31 @@
     },
     {
       "date": "2026-09-20T14:30:00",
-      "homeTeam": "nec",
-      "awayTeam": "goahead",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Goffertstadion"
-    },
-    {
-      "date": "2026-09-20T16:45:00",
       "homeTeam": "twente",
       "awayTeam": "psv",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "De Grolsch Veste"
     },
     {
-      "date": "2026-10-10T16:30:00",
+      "date": "2026-09-20T16:45:00",
+      "homeTeam": "nec",
+      "awayTeam": "goahead",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Goffertstadion"
+    },
+    {
+      "date": "2026-10-09T20:00:00",
       "homeTeam": "psv",
       "awayTeam": "heerenveen",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Philips Stadion"
+    },
+    {
+      "date": "2026-10-10T16:30:00",
+      "homeTeam": "goahead",
+      "awayTeam": "sparta",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "De Adelaarshorst"
     },
     {
       "date": "2026-10-10T18:45:00",
@@ -572,11 +579,11 @@
       "venue": "Feyenoord Stadion"
     },
     {
-      "date": "2026-10-10T18:45:00",
-      "homeTeam": "goahead",
-      "awayTeam": "sparta",
+      "date": "2026-10-10T20:00:00",
+      "homeTeam": "fortuna",
+      "awayTeam": "twente",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Adelaarshorst"
+      "venue": "Fortuna Sittard Stadion"
     },
     {
       "date": "2026-10-10T21:00:00",
@@ -584,13 +591,6 @@
       "awayTeam": "nec",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Johan Cruijff ArenA"
-    },
-    {
-      "date": "2026-10-10T21:00:00",
-      "homeTeam": "fortuna",
-      "awayTeam": "twente",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Fortuna Sittard Stadion"
     },
     {
       "date": "2026-10-11T12:15:00",
@@ -635,13 +635,6 @@
       "venue": "Cars Jeans Stadion"
     },
     {
-      "date": "2026-10-17T18:45:00",
-      "homeTeam": "nec",
-      "awayTeam": "fortuna",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Goffertstadion"
-    },
-    {
       "date": "2026-10-17T20:00:00",
       "homeTeam": "telstar",
       "awayTeam": "feyenoord",
@@ -664,13 +657,6 @@
     },
     {
       "date": "2026-10-18T14:30:00",
-      "homeTeam": "twente",
-      "awayTeam": "utrecht",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Grolsch Veste"
-    },
-    {
-      "date": "2026-10-18T14:30:00",
       "homeTeam": "cambuur",
       "awayTeam": "az",
       "competition": "Vriendenloterij Eredivisie",
@@ -682,6 +668,20 @@
       "awayTeam": "ajax",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Euroborg"
+    },
+    {
+      "date": "2026-10-18T20:00:00",
+      "homeTeam": "nec",
+      "awayTeam": "fortuna",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Goffertstadion"
+    },
+    {
+      "date": "2026-10-18T20:00:00",
+      "homeTeam": "twente",
+      "awayTeam": "utrecht",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "De Grolsch Veste"
     },
     {
       "date": "2026-10-23T20:00:00",
@@ -755,17 +755,17 @@
     },
     {
       "date": "2026-10-31T18:45:00",
-      "homeTeam": "psv",
-      "awayTeam": "willem2",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Philips Stadion"
-    },
-    {
-      "date": "2026-10-31T18:45:00",
       "homeTeam": "heerenveen",
       "awayTeam": "nec",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Abe Lenstra Stadion"
+    },
+    {
+      "date": "2026-10-31T18:45:00",
+      "homeTeam": "psv",
+      "awayTeam": "willem2",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Philips Stadion"
     },
     {
       "date": "2026-10-31T21:00:00",
@@ -831,13 +831,6 @@
       "venue": "Cars Jeans Stadion"
     },
     {
-      "date": "2026-11-07T20:00:00",
-      "homeTeam": "cambuur",
-      "awayTeam": "psv",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Cambuur Stadion"
-    },
-    {
       "date": "2026-11-07T21:00:00",
       "homeTeam": "excelsior",
       "awayTeam": "goahead",
@@ -859,13 +852,6 @@
       "venue": "De Grolsch Veste"
     },
     {
-      "date": "2026-11-08T14:30:00",
-      "homeTeam": "utrecht",
-      "awayTeam": "nec",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Galgenwaard"
-    },
-    {
       "date": "2026-11-08T16:45:00",
       "homeTeam": "az",
       "awayTeam": "groningen",
@@ -873,319 +859,326 @@
       "venue": "AFAS Stadion"
     },
     {
-      "date": "2026-11-21T14:30:00",
-      "homeTeam": "ajax",
-      "awayTeam": "ado",
+      "date": "2026-11-08T16:45:00",
+      "homeTeam": "cambuur",
+      "awayTeam": "psv",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Johan Cruijff ArenA"
+      "venue": "Cambuur Stadion"
     },
     {
-      "date": "2026-11-21T14:30:00",
-      "homeTeam": "groningen",
-      "awayTeam": "heerenveen",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Euroborg"
-    },
-    {
-      "date": "2026-11-21T14:30:00",
-      "homeTeam": "twente",
-      "awayTeam": "willem2",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Grolsch Veste"
-    },
-    {
-      "date": "2026-11-21T14:30:00",
+      "date": "2026-11-08T20:00:00",
       "homeTeam": "utrecht",
-      "awayTeam": "cambuur",
+      "awayTeam": "nec",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Galgenwaard"
     },
     {
-      "date": "2026-11-21T14:30:00",
-      "homeTeam": "feyenoord",
-      "awayTeam": "excelsior",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Feyenoord Stadion"
-    },
-    {
-      "date": "2026-11-21T14:30:00",
-      "homeTeam": "goahead",
-      "awayTeam": "fortuna",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Adelaarshorst"
-    },
-    {
-      "date": "2026-11-21T14:30:00",
+      "date": "2026-11-21T16:30:00",
       "homeTeam": "nec",
       "awayTeam": "psv",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Goffertstadion"
     },
     {
-      "date": "2026-11-21T14:30:00",
-      "homeTeam": "sparta",
-      "awayTeam": "az",
+      "date": "2026-11-21T18:45:00",
+      "homeTeam": "feyenoord",
+      "awayTeam": "excelsior",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Het Kasteel"
+      "venue": "Feyenoord Stadion"
     },
     {
-      "date": "2026-11-21T14:30:00",
+      "date": "2026-11-21T18:45:00",
+      "homeTeam": "utrecht",
+      "awayTeam": "cambuur",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Galgenwaard"
+    },
+    {
+      "date": "2026-11-21T21:00:00",
+      "homeTeam": "groningen",
+      "awayTeam": "heerenveen",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Euroborg"
+    },
+    {
+      "date": "2026-11-21T21:00:00",
       "homeTeam": "telstar",
       "awayTeam": "pec",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Rabobank IJmond Stadion"
     },
     {
-      "date": "2026-11-28T14:30:00",
-      "homeTeam": "ado",
-      "awayTeam": "utrecht",
+      "date": "2026-11-22T12:15:00",
+      "homeTeam": "twente",
+      "awayTeam": "willem2",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Cars Jeans Stadion"
+      "venue": "De Grolsch Veste"
     },
     {
-      "date": "2026-11-28T14:30:00",
-      "homeTeam": "excelsior",
-      "awayTeam": "telstar",
+      "date": "2026-11-22T14:30:00",
+      "homeTeam": "ajax",
+      "awayTeam": "ado",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Van Donge en De Roo Stadion"
+      "venue": "Johan Cruijff ArenA"
     },
     {
-      "date": "2026-11-28T14:30:00",
+      "date": "2026-11-22T14:30:00",
+      "homeTeam": "sparta",
+      "awayTeam": "az",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Het Kasteel"
+    },
+    {
+      "date": "2026-11-22T16:45:00",
+      "homeTeam": "goahead",
+      "awayTeam": "fortuna",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "De Adelaarshorst"
+    },
+    {
+      "date": "2026-11-27T20:00:00",
       "homeTeam": "groningen",
       "awayTeam": "willem2",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Euroborg"
     },
     {
-      "date": "2026-11-28T14:30:00",
-      "homeTeam": "feyenoord",
-      "awayTeam": "ajax",
+      "date": "2026-11-28T16:30:00",
+      "homeTeam": "excelsior",
+      "awayTeam": "telstar",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Feyenoord Stadion"
+      "venue": "Van Donge en De Roo Stadion"
     },
     {
-      "date": "2026-11-28T14:30:00",
-      "homeTeam": "fortuna",
-      "awayTeam": "heerenveen",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Fortuna Sittard Stadion"
-    },
-    {
-      "date": "2026-11-28T14:30:00",
-      "homeTeam": "nec",
-      "awayTeam": "twente",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Goffertstadion"
-    },
-    {
-      "date": "2026-11-28T14:30:00",
-      "homeTeam": "pec",
-      "awayTeam": "az",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "MAC3PARK Stadion"
-    },
-    {
-      "date": "2026-11-28T14:30:00",
+      "date": "2026-11-28T18:45:00",
       "homeTeam": "psv",
       "awayTeam": "goahead",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Philips Stadion"
     },
     {
-      "date": "2026-11-28T14:30:00",
+      "date": "2026-11-28T21:00:00",
       "homeTeam": "cambuur",
       "awayTeam": "sparta",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Cambuur Stadion"
     },
     {
-      "date": "2026-12-05T14:30:00",
+      "date": "2026-11-29T12:15:00",
       "homeTeam": "ado",
-      "awayTeam": "excelsior",
+      "awayTeam": "utrecht",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Cars Jeans Stadion"
     },
     {
-      "date": "2026-12-05T14:30:00",
-      "homeTeam": "ajax",
-      "awayTeam": "utrecht",
+      "date": "2026-11-29T14:30:00",
+      "homeTeam": "feyenoord",
+      "awayTeam": "ajax",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Johan Cruijff ArenA"
+      "venue": "Feyenoord Stadion"
     },
     {
-      "date": "2026-12-05T14:30:00",
+      "date": "2026-11-29T14:30:00",
+      "homeTeam": "fortuna",
+      "awayTeam": "heerenveen",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Fortuna Sittard Stadion"
+    },
+    {
+      "date": "2026-11-29T16:45:00",
+      "homeTeam": "pec",
+      "awayTeam": "az",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "MAC3PARK Stadion"
+    },
+    {
+      "date": "2026-11-29T20:00:00",
+      "homeTeam": "nec",
+      "awayTeam": "twente",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Goffertstadion"
+    },
+    {
+      "date": "2026-12-04T20:00:00",
+      "homeTeam": "telstar",
+      "awayTeam": "groningen",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Rabobank IJmond Stadion"
+    },
+    {
+      "date": "2026-12-05T16:30:00",
+      "homeTeam": "willem2",
+      "awayTeam": "feyenoord",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Koning Willem II Stadion"
+    },
+    {
+      "date": "2026-12-05T18:45:00",
+      "homeTeam": "sparta",
+      "awayTeam": "nec",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Het Kasteel"
+    },
+    {
+      "date": "2026-12-05T20:00:00",
       "homeTeam": "az",
       "awayTeam": "psv",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "AFAS Stadion"
     },
     {
-      "date": "2026-12-05T14:30:00",
+      "date": "2026-12-05T21:00:00",
       "homeTeam": "fortuna",
       "awayTeam": "pec",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Fortuna Sittard Stadion"
     },
     {
-      "date": "2026-12-05T14:30:00",
-      "homeTeam": "goahead",
-      "awayTeam": "twente",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Adelaarshorst"
-    },
-    {
-      "date": "2026-12-05T14:30:00",
+      "date": "2026-12-06T12:15:00",
       "homeTeam": "heerenveen",
       "awayTeam": "cambuur",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Abe Lenstra Stadion"
     },
     {
-      "date": "2026-12-05T14:30:00",
-      "homeTeam": "sparta",
-      "awayTeam": "nec",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Het Kasteel"
-    },
-    {
-      "date": "2026-12-05T14:30:00",
-      "homeTeam": "telstar",
-      "awayTeam": "groningen",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Rabobank IJmond Stadion"
-    },
-    {
-      "date": "2026-12-05T14:30:00",
-      "homeTeam": "willem2",
-      "awayTeam": "feyenoord",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Koning Willem II Stadion"
-    },
-    {
-      "date": "2026-12-12T14:30:00",
+      "date": "2026-12-06T14:30:00",
       "homeTeam": "ajax",
-      "awayTeam": "cambuur",
+      "awayTeam": "utrecht",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Johan Cruijff ArenA"
     },
     {
-      "date": "2026-12-12T14:30:00",
-      "homeTeam": "az",
-      "awayTeam": "nec",
+      "date": "2026-12-06T14:30:00",
+      "homeTeam": "goahead",
+      "awayTeam": "twente",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "AFAS Stadion"
+      "venue": "De Adelaarshorst"
     },
     {
-      "date": "2026-12-12T14:30:00",
-      "homeTeam": "groningen",
-      "awayTeam": "feyenoord",
+      "date": "2026-12-06T16:45:00",
+      "homeTeam": "ado",
+      "awayTeam": "excelsior",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Euroborg"
+      "venue": "Cars Jeans Stadion"
     },
     {
-      "date": "2026-12-12T14:30:00",
-      "homeTeam": "twente",
-      "awayTeam": "sparta",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Grolsch Veste"
-    },
-    {
-      "date": "2026-12-12T14:30:00",
+      "date": "2026-12-12T16:30:00",
       "homeTeam": "utrecht",
       "awayTeam": "fortuna",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Galgenwaard"
     },
     {
-      "date": "2026-12-12T14:30:00",
-      "homeTeam": "pec",
-      "awayTeam": "excelsior",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "MAC3PARK Stadion"
-    },
-    {
-      "date": "2026-12-12T14:30:00",
-      "homeTeam": "psv",
-      "awayTeam": "telstar",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Philips Stadion"
-    },
-    {
-      "date": "2026-12-12T14:30:00",
+      "date": "2026-12-12T18:45:00",
       "homeTeam": "heerenveen",
       "awayTeam": "goahead",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Abe Lenstra Stadion"
     },
     {
-      "date": "2026-12-12T14:30:00",
+      "date": "2026-12-12T21:00:00",
+      "homeTeam": "pec",
+      "awayTeam": "excelsior",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "MAC3PARK Stadion"
+    },
+    {
+      "date": "2026-12-13T12:15:00",
+      "homeTeam": "psv",
+      "awayTeam": "telstar",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Philips Stadion"
+    },
+    {
+      "date": "2026-12-13T14:30:00",
+      "homeTeam": "groningen",
+      "awayTeam": "feyenoord",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Euroborg"
+    },
+    {
+      "date": "2026-12-13T14:30:00",
       "homeTeam": "willem2",
       "awayTeam": "ado",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Koning Willem II Stadion"
     },
     {
-      "date": "2026-12-19T14:30:00",
+      "date": "2026-12-13T16:45:00",
+      "homeTeam": "az",
+      "awayTeam": "nec",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "AFAS Stadion"
+    },
+    {
+      "date": "2026-12-13T20:00:00",
+      "homeTeam": "ajax",
+      "awayTeam": "cambuur",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Johan Cruijff ArenA"
+    },
+    {
+      "date": "2026-12-18T20:00:00",
+      "homeTeam": "telstar",
+      "awayTeam": "willem2",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Rabobank IJmond Stadion"
+    },
+    {
+      "date": "2026-12-19T16:30:00",
       "homeTeam": "excelsior",
       "awayTeam": "az",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Van Donge en De Roo Stadion"
     },
     {
-      "date": "2026-12-19T14:30:00",
-      "homeTeam": "utrecht",
-      "awayTeam": "heerenveen",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Galgenwaard"
-    },
-    {
-      "date": "2026-12-19T14:30:00",
-      "homeTeam": "feyenoord",
-      "awayTeam": "twente",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Feyenoord Stadion"
-    },
-    {
-      "date": "2026-12-19T14:30:00",
+      "date": "2026-12-19T18:45:00",
       "homeTeam": "fortuna",
       "awayTeam": "sparta",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Fortuna Sittard Stadion"
     },
     {
-      "date": "2026-12-19T14:30:00",
-      "homeTeam": "goahead",
-      "awayTeam": "ajax",
+      "date": "2026-12-19T21:00:00",
+      "homeTeam": "utrecht",
+      "awayTeam": "heerenveen",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Adelaarshorst"
+      "venue": "Galgenwaard"
     },
     {
-      "date": "2026-12-19T14:30:00",
+      "date": "2026-12-20T12:15:00",
       "homeTeam": "nec",
       "awayTeam": "ado",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Goffertstadion"
     },
     {
-      "date": "2026-12-19T14:30:00",
-      "homeTeam": "psv",
-      "awayTeam": "pec",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Philips Stadion"
-    },
-    {
-      "date": "2026-12-19T14:30:00",
+      "date": "2026-12-20T14:30:00",
       "homeTeam": "cambuur",
       "awayTeam": "groningen",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Cambuur Stadion"
     },
     {
-      "date": "2026-12-19T14:30:00",
-      "homeTeam": "telstar",
-      "awayTeam": "willem2",
+      "date": "2026-12-20T14:30:00",
+      "homeTeam": "feyenoord",
+      "awayTeam": "twente",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Rabobank IJmond Stadion"
+      "venue": "Feyenoord Stadion"
+    },
+    {
+      "date": "2026-12-20T16:45:00",
+      "homeTeam": "goahead",
+      "awayTeam": "ajax",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "De Adelaarshorst"
+    },
+    {
+      "date": "2026-12-20T20:00:00",
+      "homeTeam": "psv",
+      "awayTeam": "pec",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Philips Stadion"
     },
     {
       "date": "2027-01-08T20:00:00",
@@ -1251,886 +1244,993 @@
       "venue": "Euroborg"
     },
     {
-      "date": "2027-01-16T14:30:00",
-      "homeTeam": "ado",
-      "awayTeam": "pec",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Cars Jeans Stadion"
-    },
-    {
-      "date": "2027-01-16T14:30:00",
-      "homeTeam": "ajax",
-      "awayTeam": "groningen",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Johan Cruijff ArenA"
-    },
-    {
-      "date": "2027-01-16T14:30:00",
-      "homeTeam": "excelsior",
-      "awayTeam": "feyenoord",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Van Donge en De Roo Stadion"
-    },
-    {
-      "date": "2027-01-16T14:30:00",
-      "homeTeam": "utrecht",
-      "awayTeam": "twente",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Galgenwaard"
-    },
-    {
-      "date": "2027-01-16T14:30:00",
-      "homeTeam": "fortuna",
-      "awayTeam": "psv",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Fortuna Sittard Stadion"
-    },
-    {
-      "date": "2027-01-16T14:30:00",
-      "homeTeam": "goahead",
-      "awayTeam": "az",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Adelaarshorst"
-    },
-    {
-      "date": "2027-01-16T14:30:00",
-      "homeTeam": "cambuur",
-      "awayTeam": "willem2",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Cambuur Stadion"
-    },
-    {
-      "date": "2027-01-16T14:30:00",
+      "date": "2027-01-15T20:00:00",
       "homeTeam": "heerenveen",
       "awayTeam": "sparta",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Abe Lenstra Stadion"
     },
     {
-      "date": "2027-01-16T14:30:00",
+      "date": "2027-01-16T16:30:00",
       "homeTeam": "telstar",
       "awayTeam": "nec",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Rabobank IJmond Stadion"
     },
     {
-      "date": "2027-01-23T14:30:00",
+      "date": "2027-01-16T18:45:00",
+      "homeTeam": "excelsior",
+      "awayTeam": "feyenoord",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Van Donge en De Roo Stadion"
+    },
+    {
+      "date": "2027-01-16T20:00:00",
+      "homeTeam": "ado",
+      "awayTeam": "pec",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Cars Jeans Stadion"
+    },
+    {
+      "date": "2027-01-16T21:00:00",
+      "homeTeam": "fortuna",
+      "awayTeam": "psv",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Fortuna Sittard Stadion"
+    },
+    {
+      "date": "2027-01-17T12:15:00",
+      "homeTeam": "utrecht",
+      "awayTeam": "twente",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Galgenwaard"
+    },
+    {
+      "date": "2027-01-17T14:30:00",
       "homeTeam": "ajax",
-      "awayTeam": "telstar",
+      "awayTeam": "groningen",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Johan Cruijff ArenA"
     },
     {
-      "date": "2027-01-23T14:30:00",
-      "homeTeam": "az",
-      "awayTeam": "utrecht",
+      "date": "2027-01-17T14:30:00",
+      "homeTeam": "goahead",
+      "awayTeam": "az",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "AFAS Stadion"
+      "venue": "De Adelaarshorst"
     },
     {
-      "date": "2027-01-23T14:30:00",
+      "date": "2027-01-17T16:45:00",
+      "homeTeam": "cambuur",
+      "awayTeam": "willem2",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Cambuur Stadion"
+    },
+    {
+      "date": "2027-01-22T20:00:00",
       "homeTeam": "excelsior",
       "awayTeam": "fortuna",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Van Donge en De Roo Stadion"
     },
     {
-      "date": "2027-01-23T14:30:00",
-      "homeTeam": "twente",
-      "awayTeam": "heerenveen",
+      "date": "2027-01-23T16:30:00",
+      "homeTeam": "ajax",
+      "awayTeam": "telstar",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Grolsch Veste"
+      "venue": "Johan Cruijff ArenA"
     },
     {
-      "date": "2027-01-23T14:30:00",
+      "date": "2027-01-23T18:45:00",
       "homeTeam": "feyenoord",
       "awayTeam": "pec",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Feyenoord Stadion"
     },
     {
-      "date": "2027-01-23T14:30:00",
+      "date": "2027-01-23T20:00:00",
+      "homeTeam": "twente",
+      "awayTeam": "heerenveen",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "De Grolsch Veste"
+    },
+    {
+      "date": "2027-01-23T21:00:00",
+      "homeTeam": "psv",
+      "awayTeam": "ado",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Philips Stadion"
+    },
+    {
+      "date": "2027-01-24T12:15:00",
       "homeTeam": "goahead",
       "awayTeam": "cambuur",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "De Adelaarshorst"
     },
     {
-      "date": "2027-01-23T14:30:00",
+      "date": "2027-01-24T14:30:00",
       "homeTeam": "nec",
       "awayTeam": "willem2",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Goffertstadion"
     },
     {
-      "date": "2027-01-23T14:30:00",
-      "homeTeam": "psv",
-      "awayTeam": "ado",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Philips Stadion"
-    },
-    {
-      "date": "2027-01-23T14:30:00",
+      "date": "2027-01-24T14:30:00",
       "homeTeam": "sparta",
       "awayTeam": "groningen",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Het Kasteel"
     },
     {
-      "date": "2027-01-30T14:30:00",
-      "homeTeam": "ado",
-      "awayTeam": "goahead",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Cars Jeans Stadion"
-    },
-    {
-      "date": "2027-01-30T14:30:00",
+      "date": "2027-01-24T16:45:00",
       "homeTeam": "az",
-      "awayTeam": "feyenoord",
+      "awayTeam": "utrecht",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "AFAS Stadion"
     },
     {
-      "date": "2027-01-30T14:30:00",
-      "homeTeam": "groningen",
-      "awayTeam": "nec",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Euroborg"
-    },
-    {
-      "date": "2027-01-30T14:30:00",
-      "homeTeam": "twente",
-      "awayTeam": "cambuur",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Grolsch Veste"
-    },
-    {
-      "date": "2027-01-30T14:30:00",
+      "date": "2027-01-29T20:00:00",
       "homeTeam": "utrecht",
       "awayTeam": "excelsior",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Galgenwaard"
     },
     {
-      "date": "2027-01-30T14:30:00",
-      "homeTeam": "pec",
-      "awayTeam": "fortuna",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "MAC3PARK Stadion"
-    },
-    {
-      "date": "2027-01-30T14:30:00",
-      "homeTeam": "heerenveen",
-      "awayTeam": "ajax",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Abe Lenstra Stadion"
-    },
-    {
-      "date": "2027-01-30T14:30:00",
+      "date": "2027-01-30T16:30:00",
       "homeTeam": "sparta",
       "awayTeam": "telstar",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Het Kasteel"
     },
     {
-      "date": "2027-01-30T14:30:00",
+      "date": "2027-01-30T18:45:00",
+      "homeTeam": "ado",
+      "awayTeam": "goahead",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Cars Jeans Stadion"
+    },
+    {
+      "date": "2027-01-30T20:00:00",
       "homeTeam": "willem2",
       "awayTeam": "psv",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Koning Willem II Stadion"
     },
     {
-      "date": "2027-02-13T14:30:00",
-      "homeTeam": "excelsior",
+      "date": "2027-01-30T21:00:00",
+      "homeTeam": "pec",
+      "awayTeam": "fortuna",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "MAC3PARK Stadion"
+    },
+    {
+      "date": "2027-01-31T12:15:00",
+      "homeTeam": "heerenveen",
       "awayTeam": "ajax",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Van Donge en De Roo Stadion"
+      "venue": "Abe Lenstra Stadion"
     },
     {
-      "date": "2027-02-13T14:30:00",
-      "homeTeam": "groningen",
-      "awayTeam": "az",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Euroborg"
-    },
-    {
-      "date": "2027-02-13T14:30:00",
-      "homeTeam": "feyenoord",
-      "awayTeam": "nec",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Feyenoord Stadion"
-    },
-    {
-      "date": "2027-02-13T14:30:00",
-      "homeTeam": "fortuna",
-      "awayTeam": "ado",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Fortuna Sittard Stadion"
-    },
-    {
-      "date": "2027-02-13T14:30:00",
-      "homeTeam": "goahead",
-      "awayTeam": "pec",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Adelaarshorst"
-    },
-    {
-      "date": "2027-02-13T14:30:00",
-      "homeTeam": "psv",
-      "awayTeam": "twente",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Philips Stadion"
-    },
-    {
-      "date": "2027-02-13T14:30:00",
-      "homeTeam": "cambuur",
-      "awayTeam": "utrecht",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Cambuur Stadion"
-    },
-    {
-      "date": "2027-02-13T14:30:00",
-      "homeTeam": "telstar",
-      "awayTeam": "heerenveen",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Rabobank IJmond Stadion"
-    },
-    {
-      "date": "2027-02-13T14:30:00",
-      "homeTeam": "willem2",
-      "awayTeam": "sparta",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Koning Willem II Stadion"
-    },
-    {
-      "date": "2027-02-20T14:30:00",
-      "homeTeam": "ajax",
-      "awayTeam": "goahead",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Johan Cruijff ArenA"
-    },
-    {
-      "date": "2027-02-20T14:30:00",
+      "date": "2027-01-31T14:30:00",
       "homeTeam": "az",
-      "awayTeam": "fortuna",
+      "awayTeam": "feyenoord",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "AFAS Stadion"
     },
     {
-      "date": "2027-02-20T14:30:00",
+      "date": "2027-01-31T14:30:00",
       "homeTeam": "twente",
-      "awayTeam": "excelsior",
+      "awayTeam": "cambuur",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "De Grolsch Veste"
     },
     {
-      "date": "2027-02-20T14:30:00",
-      "homeTeam": "utrecht",
-      "awayTeam": "ado",
+      "date": "2027-01-31T16:45:00",
+      "homeTeam": "groningen",
+      "awayTeam": "nec",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Galgenwaard"
+      "venue": "Euroborg"
     },
     {
-      "date": "2027-02-20T14:30:00",
+      "date": "2027-02-06T01:00:00",
+      "homeTeam": "twente",
+      "awayTeam": "sparta",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "De Grolsch Veste",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-02-13T01:00:00",
+      "homeTeam": "cambuur",
+      "awayTeam": "utrecht",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Cambuur Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-02-13T01:00:00",
+      "homeTeam": "excelsior",
+      "awayTeam": "ajax",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Van Donge en De Roo Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-02-13T01:00:00",
+      "homeTeam": "feyenoord",
+      "awayTeam": "nec",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Feyenoord Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-02-13T01:00:00",
+      "homeTeam": "fortuna",
+      "awayTeam": "ado",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Fortuna Sittard Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-02-13T01:00:00",
+      "homeTeam": "goahead",
+      "awayTeam": "pec",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "De Adelaarshorst",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-02-13T01:00:00",
+      "homeTeam": "groningen",
+      "awayTeam": "az",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Euroborg",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-02-13T01:00:00",
+      "homeTeam": "psv",
+      "awayTeam": "twente",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Philips Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-02-13T01:00:00",
+      "homeTeam": "telstar",
+      "awayTeam": "heerenveen",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Rabobank IJmond Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-02-13T01:00:00",
+      "homeTeam": "willem2",
+      "awayTeam": "sparta",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Koning Willem II Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-02-20T01:00:00",
+      "homeTeam": "ajax",
+      "awayTeam": "goahead",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Johan Cruijff ArenA",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-02-20T01:00:00",
+      "homeTeam": "az",
+      "awayTeam": "fortuna",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "AFAS Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-02-20T01:00:00",
       "homeTeam": "feyenoord",
       "awayTeam": "telstar",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Feyenoord Stadion"
+      "venue": "Feyenoord Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-02-20T14:30:00",
+      "date": "2027-02-20T01:00:00",
+      "homeTeam": "heerenveen",
+      "awayTeam": "willem2",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Abe Lenstra Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-02-20T01:00:00",
       "homeTeam": "nec",
       "awayTeam": "sparta",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Goffertstadion"
+      "venue": "Goffertstadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-02-20T14:30:00",
+      "date": "2027-02-20T01:00:00",
       "homeTeam": "pec",
       "awayTeam": "groningen",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "MAC3PARK Stadion"
+      "venue": "MAC3PARK Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-02-20T14:30:00",
+      "date": "2027-02-20T01:00:00",
       "homeTeam": "psv",
       "awayTeam": "cambuur",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Philips Stadion"
+      "venue": "Philips Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-02-20T14:30:00",
-      "homeTeam": "heerenveen",
-      "awayTeam": "willem2",
+      "date": "2027-02-20T01:00:00",
+      "homeTeam": "twente",
+      "awayTeam": "excelsior",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Abe Lenstra Stadion"
+      "venue": "De Grolsch Veste",
+      "timeTbd": true
     },
     {
-      "date": "2027-02-27T14:30:00",
+      "date": "2027-02-20T01:00:00",
+      "homeTeam": "utrecht",
+      "awayTeam": "ado",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Galgenwaard",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-02-27T01:00:00",
       "homeTeam": "ado",
       "awayTeam": "twente",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Cars Jeans Stadion"
+      "venue": "Cars Jeans Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-02-27T14:30:00",
+      "date": "2027-02-27T01:00:00",
       "homeTeam": "ajax",
       "awayTeam": "feyenoord",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Johan Cruijff ArenA"
+      "venue": "Johan Cruijff ArenA",
+      "timeTbd": true
     },
     {
-      "date": "2027-02-27T14:30:00",
+      "date": "2027-02-27T01:00:00",
+      "homeTeam": "cambuur",
+      "awayTeam": "pec",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Cambuur Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-02-27T01:00:00",
       "homeTeam": "excelsior",
       "awayTeam": "heerenveen",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Van Donge en De Roo Stadion"
+      "venue": "Van Donge en De Roo Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-02-27T14:30:00",
+      "date": "2027-02-27T01:00:00",
       "homeTeam": "fortuna",
       "awayTeam": "utrecht",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Fortuna Sittard Stadion"
+      "venue": "Fortuna Sittard Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-02-27T14:30:00",
+      "date": "2027-02-27T01:00:00",
       "homeTeam": "nec",
       "awayTeam": "az",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Goffertstadion"
+      "venue": "Goffertstadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-02-27T14:30:00",
-      "homeTeam": "cambuur",
-      "awayTeam": "pec",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Cambuur Stadion"
-    },
-    {
-      "date": "2027-02-27T14:30:00",
+      "date": "2027-02-27T01:00:00",
       "homeTeam": "sparta",
       "awayTeam": "psv",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Het Kasteel"
+      "venue": "Het Kasteel",
+      "timeTbd": true
     },
     {
-      "date": "2027-02-27T14:30:00",
+      "date": "2027-02-27T01:00:00",
       "homeTeam": "telstar",
       "awayTeam": "goahead",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Rabobank IJmond Stadion"
+      "venue": "Rabobank IJmond Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-02-27T14:30:00",
+      "date": "2027-02-27T01:00:00",
       "homeTeam": "willem2",
       "awayTeam": "groningen",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Koning Willem II Stadion"
+      "venue": "Koning Willem II Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-03-06T14:30:00",
+      "date": "2027-03-06T01:00:00",
       "homeTeam": "ado",
       "awayTeam": "ajax",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Cars Jeans Stadion"
+      "venue": "Cars Jeans Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-03-06T14:30:00",
-      "homeTeam": "groningen",
-      "awayTeam": "telstar",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Euroborg"
-    },
-    {
-      "date": "2027-03-06T14:30:00",
-      "homeTeam": "twente",
-      "awayTeam": "az",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Grolsch Veste"
-    },
-    {
-      "date": "2027-03-06T14:30:00",
+      "date": "2027-03-06T01:00:00",
       "homeTeam": "feyenoord",
       "awayTeam": "heerenveen",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Feyenoord Stadion"
+      "venue": "Feyenoord Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-03-06T14:30:00",
+      "date": "2027-03-06T01:00:00",
       "homeTeam": "fortuna",
       "awayTeam": "nec",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Fortuna Sittard Stadion"
+      "venue": "Fortuna Sittard Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-03-06T14:30:00",
+      "date": "2027-03-06T01:00:00",
       "homeTeam": "goahead",
       "awayTeam": "excelsior",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Adelaarshorst"
+      "venue": "De Adelaarshorst",
+      "timeTbd": true
     },
     {
-      "date": "2027-03-06T14:30:00",
+      "date": "2027-03-06T01:00:00",
+      "homeTeam": "groningen",
+      "awayTeam": "telstar",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Euroborg",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-03-06T01:00:00",
       "homeTeam": "pec",
       "awayTeam": "willem2",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "MAC3PARK Stadion"
+      "venue": "MAC3PARK Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-03-06T14:30:00",
+      "date": "2027-03-06T01:00:00",
       "homeTeam": "psv",
       "awayTeam": "utrecht",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Philips Stadion"
+      "venue": "Philips Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-03-06T14:30:00",
+      "date": "2027-03-06T01:00:00",
       "homeTeam": "sparta",
       "awayTeam": "cambuur",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Het Kasteel"
+      "venue": "Het Kasteel",
+      "timeTbd": true
     },
     {
-      "date": "2027-03-13T14:30:00",
+      "date": "2027-03-06T01:00:00",
+      "homeTeam": "twente",
+      "awayTeam": "az",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "De Grolsch Veste",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-03-13T01:00:00",
       "homeTeam": "ajax",
       "awayTeam": "pec",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Johan Cruijff ArenA"
+      "venue": "Johan Cruijff ArenA",
+      "timeTbd": true
     },
     {
-      "date": "2027-03-13T14:30:00",
+      "date": "2027-03-13T01:00:00",
       "homeTeam": "az",
       "awayTeam": "sparta",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "AFAS Stadion"
+      "venue": "AFAS Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-03-13T14:30:00",
-      "homeTeam": "excelsior",
-      "awayTeam": "nec",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Van Donge en De Roo Stadion"
-    },
-    {
-      "date": "2027-03-13T14:30:00",
-      "homeTeam": "utrecht",
-      "awayTeam": "groningen",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Galgenwaard"
-    },
-    {
-      "date": "2027-03-13T14:30:00",
-      "homeTeam": "goahead",
-      "awayTeam": "feyenoord",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Adelaarshorst"
-    },
-    {
-      "date": "2027-03-13T14:30:00",
+      "date": "2027-03-13T01:00:00",
       "homeTeam": "cambuur",
       "awayTeam": "ado",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Cambuur Stadion"
+      "venue": "Cambuur Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-03-13T14:30:00",
+      "date": "2027-03-13T01:00:00",
+      "homeTeam": "excelsior",
+      "awayTeam": "nec",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Van Donge en De Roo Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-03-13T01:00:00",
+      "homeTeam": "goahead",
+      "awayTeam": "feyenoord",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "De Adelaarshorst",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-03-13T01:00:00",
       "homeTeam": "heerenveen",
       "awayTeam": "fortuna",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Abe Lenstra Stadion"
+      "venue": "Abe Lenstra Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-03-13T14:30:00",
+      "date": "2027-03-13T01:00:00",
       "homeTeam": "telstar",
       "awayTeam": "psv",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Rabobank IJmond Stadion"
+      "venue": "Rabobank IJmond Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-03-13T14:30:00",
+      "date": "2027-03-13T01:00:00",
+      "homeTeam": "utrecht",
+      "awayTeam": "groningen",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Galgenwaard",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-03-13T01:00:00",
       "homeTeam": "willem2",
       "awayTeam": "twente",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Koning Willem II Stadion"
+      "venue": "Koning Willem II Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-03-20T14:30:00",
+      "date": "2027-03-20T01:00:00",
       "homeTeam": "ado",
       "awayTeam": "willem2",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Cars Jeans Stadion"
+      "venue": "Cars Jeans Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-03-20T14:30:00",
+      "date": "2027-03-20T01:00:00",
       "homeTeam": "az",
       "awayTeam": "excelsior",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "AFAS Stadion"
+      "venue": "AFAS Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-03-20T14:30:00",
-      "homeTeam": "groningen",
-      "awayTeam": "psv",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Euroborg"
-    },
-    {
-      "date": "2027-03-20T14:30:00",
-      "homeTeam": "twente",
-      "awayTeam": "goahead",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Grolsch Veste"
-    },
-    {
-      "date": "2027-03-20T14:30:00",
-      "homeTeam": "utrecht",
-      "awayTeam": "sparta",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Galgenwaard"
-    },
-    {
-      "date": "2027-03-20T14:30:00",
+      "date": "2027-03-20T01:00:00",
       "homeTeam": "feyenoord",
       "awayTeam": "cambuur",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Feyenoord Stadion"
+      "venue": "Feyenoord Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-03-20T14:30:00",
+      "date": "2027-03-20T01:00:00",
+      "homeTeam": "groningen",
+      "awayTeam": "psv",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Euroborg",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-03-20T01:00:00",
       "homeTeam": "nec",
       "awayTeam": "ajax",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Goffertstadion"
+      "venue": "Goffertstadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-03-20T14:30:00",
+      "date": "2027-03-20T01:00:00",
       "homeTeam": "pec",
       "awayTeam": "heerenveen",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "MAC3PARK Stadion"
+      "venue": "MAC3PARK Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-03-20T14:30:00",
+      "date": "2027-03-20T01:00:00",
       "homeTeam": "telstar",
       "awayTeam": "fortuna",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Rabobank IJmond Stadion"
+      "venue": "Rabobank IJmond Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-04-03T14:30:00",
+      "date": "2027-03-20T01:00:00",
+      "homeTeam": "twente",
+      "awayTeam": "goahead",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "De Grolsch Veste",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-03-20T01:00:00",
+      "homeTeam": "utrecht",
+      "awayTeam": "sparta",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Galgenwaard",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-04-03T02:00:00",
       "homeTeam": "ajax",
       "awayTeam": "twente",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Johan Cruijff ArenA"
+      "venue": "Johan Cruijff ArenA",
+      "timeTbd": true
     },
     {
-      "date": "2027-04-03T14:30:00",
-      "homeTeam": "excelsior",
-      "awayTeam": "pec",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Van Donge en De Roo Stadion"
-    },
-    {
-      "date": "2027-04-03T14:30:00",
-      "homeTeam": "fortuna",
-      "awayTeam": "feyenoord",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Fortuna Sittard Stadion"
-    },
-    {
-      "date": "2027-04-03T14:30:00",
-      "homeTeam": "goahead",
-      "awayTeam": "nec",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Adelaarshorst"
-    },
-    {
-      "date": "2027-04-03T14:30:00",
-      "homeTeam": "psv",
-      "awayTeam": "az",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Philips Stadion"
-    },
-    {
-      "date": "2027-04-03T14:30:00",
+      "date": "2027-04-03T02:00:00",
       "homeTeam": "cambuur",
       "awayTeam": "telstar",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Cambuur Stadion"
+      "venue": "Cambuur Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-04-03T14:30:00",
+      "date": "2027-04-03T02:00:00",
+      "homeTeam": "excelsior",
+      "awayTeam": "pec",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Van Donge en De Roo Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-04-03T02:00:00",
+      "homeTeam": "fortuna",
+      "awayTeam": "feyenoord",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Fortuna Sittard Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-04-03T02:00:00",
+      "homeTeam": "goahead",
+      "awayTeam": "nec",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "De Adelaarshorst",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-04-03T02:00:00",
       "homeTeam": "heerenveen",
       "awayTeam": "groningen",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Abe Lenstra Stadion"
+      "venue": "Abe Lenstra Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-04-03T14:30:00",
+      "date": "2027-04-03T02:00:00",
+      "homeTeam": "psv",
+      "awayTeam": "az",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Philips Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-04-03T02:00:00",
       "homeTeam": "sparta",
       "awayTeam": "ado",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Het Kasteel"
+      "venue": "Het Kasteel",
+      "timeTbd": true
     },
     {
-      "date": "2027-04-03T14:30:00",
+      "date": "2027-04-03T02:00:00",
       "homeTeam": "willem2",
       "awayTeam": "utrecht",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Koning Willem II Stadion"
+      "venue": "Koning Willem II Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-04-10T14:30:00",
+      "date": "2027-04-10T02:00:00",
       "homeTeam": "ado",
       "awayTeam": "feyenoord",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Cars Jeans Stadion"
+      "venue": "Cars Jeans Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-04-10T14:30:00",
-      "homeTeam": "groningen",
-      "awayTeam": "excelsior",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Euroborg"
-    },
-    {
-      "date": "2027-04-10T14:30:00",
-      "homeTeam": "utrecht",
-      "awayTeam": "ajax",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Galgenwaard"
-    },
-    {
-      "date": "2027-04-10T14:30:00",
-      "homeTeam": "nec",
-      "awayTeam": "heerenveen",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Goffertstadion"
-    },
-    {
-      "date": "2027-04-10T14:30:00",
-      "homeTeam": "pec",
-      "awayTeam": "psv",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "MAC3PARK Stadion"
-    },
-    {
-      "date": "2027-04-10T14:30:00",
+      "date": "2027-04-10T02:00:00",
       "homeTeam": "cambuur",
       "awayTeam": "fortuna",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Cambuur Stadion"
+      "venue": "Cambuur Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-04-10T14:30:00",
+      "date": "2027-04-10T02:00:00",
+      "homeTeam": "groningen",
+      "awayTeam": "excelsior",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Euroborg",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-04-10T02:00:00",
+      "homeTeam": "nec",
+      "awayTeam": "heerenveen",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Goffertstadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-04-10T02:00:00",
+      "homeTeam": "pec",
+      "awayTeam": "psv",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "MAC3PARK Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-04-10T02:00:00",
       "homeTeam": "sparta",
       "awayTeam": "goahead",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Het Kasteel"
+      "venue": "Het Kasteel",
+      "timeTbd": true
     },
     {
-      "date": "2027-04-10T14:30:00",
+      "date": "2027-04-10T02:00:00",
       "homeTeam": "telstar",
       "awayTeam": "twente",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Rabobank IJmond Stadion"
+      "venue": "Rabobank IJmond Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-04-10T14:30:00",
+      "date": "2027-04-10T02:00:00",
+      "homeTeam": "utrecht",
+      "awayTeam": "ajax",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Galgenwaard",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-04-10T02:00:00",
       "homeTeam": "willem2",
       "awayTeam": "az",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Koning Willem II Stadion"
+      "venue": "Koning Willem II Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-04-24T14:30:00",
+      "date": "2027-04-24T02:00:00",
       "homeTeam": "az",
       "awayTeam": "cambuur",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "AFAS Stadion"
+      "venue": "AFAS Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-04-24T14:30:00",
+      "date": "2027-04-24T02:00:00",
       "homeTeam": "excelsior",
       "awayTeam": "willem2",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Van Donge en De Roo Stadion"
+      "venue": "Van Donge en De Roo Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-04-24T14:30:00",
-      "homeTeam": "twente",
-      "awayTeam": "nec",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Grolsch Veste"
-    },
-    {
-      "date": "2027-04-24T14:30:00",
+      "date": "2027-04-24T02:00:00",
       "homeTeam": "feyenoord",
       "awayTeam": "sparta",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Feyenoord Stadion"
+      "venue": "Feyenoord Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-04-24T14:30:00",
+      "date": "2027-04-24T02:00:00",
       "homeTeam": "fortuna",
       "awayTeam": "groningen",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Fortuna Sittard Stadion"
+      "venue": "Fortuna Sittard Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-04-24T14:30:00",
+      "date": "2027-04-24T02:00:00",
       "homeTeam": "goahead",
       "awayTeam": "utrecht",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Adelaarshorst"
+      "venue": "De Adelaarshorst",
+      "timeTbd": true
     },
     {
-      "date": "2027-04-24T14:30:00",
+      "date": "2027-04-24T02:00:00",
+      "homeTeam": "heerenveen",
+      "awayTeam": "ado",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Abe Lenstra Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-04-24T02:00:00",
       "homeTeam": "pec",
       "awayTeam": "telstar",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "MAC3PARK Stadion"
+      "venue": "MAC3PARK Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-04-24T14:30:00",
+      "date": "2027-04-24T02:00:00",
       "homeTeam": "psv",
       "awayTeam": "ajax",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Philips Stadion"
+      "venue": "Philips Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-04-24T14:30:00",
-      "homeTeam": "heerenveen",
-      "awayTeam": "ado",
+      "date": "2027-04-24T02:00:00",
+      "homeTeam": "twente",
+      "awayTeam": "nec",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Abe Lenstra Stadion"
+      "venue": "De Grolsch Veste",
+      "timeTbd": true
     },
     {
-      "date": "2027-05-01T14:30:00",
+      "date": "2027-05-01T02:00:00",
       "homeTeam": "ajax",
       "awayTeam": "fortuna",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Johan Cruijff ArenA"
+      "venue": "Johan Cruijff ArenA",
+      "timeTbd": true
     },
     {
-      "date": "2027-05-01T14:30:00",
+      "date": "2027-05-01T02:00:00",
       "homeTeam": "excelsior",
       "awayTeam": "cambuur",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Van Donge en De Roo Stadion"
+      "venue": "Van Donge en De Roo Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-05-01T14:30:00",
-      "homeTeam": "groningen",
-      "awayTeam": "ado",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Euroborg"
-    },
-    {
-      "date": "2027-05-01T14:30:00",
+      "date": "2027-05-01T02:00:00",
       "homeTeam": "feyenoord",
       "awayTeam": "willem2",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Feyenoord Stadion"
+      "venue": "Feyenoord Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-05-01T14:30:00",
+      "date": "2027-05-01T02:00:00",
       "homeTeam": "goahead",
       "awayTeam": "psv",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Adelaarshorst"
+      "venue": "De Adelaarshorst",
+      "timeTbd": true
     },
     {
-      "date": "2027-05-01T14:30:00",
-      "homeTeam": "nec",
-      "awayTeam": "pec",
+      "date": "2027-05-01T02:00:00",
+      "homeTeam": "groningen",
+      "awayTeam": "ado",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Goffertstadion"
+      "venue": "Euroborg",
+      "timeTbd": true
     },
     {
-      "date": "2027-05-01T14:30:00",
+      "date": "2027-05-01T02:00:00",
       "homeTeam": "heerenveen",
       "awayTeam": "utrecht",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Abe Lenstra Stadion"
+      "venue": "Abe Lenstra Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-05-01T14:30:00",
+      "date": "2027-05-01T02:00:00",
+      "homeTeam": "nec",
+      "awayTeam": "pec",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Goffertstadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-05-01T02:00:00",
       "homeTeam": "sparta",
       "awayTeam": "twente",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Het Kasteel"
+      "venue": "Het Kasteel",
+      "timeTbd": true
     },
     {
-      "date": "2027-05-01T14:30:00",
+      "date": "2027-05-01T02:00:00",
       "homeTeam": "telstar",
       "awayTeam": "az",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Rabobank IJmond Stadion"
+      "venue": "Rabobank IJmond Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-05-08T14:30:00",
+      "date": "2027-05-08T02:00:00",
       "homeTeam": "ado",
       "awayTeam": "nec",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Cars Jeans Stadion"
+      "venue": "Cars Jeans Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-05-08T14:30:00",
+      "date": "2027-05-08T02:00:00",
       "homeTeam": "az",
       "awayTeam": "ajax",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "AFAS Stadion"
+      "venue": "AFAS Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-05-08T14:30:00",
-      "homeTeam": "twente",
-      "awayTeam": "groningen",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Grolsch Veste"
-    },
-    {
-      "date": "2027-05-08T14:30:00",
-      "homeTeam": "utrecht",
-      "awayTeam": "feyenoord",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Galgenwaard"
-    },
-    {
-      "date": "2027-05-08T14:30:00",
-      "homeTeam": "fortuna",
-      "awayTeam": "goahead",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Fortuna Sittard Stadion"
-    },
-    {
-      "date": "2027-05-08T14:30:00",
-      "homeTeam": "pec",
-      "awayTeam": "sparta",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "MAC3PARK Stadion"
-    },
-    {
-      "date": "2027-05-08T14:30:00",
-      "homeTeam": "psv",
-      "awayTeam": "excelsior",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Philips Stadion"
-    },
-    {
-      "date": "2027-05-08T14:30:00",
+      "date": "2027-05-08T02:00:00",
       "homeTeam": "cambuur",
       "awayTeam": "heerenveen",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Cambuur Stadion"
+      "venue": "Cambuur Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2027-05-08T14:30:00",
+      "date": "2027-05-08T02:00:00",
+      "homeTeam": "fortuna",
+      "awayTeam": "goahead",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Fortuna Sittard Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-05-08T02:00:00",
+      "homeTeam": "pec",
+      "awayTeam": "sparta",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "MAC3PARK Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-05-08T02:00:00",
+      "homeTeam": "psv",
+      "awayTeam": "excelsior",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Philips Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-05-08T02:00:00",
+      "homeTeam": "twente",
+      "awayTeam": "groningen",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "De Grolsch Veste",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-05-08T02:00:00",
+      "homeTeam": "utrecht",
+      "awayTeam": "feyenoord",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Galgenwaard",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-05-08T02:00:00",
       "homeTeam": "willem2",
       "awayTeam": "telstar",
       "competition": "Vriendenloterij Eredivisie",
-      "venue": "Koning Willem II Stadion"
+      "venue": "Koning Willem II Stadion",
+      "timeTbd": true
     },
     {
       "date": "2027-05-16T14:30:00",
@@ -2155,27 +2255,6 @@
     },
     {
       "date": "2027-05-16T14:30:00",
-      "homeTeam": "groningen",
-      "awayTeam": "cambuur",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Euroborg"
-    },
-    {
-      "date": "2027-05-16T14:30:00",
-      "homeTeam": "twente",
-      "awayTeam": "feyenoord",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "De Grolsch Veste"
-    },
-    {
-      "date": "2027-05-16T14:30:00",
-      "homeTeam": "utrecht",
-      "awayTeam": "telstar",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Galgenwaard"
-    },
-    {
-      "date": "2027-05-16T14:30:00",
       "homeTeam": "fortuna",
       "awayTeam": "willem2",
       "competition": "Vriendenloterij Eredivisie",
@@ -2190,10 +2269,31 @@
     },
     {
       "date": "2027-05-16T14:30:00",
+      "homeTeam": "groningen",
+      "awayTeam": "cambuur",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Euroborg"
+    },
+    {
+      "date": "2027-05-16T14:30:00",
       "homeTeam": "psv",
       "awayTeam": "nec",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Philips Stadion"
+    },
+    {
+      "date": "2027-05-16T14:30:00",
+      "homeTeam": "twente",
+      "awayTeam": "feyenoord",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "De Grolsch Veste"
+    },
+    {
+      "date": "2027-05-16T14:30:00",
+      "homeTeam": "utrecht",
+      "awayTeam": "telstar",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Galgenwaard"
     },
     {
       "date": "2027-05-23T14:30:00",
@@ -2204,10 +2304,24 @@
     },
     {
       "date": "2027-05-23T14:30:00",
+      "homeTeam": "cambuur",
+      "awayTeam": "ajax",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Cambuur Stadion"
+    },
+    {
+      "date": "2027-05-23T14:30:00",
       "homeTeam": "feyenoord",
       "awayTeam": "groningen",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Feyenoord Stadion"
+    },
+    {
+      "date": "2027-05-23T14:30:00",
+      "homeTeam": "heerenveen",
+      "awayTeam": "psv",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Abe Lenstra Stadion"
     },
     {
       "date": "2027-05-23T14:30:00",
@@ -2222,20 +2336,6 @@
       "awayTeam": "twente",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "MAC3PARK Stadion"
-    },
-    {
-      "date": "2027-05-23T14:30:00",
-      "homeTeam": "cambuur",
-      "awayTeam": "ajax",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Cambuur Stadion"
-    },
-    {
-      "date": "2027-05-23T14:30:00",
-      "homeTeam": "heerenveen",
-      "awayTeam": "psv",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Abe Lenstra Stadion"
     },
     {
       "date": "2027-05-23T14:30:00",
