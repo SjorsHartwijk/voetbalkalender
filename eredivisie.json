@@ -1237,13 +1237,6 @@
       "venue": "Euroborg"
     },
     {
-      "date": "2027-01-15T20:00:00",
-      "homeTeam": "heerenveen",
-      "awayTeam": "sparta",
-      "competition": "Vriendenloterij Eredivisie",
-      "venue": "Abe Lenstra Stadion"
-    },
-    {
       "date": "2027-01-16T16:30:00",
       "homeTeam": "telstar",
       "awayTeam": "nec",
@@ -1263,6 +1256,13 @@
       "awayTeam": "pec",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Cars Jeans Stadion"
+    },
+    {
+      "date": "2027-01-16T20:00:00",
+      "homeTeam": "heerenveen",
+      "awayTeam": "sparta",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Abe Lenstra Stadion"
     },
     {
       "date": "2027-01-16T21:00:00",
@@ -1424,6 +1424,13 @@
       "awayTeam": "nec",
       "competition": "Vriendenloterij Eredivisie",
       "venue": "Euroborg"
+    },
+    {
+      "date": "2027-02-05T21:00:00",
+      "homeTeam": "ado",
+      "awayTeam": "excelsior",
+      "competition": "Vriendenloterij Eredivisie",
+      "venue": "Cars Jeans Stadion"
     },
     {
       "date": "2027-02-06T01:00:00",
