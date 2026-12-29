@@ -10,61 +10,61 @@
       "id": "ajax-v",
       "name": "Ajax",
       "city": "Amsterdam",
-      "crest": "/images/crest/ajax.png"
+      "crest": "/images/crest/ajax.webp"
     },
     {
       "id": "psv-v",
       "name": "PSV",
       "city": "Eindhoven",
-      "crest": "/images/crest/psv.png"
+      "crest": "/images/crest/psv.webp"
     },
     {
       "id": "twente-v",
       "name": "FC Twente",
       "city": "Enschede",
-      "crest": "/images/crest/twente.png"
+      "crest": "/images/crest/twente.webp"
     },
     {
       "id": "az-v",
       "name": "AZ",
       "city": "Alkmaar",
-      "crest": "/images/crest/az.png"
+      "crest": "/images/crest/az.webp"
     },
     {
       "id": "feyenoord-v",
       "name": "Feyenoord",
       "city": "Rotterdam",
-      "crest": "/images/crest/feyenoord.png"
+      "crest": "/images/crest/feyenoord.webp"
     },
     {
       "id": "ado-v",
       "name": "ADO Den Haag",
       "city": "Den Haag",
-      "crest": "/images/crest/ado.png"
+      "crest": "/images/crest/ado.webp"
     },
     {
       "id": "heerenveen-v",
       "name": "SC Heerenveen",
       "city": "Heerenveen",
-      "crest": "/images/crest/heerenveen.png"
+      "crest": "/images/crest/heerenveen.webp"
     },
     {
       "id": "graafschap-v",
       "name": "De Graafschap",
       "city": "Doetinchem",
-      "crest": "/images/crest/graafschap.png"
+      "crest": "/images/crest/graafschap.webp"
     },
     {
       "id": "pec-v",
       "name": "PEC Zwolle",
       "city": "Zwolle",
-      "crest": "/images/crest/pec.png"
+      "crest": "/images/crest/pec.webp"
     },
     {
       "id": "utrecht-v",
       "name": "FC Utrecht",
       "city": "Utrecht",
-      "crest": "/images/crest/utrecht.png"
+      "crest": "/images/crest/utrecht.webp"
     }
   ],
   "fixtures": [

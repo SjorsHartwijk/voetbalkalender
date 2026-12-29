@@ -10,109 +10,109 @@
       "id": "ado",
       "name": "ADO Den Haag",
       "city": "Den Haag",
-      "crest": "/images/crest/ado.png"
+      "crest": "/images/crest/ado.webp"
     },
     {
       "id": "ajax",
       "name": "Ajax",
       "city": "Amsterdam",
-      "crest": "/images/crest/ajax.png"
+      "crest": "/images/crest/ajax.webp"
     },
     {
       "id": "az",
       "name": "AZ",
       "city": "Alkmaar",
-      "crest": "/images/crest/az.png"
+      "crest": "/images/crest/az.webp"
     },
     {
       "id": "excelsior",
       "name": "Excelsior",
       "city": "Rotterdam",
-      "crest": "/images/crest/excelsior.png"
+      "crest": "/images/crest/excelsior.webp"
     },
     {
       "id": "groningen",
       "name": "FC Groningen",
       "city": "Groningen",
-      "crest": "/images/crest/groningen.png"
+      "crest": "/images/crest/groningen.webp"
     },
     {
       "id": "twente",
       "name": "FC Twente",
       "city": "Enschede",
-      "crest": "/images/crest/twente.png"
+      "crest": "/images/crest/twente.webp"
     },
     {
       "id": "utrecht",
       "name": "FC Utrecht",
       "city": "Utrecht",
-      "crest": "/images/crest/utrecht.png"
+      "crest": "/images/crest/utrecht.webp"
     },
     {
       "id": "feyenoord",
       "name": "Feyenoord",
       "city": "Rotterdam",
-      "crest": "/images/crest/feyenoord.png"
+      "crest": "/images/crest/feyenoord.webp"
     },
     {
       "id": "fortuna",
       "name": "Fortuna Sittard",
       "city": "Sittard",
-      "crest": "/images/crest/fortuna.png"
+      "crest": "/images/crest/fortuna.webp"
     },
     {
       "id": "goahead",
       "name": "Go Ahead Eagles",
       "city": "Deventer",
-      "crest": "/images/crest/goahead.png"
+      "crest": "/images/crest/goahead.webp"
     },
     {
       "id": "nec",
       "name": "NEC Nijmegen",
       "city": "Nijmegen",
-      "crest": "/images/crest/nec.png"
+      "crest": "/images/crest/nec.webp"
     },
     {
       "id": "pec",
       "name": "PEC Zwolle",
       "city": "Zwolle",
-      "crest": "/images/crest/pec.png"
+      "crest": "/images/crest/pec.webp"
     },
     {
       "id": "psv",
       "name": "PSV",
       "city": "Eindhoven",
-      "crest": "/images/crest/psv.png"
+      "crest": "/images/crest/psv.webp"
     },
     {
       "id": "cambuur",
       "name": "SC Cambuur",
       "city": "Leeuwarden",
-      "crest": "/images/crest/cambuur.png"
+      "crest": "/images/crest/cambuur.webp"
     },
     {
       "id": "heerenveen",
       "name": "SC Heerenveen",
       "city": "Heerenveen",
-      "crest": "/images/crest/heerenveen.png"
+      "crest": "/images/crest/heerenveen.webp"
     },
     {
       "id": "sparta",
       "name": "Sparta Rotterdam",
       "city": "Rotterdam",
-      "crest": "/images/crest/sparta.png"
+      "crest": "/images/crest/sparta.webp"
     },
     {
       "id": "telstar",
       "name": "Telstar",
       "city": "Velsen",
-      "crest": "/images/crest/telstar.png"
+      "crest": "/images/crest/telstar.webp"
     },
     {
       "id": "willem2",
       "name": "Willem II",
       "city": "Tilburg",
-      "crest": "/images/crest/willem-ii.png"
+      "crest": "/images/crest/willem-ii.webp"
     }
   ],
   "fixtures": [

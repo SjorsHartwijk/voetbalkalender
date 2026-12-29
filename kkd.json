@@ -10,121 +10,121 @@
       "id": "almere",
       "name": "Almere City",
       "city": "Almere",
-      "crest": "/images/crest/almere.png"
+      "crest": "/images/crest/almere.webp"
     },
     {
       "id": "jong-az",
       "name": "Jong AZ",
       "city": "Alkmaar",
-      "crest": "/images/crest/az.png"
+      "crest": "/images/crest/az.webp"
     },
     {
       "id": "den-bosch",
       "name": "FC Den Bosch",
       "city": "Den Bosch",
-      "crest": "/images/crest/den-bosch.png"
+      "crest": "/images/crest/den-bosch.webp"
     },
     {
       "id": "dordrecht",
       "name": "FC Dordrecht",
       "city": "Dordrecht",
-      "crest": "/images/crest/dordrecht.png"
+      "crest": "/images/crest/dordrecht.webp"
     },
     {
       "id": "emmen",
       "name": "FC Emmen",
       "city": "Emmen",
-      "crest": "/images/crest/emmen.png"
+      "crest": "/images/crest/emmen.webp"
     },
     {
       "id": "fc-eindhoven",
       "name": "FC Eindhoven",
       "city": "Eindhoven",
-      "crest": "/images/crest/eindhoven.png"
+      "crest": "/images/crest/eindhoven.webp"
     },
     {
       "id": "volendam",
       "name": "FC Volendam",
       "city": "Volendam",
-      "crest": "/images/crest/volendam.png"
+      "crest": "/images/crest/volendam.webp"
     },
     {
       "id": "helmond",
       "name": "Helmond Sport",
       "city": "Helmond",
-      "crest": "/images/crest/helmond-sport.png"
+      "crest": "/images/crest/helmond-sport.webp"
     },
     {
       "id": "jong-ajax",
       "name": "Jong Ajax",
       "city": "Amsterdam",
-      "crest": "/images/crest/ajax.png"
+      "crest": "/images/crest/ajax.webp"
     },
     {
       "id": "jong-psv",
       "name": "Jong PSV",
       "city": "Eindhoven",
-      "crest": "/images/crest/psv.png"
+      "crest": "/images/crest/psv.webp"
     },
     {
       "id": "maastricht",
       "name": "MVV Maastricht",
       "city": "Maastricht",
-      "crest": "/images/crest/maastricht.png"
+      "crest": "/images/crest/maastricht.webp"
     },
     {
       "id": "nac",
       "name": "NAC Breda",
       "city": "Breda",
-      "crest": "/images/crest/nac.png"
+      "crest": "/images/crest/nac.webp"
     },
     {
       "id": "rkc",
       "name": "RKC Waalwijk",
       "city": "Waalwijk",
-      "crest": "/images/crest/rkc.png"
+      "crest": "/images/crest/rkc.webp"
     },
     {
       "id": "roda",
       "name": "Roda JC",
       "city": "Kerkrade",
-      "crest": "/images/crest/roda.png"
+      "crest": "/images/crest/roda.webp"
     },
     {
       "id": "top-oss",
       "name": "TOP Oss",
       "city": "Oss",
-      "crest": "/images/crest/top-oss.png"
+      "crest": "/images/crest/top-oss.webp"
     },
     {
       "id": "vitesse",
       "name": "Vitesse",
       "city": "Arnhem",
-      "crest": "/images/crest/vitesse.png"
+      "crest": "/images/crest/vitesse.webp"
     },
     {
       "id": "graafschap",
       "name": "De Graafschap",
       "city": "Doetinchem",
-      "crest": "/images/crest/graafschap.png"
+      "crest": "/images/crest/graafschap.webp"
     },
     {
       "id": "heracles",
       "name": "Heracles Almelo",
       "city": "Almelo",
-      "crest": "/images/crest/heracles.png"
+      "crest": "/images/crest/heracles.webp"
     },
     {
       "id": "jong-utrecht",
       "name": "Jong FC Utrecht",
       "city": "Utrecht",
-      "crest": "/images/crest/utrecht.png"
+      "crest": "/images/crest/utrecht.webp"
     },
     {
       "id": "vvv-venlo",
       "name": "VVV-Venlo",
       "city": "Venlo",
-      "crest": "/images/crest/vvv-venlo.png"
+      "crest": "/images/crest/vvv-venlo.webp"
     }
   ],
   "fixtures": [
