@@ -9,14 +9,16 @@
     },
     {
       "file": "kkd.json",
-      "source": null,
+      "source": "knvb",
+      "url": "https://www.knvb.nl/competities/keuken-kampioen-divisie",
       "leagueNames": ["Eerste Divisie", "Keuken Kampioen Divisie"],
       "leagueId": null,
       "aliases": {}
     },
     {
       "file": "vrouwen.json",
-      "source": null,
+      "source": "vrouweneredivisie",
+      "sourceVenue": true,
       "leagueNames": ["Eredivisie Women", "Vrouwen Eredivisie", "Eredivisie Vrouwen"],
       "leagueId": null,
       "aliases": {}

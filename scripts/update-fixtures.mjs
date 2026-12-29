@@ -5,9 +5,12 @@
 //   FOOTBALL_DATA_KEY=... node scripts/update-fixtures.mjs --dry-run  # toont alleen wat er zou veranderen
 //
 // Configuratie staat in scripts/fixtures-config.json, per competitie:
-//   source   – "football-data" (football-data.org), "api-football" (api-football.com)
+//   source   – "football-data" (football-data.org), "knvb" (programma en uitslagen op knvb.nl),
+//              "vrouweneredivisie" (vrouweneredivisie.nl), "api-football" (api-football.com)
 //              of null (handmatig bijhouden, script slaat hem over)
 //   code     – football-data.org competitiecode, bijv. "DED" voor de Eredivisie
+//   url      – "knvb": de competitiepagina, waaronder /programma en /uitslagen staan
+//   sourceVenue – true: stadionnaam van de bron gebruiken in plaats van die in onze JSON
 //   leagueId / leagueNames – API-Football league (id vast, of zoeken op naam)
 //   aliases  – { "Teamnaam volgens API": "team-id in onze JSON" } voor namen die niet vanzelf matchen
 //
@@ -28,7 +31,8 @@ const MIN_RATIO = 0.9;
 
 // ─── bronnen ────────────────────────────────────────────────────────────────
 // Elke bron geeft een lijst { date (lokale tijd, "YYYY-MM-DDTHH:MM:SS"), home: [namen], away: [namen],
-// venue, status: "ok" | "tbd" (tijd nog niet bekend) | "skip" (afgelast / uitgesteld) }.
+// venue, status: "ok" | "tbd" (tijd nog niet bekend) | "skip" (afgelast / uitgesteld)
+//              | "played" (gespeeld, bron geeft alleen de datum) }.
 
 function requireKey(envName) {
   const key = process.env[envName];
@@ -44,6 +48,50 @@ async function getJson(url, headers) {
   } catch {}
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status} ${body?.message || ""}`.trim());
   return body;
+}
+
+async function getText(url) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
+  return res.text();
+}
+
+const MONTHS = ["januari", "februari", "maart", "april", "mei", "juni", "juli",
+  "augustus", "september", "oktober", "november", "december"];
+
+// "vrijdag 8 januari 2027" of "8 januari 2027" → "2027-01-08".
+function parseDutchDate(text) {
+  const m = text.match(/(\d{1,2}) ([a-z]+) (\d{4})/i);
+  const month = m ? MONTHS.indexOf(m[2].toLowerCase()) + 1 : 0;
+  if (!month) throw new Error(`onleesbare datum "${text}"`);
+  return `${m[3]}-${String(month).padStart(2, "0")}-${m[1].padStart(2, "0")}`;
+}
+
+// Leest de wedstrijdtabel van een knvb.nl-pagina: [{ day, home, center, away }].
+// center is de aftraptijd (programma) of de uitslag (uitslagen).
+function parseKnvbTable(html, url) {
+  const rows = [];
+  let day = null;
+  let cells = [];
+  const re = /class="title"><span>([^<]*)<|class="(team|value center)">([^<]*)</g;
+  for (const m of html.matchAll(re)) {
+    if (m[1] !== undefined) {
+      if (cells.length) throw new Error(`${url}: pagina heeft een andere opbouw dan verwacht`);
+      day = parseDutchDate(m[1]);
+      continue;
+    }
+    const isCenter = m[2] === "value center";
+    if (!day || isCenter !== (cells.length === 1)) {
+      throw new Error(`${url}: pagina heeft een andere opbouw dan verwacht`);
+    }
+    cells.push(m[3].replace(/&#0?39;/g, "'").replace(/&amp;/g, "&").trim());
+    if (cells.length === 3) {
+      rows.push({ day, home: cells[0], center: cells[1], away: cells[2] });
+      cells = [];
+    }
+  }
+  if (cells.length) throw new Error(`${url}: pagina heeft een andere opbouw dan verwacht`);
+  return rows;
 }
 
 // UTC-tijd → lokale tijd in Amsterdam, als "YYYY-MM-DDTHH:MM:SS".
@@ -77,6 +125,70 @@ const SOURCES = {
       venue: m.venue || "",
       status: status[m.status] || "ok", // gespeeld / bezig: tijd staat vast
     }));
+  },
+
+  // Openbare pagina's van de KNVB: /programma heeft de komende wedstrijden met tijd,
+  // /uitslagen de gespeelde wedstrijden met alleen de datum.
+  async knvb(comp) {
+    const [program, results] = await Promise.all(
+      ["programma", "uitslagen"].map(async page => {
+        const url = `${comp.url}/${page}`;
+        return parseKnvbTable(await getText(url), url);
+      })
+    );
+    if (!program.length && !results.length) throw new Error("geen wedstrijden gevonden op knvb.nl");
+
+    // Elk duel komt één keer voor. Na uitstel staat het er dubbel: het programma gaat dan voor,
+    // daarna de regel met een uitslag.
+    const byPair = new Map();
+    const add = (r, date, status) => {
+      const pair = `${r.home}|${r.away}`;
+      if (!byPair.has(pair)) byPair.set(pair, { date, home: [r.home], away: [r.away], venue: "", status });
+    };
+    for (const r of program) {
+      if (/^\d{2}:\d{2}$/.test(r.center)) add(r, `${r.day}T${r.center}:00`, "ok");
+      else if (/afg|uitg/i.test(r.center)) add(r, `${r.day}T00:00:00`, "skip");
+      else add(r, `${r.day}T00:00:00`, "tbd");
+    }
+    const hasScore = r => /\d/.test(r.center);
+    for (const r of [...results.filter(hasScore), ...results.filter(r => !hasScore(r))]) {
+      add(r, `${r.day}T00:00:00`, "played");
+    }
+    return [...byPair.values()];
+  },
+
+  // Openbare data achter de programmapagina van vrouweneredivisie.nl, per speelronde.
+  // Ronde 19 t/m 27 verschijnen pas na de splitsing, als de stand na 18 rondes bekend is.
+  async vrouweneredivisie(comp) {
+    const MAX_ROUNDS = 27;
+    const matches = [];
+    let missing = null;
+    for (let round = 1; round <= MAX_ROUNDS; round++) {
+      const url = `https://vrouweneredivisie.nl/wp-json/statsperform/v1/round-schedule?round=${round}`;
+      const res = await fetch(url);
+      if (res.status === 404) {
+        missing ??= round; // ronde nog niet ingepland
+        continue;
+      }
+      if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
+      const body = await res.json();
+      if (!body.matches?.length) {
+        missing ??= round;
+        continue;
+      }
+      if (missing) throw new Error(`speelronde ${missing} ontbreekt, maar ronde ${round} is er wel`);
+      matches.push(...body.matches);
+    }
+    return matches.map(m => {
+      const time = /^\d{2}:\d{2}/.test(m.time || "") && !m.time.startsWith("00:00") ? m.time.slice(0, 5) : null;
+      return {
+        date: `${m.date}T${time || "00:00"}:00`,
+        home: [m.homeContestant.contestantClubName],
+        away: [m.awayContestant.contestantClubName],
+        venue: m.venue || "",
+        status: /postponed|cancelled/i.test(m.status || "") ? "skip" : time ? "ok" : "tbd",
+      };
+    });
   },
 
   // https://www.api-football.com — gratis versie geeft alleen oude seizoenen.
@@ -203,6 +315,16 @@ async function updateCompetition(comp) {
   const match = makeMatcher(data.teams, comp.aliases || {});
   const venues = homeVenues(data.fixtures);
   const unknown = new Set();
+  // Bekende aftraptijden, voor bronnen die van gespeelde wedstrijden alleen de datum geven.
+  const knownTimes = new Map(
+    data.fixtures.filter(f => !f.timeTbd).map(f => [`${f.homeTeam}|${f.awayTeam}|${f.date.slice(0, 10)}`, f.date])
+  );
+
+  // Een seizoen loopt van juli tot en met juni.
+  const outside = raw.find(r => r.date < `${season}-07` || r.date >= `${season + 1}-07`);
+  if (outside) {
+    throw new Error(`bron geeft een wedstrijd op ${outside.date.slice(0, 10)}, buiten seizoen ${data.competition.season}`);
+  }
 
   const fixtures = [];
   for (const r of raw) {
@@ -213,14 +335,15 @@ async function updateCompetition(comp) {
     if (!awayTeam) unknown.add(r.away[0]);
     if (!homeTeam || !awayTeam) continue;
 
+    const known = r.status === "played" && knownTimes.get(`${homeTeam}|${awayTeam}|${r.date.slice(0, 10)}`);
     const fixture = {
-      date: r.date,
+      date: known || r.date,
       homeTeam,
       awayTeam,
       competition: data.competition.name,
-      venue: venues[homeTeam] || r.venue || "",
+      venue: (comp.sourceVenue && r.venue) || venues[homeTeam] || r.venue || "",
     };
-    if (r.status === "tbd") fixture.timeTbd = true;
+    if (r.status === "tbd" || (r.status === "played" && !known)) fixture.timeTbd = true;
     fixtures.push(fixture);
   }
 

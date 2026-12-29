@@ -127,7 +127,15 @@
       "crest": "images/crest/vvv-venlo.png"
     }
   ],
-    "fixtures": [
+  "fixtures": [
+    {
+      "date": "2026-08-07T00:00:00",
+      "homeTeam": "vvv-venlo",
+      "awayTeam": "heracles",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
     {
       "date": "2026-08-07T20:00:00",
       "homeTeam": "dordrecht",
@@ -164,6 +172,22 @@
       "venue": "Stadion De Vliert"
     },
     {
+      "date": "2026-08-09T00:00:00",
+      "homeTeam": "helmond",
+      "awayTeam": "graafschap",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "GS Staalwerken Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-08-09T00:00:00",
+      "homeTeam": "maastricht",
+      "awayTeam": "jong-utrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "De Geusselt",
+      "timeTbd": true
+    },
+    {
       "date": "2026-08-10T20:00:00",
       "homeTeam": "jong-az",
       "awayTeam": "fc-eindhoven",
@@ -176,6 +200,22 @@
       "awayTeam": "volendam",
       "competition": "Keuken Kampioen Divisie",
       "venue": "PSV Campus De Herdgang"
+    },
+    {
+      "date": "2026-08-14T00:00:00",
+      "homeTeam": "heracles",
+      "awayTeam": "den-bosch",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-08-14T00:00:00",
+      "homeTeam": "nac",
+      "awayTeam": "vvv-venlo",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Rat Verlegh Stadion",
+      "timeTbd": true
     },
     {
       "date": "2026-08-14T20:00:00",
@@ -211,6 +251,22 @@
       "awayTeam": "top-oss",
       "competition": "Keuken Kampioen Divisie",
       "venue": "Kras Stadion"
+    },
+    {
+      "date": "2026-08-17T00:00:00",
+      "homeTeam": "graafschap",
+      "awayTeam": "jong-az",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-08-17T00:00:00",
+      "homeTeam": "jong-utrecht",
+      "awayTeam": "vitesse",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
     },
     {
       "date": "2026-08-17T20:00:00",
@@ -269,6 +325,22 @@
       "venue": "Rat Verlegh Stadion"
     },
     {
+      "date": "2026-08-23T00:00:00",
+      "homeTeam": "vvv-venlo",
+      "awayTeam": "graafschap",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-08-24T00:00:00",
+      "homeTeam": "jong-utrecht",
+      "awayTeam": "heracles",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
       "date": "2026-08-24T20:00:00",
       "homeTeam": "jong-psv",
       "awayTeam": "top-oss",
@@ -276,18 +348,19 @@
       "venue": "PSV Campus De Herdgang"
     },
     {
+      "date": "2026-08-28T00:00:00",
+      "homeTeam": "top-oss",
+      "awayTeam": "jong-utrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Frans Heesen Stadion",
+      "timeTbd": true
+    },
+    {
       "date": "2026-08-28T20:00:00",
       "homeTeam": "den-bosch",
       "awayTeam": "vitesse",
       "competition": "Keuken Kampioen Divisie",
       "venue": "Stadion De Vliert"
-    },
-    {
-      "date": "2026-08-28T20:00:00",
-      "homeTeam": "volendam",
-      "awayTeam": "dordrecht",
-      "competition": "Keuken Kampioen Divisie",
-      "venue": "Kras Stadion"
     },
     {
       "date": "2026-08-28T20:00:00",
@@ -318,11 +391,66 @@
       "venue": "Parkstad Limburg Stadion"
     },
     {
+      "date": "2026-08-28T20:00:00",
+      "homeTeam": "volendam",
+      "awayTeam": "dordrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Kras Stadion"
+    },
+    {
+      "date": "2026-08-29T00:00:00",
+      "homeTeam": "graafschap",
+      "awayTeam": "almere",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-08-30T00:00:00",
+      "homeTeam": "fc-eindhoven",
+      "awayTeam": "heracles",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Jan Louwers Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-08-30T00:00:00",
+      "homeTeam": "vvv-venlo",
+      "awayTeam": "emmen",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-08-31T00:00:00",
+      "homeTeam": "jong-az",
+      "awayTeam": "jong-utrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "AFAS Trainingscomplex",
+      "timeTbd": true
+    },
+    {
       "date": "2026-08-31T20:00:00",
       "homeTeam": "jong-psv",
       "awayTeam": "jong-ajax",
       "competition": "Keuken Kampioen Divisie",
       "venue": "PSV Campus De Herdgang"
+    },
+    {
+      "date": "2026-09-04T00:00:00",
+      "homeTeam": "helmond",
+      "awayTeam": "vvv-venlo",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "GS Staalwerken Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-09-04T00:00:00",
+      "homeTeam": "heracles",
+      "awayTeam": "graafschap",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
     },
     {
       "date": "2026-09-04T20:00:00",
@@ -367,11 +495,51 @@
       "venue": "De Geusselt"
     },
     {
+      "date": "2026-09-07T00:00:00",
+      "homeTeam": "jong-utrecht",
+      "awayTeam": "fc-eindhoven",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
       "date": "2026-09-07T20:00:00",
       "homeTeam": "jong-psv",
       "awayTeam": "den-bosch",
       "competition": "Keuken Kampioen Divisie",
       "venue": "PSV Campus De Herdgang"
+    },
+    {
+      "date": "2026-09-11T00:00:00",
+      "homeTeam": "emmen",
+      "awayTeam": "graafschap",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "De Oude Meerdijk",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-09-11T00:00:00",
+      "homeTeam": "heracles",
+      "awayTeam": "jong-az",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-09-11T00:00:00",
+      "homeTeam": "nac",
+      "awayTeam": "jong-utrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Rat Verlegh Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-09-11T00:00:00",
+      "homeTeam": "vvv-venlo",
+      "awayTeam": "top-oss",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
     },
     {
       "date": "2026-09-11T20:00:00",
@@ -416,11 +584,35 @@
       "venue": "Kras Stadion"
     },
     {
+      "date": "2026-09-14T00:00:00",
+      "homeTeam": "jong-utrecht",
+      "awayTeam": "jong-ajax",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
       "date": "2026-09-14T20:00:00",
       "homeTeam": "jong-psv",
       "awayTeam": "jong-az",
       "competition": "Keuken Kampioen Divisie",
       "venue": "PSV Campus De Herdgang"
+    },
+    {
+      "date": "2026-09-18T00:00:00",
+      "homeTeam": "almere",
+      "awayTeam": "heracles",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Yanmar Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-09-18T00:00:00",
+      "homeTeam": "jong-utrecht",
+      "awayTeam": "vvv-venlo",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
     },
     {
       "date": "2026-09-18T20:00:00",
@@ -472,11 +664,35 @@
       "venue": "GelreDome"
     },
     {
+      "date": "2026-09-20T00:00:00",
+      "homeTeam": "graafschap",
+      "awayTeam": "nac",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
       "date": "2026-09-25T21:00:00",
       "homeTeam": "dordrecht",
       "awayTeam": "almere",
       "competition": "Keuken Kampioen Divisie",
       "venue": "M-Tech Stadion"
+    },
+    {
+      "date": "2026-09-26T00:00:00",
+      "homeTeam": "heracles",
+      "awayTeam": "vitesse",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-09-26T00:00:00",
+      "homeTeam": "volendam",
+      "awayTeam": "vvv-venlo",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Kras Stadion",
+      "timeTbd": true
     },
     {
       "date": "2026-09-26T20:00:00",
@@ -505,6 +721,30 @@
       "awayTeam": "rkc",
       "competition": "Keuken Kampioen Divisie",
       "venue": "Parkstad Limburg Stadion"
+    },
+    {
+      "date": "2026-09-27T00:00:00",
+      "homeTeam": "graafschap",
+      "awayTeam": "den-bosch",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-10-02T00:00:00",
+      "homeTeam": "helmond",
+      "awayTeam": "heracles",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "GS Staalwerken Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-10-03T00:00:00",
+      "homeTeam": "fc-eindhoven",
+      "awayTeam": "graafschap",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Jan Louwers Stadion",
+      "timeTbd": true
     },
     {
       "date": "2026-10-03T16:30:00",
@@ -542,6 +782,38 @@
       "venue": "Frans Heesen Stadion"
     },
     {
+      "date": "2026-10-04T00:00:00",
+      "homeTeam": "vvv-venlo",
+      "awayTeam": "roda",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-10-09T00:00:00",
+      "homeTeam": "graafschap",
+      "awayTeam": "jong-utrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-10-09T00:00:00",
+      "homeTeam": "heracles",
+      "awayTeam": "rkc",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-10-09T00:00:00",
+      "homeTeam": "jong-ajax",
+      "awayTeam": "vvv-venlo",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Sportpark De Toekomst",
+      "timeTbd": true
+    },
+    {
       "date": "2026-10-09T20:00:00",
       "homeTeam": "almere",
       "awayTeam": "fc-eindhoven",
@@ -591,6 +863,14 @@
       "venue": "Kras Stadion"
     },
     {
+      "date": "2026-10-16T00:00:00",
+      "homeTeam": "vvv-venlo",
+      "awayTeam": "jong-az",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
       "date": "2026-10-16T20:00:00",
       "homeTeam": "den-bosch",
       "awayTeam": "top-oss",
@@ -619,6 +899,14 @@
       "venue": "De Oude Meerdijk"
     },
     {
+      "date": "2026-10-18T00:00:00",
+      "homeTeam": "maastricht",
+      "awayTeam": "heracles",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "De Geusselt",
+      "timeTbd": true
+    },
+    {
       "date": "2026-10-18T12:15:00",
       "homeTeam": "rkc",
       "awayTeam": "volendam",
@@ -626,11 +914,51 @@
       "venue": "Mandemakers Stadion"
     },
     {
+      "date": "2026-10-19T00:00:00",
+      "homeTeam": "jong-ajax",
+      "awayTeam": "graafschap",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Sportpark De Toekomst",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-10-19T00:00:00",
+      "homeTeam": "jong-utrecht",
+      "awayTeam": "roda",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
       "date": "2026-10-19T20:00:00",
       "homeTeam": "jong-psv",
       "awayTeam": "dordrecht",
       "competition": "Keuken Kampioen Divisie",
       "venue": "PSV Campus De Herdgang"
+    },
+    {
+      "date": "2026-10-23T00:00:00",
+      "homeTeam": "graafschap",
+      "awayTeam": "rkc",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-10-23T00:00:00",
+      "homeTeam": "nac",
+      "awayTeam": "heracles",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Rat Verlegh Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-10-23T00:00:00",
+      "homeTeam": "volendam",
+      "awayTeam": "jong-utrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Kras Stadion",
+      "timeTbd": true
     },
     {
       "date": "2026-10-23T20:00:00",
@@ -675,11 +1003,20 @@
       "venue": "GelreDome"
     },
     {
-      "date": "2026-10-30T20:00:00",
-      "homeTeam": "emmen",
-      "awayTeam": "den-bosch",
+      "date": "2026-10-24T00:00:00",
+      "homeTeam": "dordrecht",
+      "awayTeam": "vvv-venlo",
       "competition": "Keuken Kampioen Divisie",
-      "venue": "De Oude Meerdijk"
+      "venue": "M-Tech Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-10-30T00:00:00",
+      "homeTeam": "volendam",
+      "awayTeam": "graafschap",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Kras Stadion",
+      "timeTbd": true
     },
     {
       "date": "2026-10-30T20:00:00",
@@ -703,6 +1040,38 @@
       "venue": "Parkstad Limburg Stadion"
     },
     {
+      "date": "2026-10-31T00:00:00",
+      "homeTeam": "maastricht",
+      "awayTeam": "vvv-venlo",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "De Geusselt",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-11-01T00:00:00",
+      "homeTeam": "emmen",
+      "awayTeam": "den-bosch",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "De Oude Meerdijk",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-11-02T00:00:00",
+      "homeTeam": "heracles",
+      "awayTeam": "top-oss",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-11-02T00:00:00",
+      "homeTeam": "jong-utrecht",
+      "awayTeam": "dordrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
       "date": "2026-11-02T20:00:00",
       "homeTeam": "jong-ajax",
       "awayTeam": "vitesse",
@@ -715,6 +1084,22 @@
       "awayTeam": "nac",
       "competition": "Keuken Kampioen Divisie",
       "venue": "PSV Campus De Herdgang"
+    },
+    {
+      "date": "2026-11-06T00:00:00",
+      "homeTeam": "heracles",
+      "awayTeam": "roda",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-11-06T00:00:00",
+      "homeTeam": "vvv-venlo",
+      "awayTeam": "jong-psv",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
     },
     {
       "date": "2026-11-06T20:00:00",
@@ -752,11 +1137,43 @@
       "venue": "Frans Heesen Stadion"
     },
     {
+      "date": "2026-11-07T00:00:00",
+      "homeTeam": "den-bosch",
+      "awayTeam": "jong-utrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Stadion De Vliert",
+      "timeTbd": true
+    },
+    {
       "date": "2026-11-08T16:45:00",
       "homeTeam": "emmen",
       "awayTeam": "maastricht",
       "competition": "Keuken Kampioen Divisie",
       "venue": "De Oude Meerdijk"
+    },
+    {
+      "date": "2026-11-14T00:00:00",
+      "homeTeam": "dordrecht",
+      "awayTeam": "heracles",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "M-Tech Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-11-14T00:00:00",
+      "homeTeam": "graafschap",
+      "awayTeam": "top-oss",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-11-14T00:00:00",
+      "homeTeam": "vvv-venlo",
+      "awayTeam": "fc-eindhoven",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
     },
     {
       "date": "2026-11-14T16:30:00",
@@ -794,18 +1211,43 @@
       "venue": "De Geusselt"
     },
     {
+      "date": "2026-11-20T00:00:00",
+      "homeTeam": "den-bosch",
+      "awayTeam": "vvv-venlo",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Stadion De Vliert",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-11-20T00:00:00",
+      "homeTeam": "graafschap",
+      "awayTeam": "maastricht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-11-20T00:00:00",
+      "homeTeam": "heracles",
+      "awayTeam": "jong-psv",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-11-20T00:00:00",
+      "homeTeam": "jong-utrecht",
+      "awayTeam": "emmen",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
       "date": "2026-11-20T20:00:00",
       "homeTeam": "almere",
       "awayTeam": "nac",
       "competition": "Keuken Kampioen Divisie",
       "venue": "Yanmar Stadion"
-    },
-    {
-      "date": "2026-11-20T20:00:00",
-      "homeTeam": "volendam",
-      "awayTeam": "jong-ajax",
-      "competition": "Keuken Kampioen Divisie",
-      "venue": "Kras Stadion"
     },
     {
       "date": "2026-11-20T20:00:00",
@@ -829,11 +1271,34 @@
       "venue": "GelreDome"
     },
     {
+      "date": "2026-11-20T20:00:00",
+      "homeTeam": "volendam",
+      "awayTeam": "jong-ajax",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Kras Stadion"
+    },
+    {
       "date": "2026-11-21T16:30:00",
       "homeTeam": "fc-eindhoven",
       "awayTeam": "rkc",
       "competition": "Keuken Kampioen Divisie",
       "venue": "Jan Louwers Stadion"
+    },
+    {
+      "date": "2026-11-23T00:00:00",
+      "homeTeam": "jong-psv",
+      "awayTeam": "jong-utrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "PSV Campus De Herdgang",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-11-23T00:00:00",
+      "homeTeam": "vitesse",
+      "awayTeam": "graafschap",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "GelreDome",
+      "timeTbd": true
     },
     {
       "date": "2026-11-23T20:00:00",
@@ -843,18 +1308,12 @@
       "venue": "Sportpark De Toekomst"
     },
     {
-      "date": "2026-11-27T20:00:00",
-      "homeTeam": "dordrecht",
-      "awayTeam": "vitesse",
+      "date": "2026-11-27T00:00:00",
+      "homeTeam": "jong-ajax",
+      "awayTeam": "heracles",
       "competition": "Keuken Kampioen Divisie",
-      "venue": "M-Tech Stadion"
-    },
-    {
-      "date": "2026-11-27T20:00:00",
-      "homeTeam": "jong-az",
-      "awayTeam": "top-oss",
-      "competition": "Keuken Kampioen Divisie",
-      "venue": "AFAS Trainingscomplex"
+      "venue": "Sportpark De Toekomst",
+      "timeTbd": true
     },
     {
       "date": "2026-11-27T20:00:00",
@@ -871,25 +1330,28 @@
       "venue": "Rat Verlegh Stadion"
     },
     {
-      "date": "2026-11-28T16:30:00",
-      "homeTeam": "emmen",
-      "awayTeam": "helmond",
+      "date": "2026-11-29T00:00:00",
+      "homeTeam": "roda",
+      "awayTeam": "graafschap",
       "competition": "Keuken Kampioen Divisie",
-      "venue": "De Oude Meerdijk"
+      "venue": "Parkstad Limburg Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2026-11-29T12:15:00",
-      "homeTeam": "volendam",
-      "awayTeam": "fc-eindhoven",
+      "date": "2026-12-04T00:00:00",
+      "homeTeam": "helmond",
+      "awayTeam": "jong-utrecht",
       "competition": "Keuken Kampioen Divisie",
-      "venue": "Kras Stadion"
+      "venue": "GS Staalwerken Stadion",
+      "timeTbd": true
     },
     {
-      "date": "2026-12-04T20:00:00",
-      "homeTeam": "den-bosch",
-      "awayTeam": "jong-ajax",
+      "date": "2026-12-04T00:00:00",
+      "homeTeam": "vitesse",
+      "awayTeam": "vvv-venlo",
       "competition": "Keuken Kampioen Divisie",
-      "venue": "Stadion De Vliert"
+      "venue": "GelreDome",
+      "timeTbd": true
     },
     {
       "date": "2026-12-04T20:00:00",
@@ -913,6 +1375,22 @@
       "venue": "Frans Heesen Stadion"
     },
     {
+      "date": "2026-12-06T00:00:00",
+      "homeTeam": "den-bosch",
+      "awayTeam": "jong-ajax",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Stadion De Vliert",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-12-06T00:00:00",
+      "homeTeam": "heracles",
+      "awayTeam": "emmen",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
       "date": "2026-12-06T12:15:00",
       "homeTeam": "fc-eindhoven",
       "awayTeam": "roda",
@@ -925,6 +1403,78 @@
       "awayTeam": "volendam",
       "competition": "Keuken Kampioen Divisie",
       "venue": "Rat Verlegh Stadion"
+    },
+    {
+      "date": "2026-12-07T00:00:00",
+      "homeTeam": "dordrecht",
+      "awayTeam": "vitesse",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "M-Tech Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-12-07T00:00:00",
+      "homeTeam": "jong-az",
+      "awayTeam": "top-oss",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "AFAS Trainingscomplex",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-12-07T00:00:00",
+      "homeTeam": "jong-psv",
+      "awayTeam": "graafschap",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "PSV Campus De Herdgang",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-12-07T00:00:00",
+      "homeTeam": "jong-utrecht",
+      "awayTeam": "almere",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-12-08T00:00:00",
+      "homeTeam": "vvv-venlo",
+      "awayTeam": "rkc",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-12-11T00:00:00",
+      "homeTeam": "almere",
+      "awayTeam": "vvv-venlo",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Yanmar Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-12-11T00:00:00",
+      "homeTeam": "graafschap",
+      "awayTeam": "dordrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-12-11T00:00:00",
+      "homeTeam": "heracles",
+      "awayTeam": "volendam",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-12-11T00:00:00",
+      "homeTeam": "jong-utrecht",
+      "awayTeam": "rkc",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
     },
     {
       "date": "2026-12-11T20:00:00",
@@ -969,11 +1519,36 @@
       "venue": "GelreDome"
     },
     {
-      "date": "2026-12-18T20:00:00",
-      "homeTeam": "almere",
-      "awayTeam": "vitesse",
+      "date": "2026-12-14T00:00:00",
+      "homeTeam": "emmen",
+      "awayTeam": "helmond",
       "competition": "Keuken Kampioen Divisie",
-      "venue": "Yanmar Stadion"
+      "venue": "De Oude Meerdijk",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-12-14T00:00:00",
+      "homeTeam": "volendam",
+      "awayTeam": "fc-eindhoven",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Kras Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-12-18T00:00:00",
+      "homeTeam": "graafschap",
+      "awayTeam": "heracles",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-12-18T00:00:00",
+      "homeTeam": "jong-psv",
+      "awayTeam": "fc-eindhoven",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "PSV Campus De Herdgang",
+      "timeTbd": true
     },
     {
       "date": "2026-12-18T20:00:00",
@@ -981,13 +1556,6 @@
       "awayTeam": "den-bosch",
       "competition": "Keuken Kampioen Divisie",
       "venue": "M-Tech Stadion"
-    },
-    {
-      "date": "2026-12-18T20:00:00",
-      "homeTeam": "volendam",
-      "awayTeam": "emmen",
-      "competition": "Keuken Kampioen Divisie",
-      "venue": "Kras Stadion"
     },
     {
       "date": "2026-12-18T20:00:00",
@@ -1018,11 +1586,34 @@
       "venue": "Mandemakers Stadion"
     },
     {
-      "date": "2026-12-21T20:00:00",
-      "homeTeam": "jong-psv",
-      "awayTeam": "fc-eindhoven",
+      "date": "2026-12-18T20:00:00",
+      "homeTeam": "volendam",
+      "awayTeam": "emmen",
       "competition": "Keuken Kampioen Divisie",
-      "venue": "PSV Campus De Herdgang"
+      "venue": "Kras Stadion"
+    },
+    {
+      "date": "2026-12-19T00:00:00",
+      "homeTeam": "almere",
+      "awayTeam": "vitesse",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Yanmar Stadion",
+      "timeTbd": true
+    },
+    {
+      "date": "2026-12-19T00:00:00",
+      "homeTeam": "vvv-venlo",
+      "awayTeam": "jong-utrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "",
+      "timeTbd": true
+    },
+    {
+      "date": "2027-01-08T20:00:00",
+      "homeTeam": "den-bosch",
+      "awayTeam": "graafschap",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Stadion De Vliert"
     },
     {
       "date": "2027-01-08T20:00:00",
@@ -1030,6 +1621,13 @@
       "awayTeam": "jong-az",
       "competition": "Keuken Kampioen Divisie",
       "venue": "Jan Louwers Stadion"
+    },
+    {
+      "date": "2027-01-08T20:00:00",
+      "homeTeam": "roda",
+      "awayTeam": "vvv-venlo",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Parkstad Limburg Stadion"
     },
     {
       "date": "2027-01-08T20:00:00",
@@ -1044,6 +1642,13 @@
       "awayTeam": "rkc",
       "competition": "Keuken Kampioen Divisie",
       "venue": "De Oude Meerdijk"
+    },
+    {
+      "date": "2027-01-10T12:15:00",
+      "homeTeam": "heracles",
+      "awayTeam": "nac",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
     },
     {
       "date": "2027-01-10T16:45:00",
@@ -1065,6 +1670,27 @@
       "awayTeam": "almere",
       "competition": "Keuken Kampioen Divisie",
       "venue": "PSV Campus De Herdgang"
+    },
+    {
+      "date": "2027-01-11T20:00:00",
+      "homeTeam": "jong-utrecht",
+      "awayTeam": "maastricht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
+    },
+    {
+      "date": "2027-01-15T20:00:00",
+      "homeTeam": "dordrecht",
+      "awayTeam": "jong-utrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "M-Tech Stadion"
+    },
+    {
+      "date": "2027-01-15T20:00:00",
+      "homeTeam": "graafschap",
+      "awayTeam": "fc-eindhoven",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
     },
     {
       "date": "2027-01-15T20:00:00",
@@ -1102,6 +1728,13 @@
       "venue": "GelreDome"
     },
     {
+      "date": "2027-01-15T20:00:00",
+      "homeTeam": "vvv-venlo",
+      "awayTeam": "volendam",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
+    },
+    {
       "date": "2027-01-16T16:30:00",
       "homeTeam": "almere",
       "awayTeam": "emmen",
@@ -1109,11 +1742,11 @@
       "venue": "Yanmar Stadion"
     },
     {
-      "date": "2027-01-22T20:00:00",
-      "homeTeam": "fc-eindhoven",
-      "awayTeam": "almere",
+      "date": "2027-01-18T20:00:00",
+      "homeTeam": "jong-az",
+      "awayTeam": "heracles",
       "competition": "Keuken Kampioen Divisie",
-      "venue": "Jan Louwers Stadion"
+      "venue": "AFAS Trainingscomplex"
     },
     {
       "date": "2027-01-22T20:00:00",
@@ -1124,10 +1757,31 @@
     },
     {
       "date": "2027-01-22T20:00:00",
+      "homeTeam": "fc-eindhoven",
+      "awayTeam": "almere",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Jan Louwers Stadion"
+    },
+    {
+      "date": "2027-01-22T20:00:00",
+      "homeTeam": "heracles",
+      "awayTeam": "helmond",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
+    },
+    {
+      "date": "2027-01-22T20:00:00",
       "homeTeam": "roda",
       "awayTeam": "dordrecht",
       "competition": "Keuken Kampioen Divisie",
       "venue": "Parkstad Limburg Stadion"
+    },
+    {
+      "date": "2027-01-22T20:00:00",
+      "homeTeam": "top-oss",
+      "awayTeam": "vvv-venlo",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Frans Heesen Stadion"
     },
     {
       "date": "2027-01-22T20:00:00",
@@ -1158,11 +1812,18 @@
       "venue": "AFAS Trainingscomplex"
     },
     {
-      "date": "2027-01-29T20:00:00",
-      "homeTeam": "fc-eindhoven",
-      "awayTeam": "den-bosch",
+      "date": "2027-01-25T20:00:00",
+      "homeTeam": "jong-utrecht",
+      "awayTeam": "graafschap",
       "competition": "Keuken Kampioen Divisie",
-      "venue": "Jan Louwers Stadion"
+      "venue": ""
+    },
+    {
+      "date": "2027-01-29T20:00:00",
+      "homeTeam": "almere",
+      "awayTeam": "jong-utrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Yanmar Stadion"
     },
     {
       "date": "2027-01-29T20:00:00",
@@ -1173,10 +1834,17 @@
     },
     {
       "date": "2027-01-29T20:00:00",
-      "homeTeam": "volendam",
-      "awayTeam": "jong-az",
+      "homeTeam": "fc-eindhoven",
+      "awayTeam": "den-bosch",
       "competition": "Keuken Kampioen Divisie",
-      "venue": "Kras Stadion"
+      "venue": "Jan Louwers Stadion"
+    },
+    {
+      "date": "2027-01-29T20:00:00",
+      "homeTeam": "graafschap",
+      "awayTeam": "helmond",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
     },
     {
       "date": "2027-01-29T20:00:00",
@@ -1191,6 +1859,27 @@
       "awayTeam": "top-oss",
       "competition": "Keuken Kampioen Divisie",
       "venue": "Rat Verlegh Stadion"
+    },
+    {
+      "date": "2027-01-29T20:00:00",
+      "homeTeam": "volendam",
+      "awayTeam": "jong-az",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Kras Stadion"
+    },
+    {
+      "date": "2027-01-29T20:00:00",
+      "homeTeam": "vvv-venlo",
+      "awayTeam": "dordrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
+    },
+    {
+      "date": "2027-01-30T16:30:00",
+      "homeTeam": "roda",
+      "awayTeam": "heracles",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Parkstad Limburg Stadion"
     },
     {
       "date": "2027-02-01T20:00:00",
@@ -1222,17 +1911,31 @@
     },
     {
       "date": "2027-02-05T20:00:00",
-      "homeTeam": "vitesse",
-      "awayTeam": "fc-eindhoven",
+      "homeTeam": "heracles",
+      "awayTeam": "vvv-venlo",
       "competition": "Keuken Kampioen Divisie",
-      "venue": "GelreDome"
+      "venue": ""
     },
     {
-      "date": "2027-02-06T16:30:00",
+      "date": "2027-02-05T20:00:00",
+      "homeTeam": "rkc",
+      "awayTeam": "graafschap",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Mandemakers Stadion"
+    },
+    {
+      "date": "2027-02-05T20:00:00",
       "homeTeam": "volendam",
       "awayTeam": "almere",
       "competition": "Keuken Kampioen Divisie",
       "venue": "Kras Stadion"
+    },
+    {
+      "date": "2027-02-06T16:30:00",
+      "homeTeam": "vitesse",
+      "awayTeam": "fc-eindhoven",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "GelreDome"
     },
     {
       "date": "2027-02-08T20:00:00",
@@ -1247,6 +1950,13 @@
       "awayTeam": "roda",
       "competition": "Keuken Kampioen Divisie",
       "venue": "AFAS Trainingscomplex"
+    },
+    {
+      "date": "2027-02-08T20:00:00",
+      "homeTeam": "jong-utrecht",
+      "awayTeam": "top-oss",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
     },
     {
       "date": "2027-02-12T20:00:00",
@@ -1264,6 +1974,13 @@
     },
     {
       "date": "2027-02-12T20:00:00",
+      "homeTeam": "graafschap",
+      "awayTeam": "emmen",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
+    },
+    {
+      "date": "2027-02-12T20:00:00",
       "homeTeam": "nac",
       "awayTeam": "dordrecht",
       "competition": "Keuken Kampioen Divisie",
@@ -1271,10 +1988,31 @@
     },
     {
       "date": "2027-02-12T20:00:00",
+      "homeTeam": "rkc",
+      "awayTeam": "heracles",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Mandemakers Stadion"
+    },
+    {
+      "date": "2027-02-12T20:00:00",
+      "homeTeam": "roda",
+      "awayTeam": "jong-utrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Parkstad Limburg Stadion"
+    },
+    {
+      "date": "2027-02-12T20:00:00",
       "homeTeam": "top-oss",
       "awayTeam": "jong-az",
       "competition": "Keuken Kampioen Divisie",
       "venue": "Frans Heesen Stadion"
+    },
+    {
+      "date": "2027-02-12T20:00:00",
+      "homeTeam": "vvv-venlo",
+      "awayTeam": "vitesse",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
     },
     {
       "date": "2027-02-13T16:30:00",
@@ -1292,10 +2030,31 @@
     },
     {
       "date": "2027-02-19T20:00:00",
+      "homeTeam": "dordrecht",
+      "awayTeam": "graafschap",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "M-Tech Stadion"
+    },
+    {
+      "date": "2027-02-19T20:00:00",
       "homeTeam": "emmen",
       "awayTeam": "fc-eindhoven",
       "competition": "Keuken Kampioen Divisie",
       "venue": "De Oude Meerdijk"
+    },
+    {
+      "date": "2027-02-19T20:00:00",
+      "homeTeam": "top-oss",
+      "awayTeam": "heracles",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Frans Heesen Stadion"
+    },
+    {
+      "date": "2027-02-19T20:00:00",
+      "homeTeam": "vitesse",
+      "awayTeam": "roda",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "GelreDome"
     },
     {
       "date": "2027-02-19T20:00:00",
@@ -1306,10 +2065,10 @@
     },
     {
       "date": "2027-02-19T20:00:00",
-      "homeTeam": "vitesse",
-      "awayTeam": "roda",
+      "homeTeam": "vvv-venlo",
+      "awayTeam": "almere",
       "competition": "Keuken Kampioen Divisie",
-      "venue": "GelreDome"
+      "venue": ""
     },
     {
       "date": "2027-02-20T16:30:00",
@@ -1333,6 +2092,13 @@
       "venue": "AFAS Trainingscomplex"
     },
     {
+      "date": "2027-02-22T20:00:00",
+      "homeTeam": "jong-utrecht",
+      "awayTeam": "jong-psv",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
+    },
+    {
       "date": "2027-02-26T20:00:00",
       "homeTeam": "almere",
       "awayTeam": "maastricht",
@@ -1355,10 +2121,31 @@
     },
     {
       "date": "2027-02-26T20:00:00",
+      "homeTeam": "graafschap",
+      "awayTeam": "jong-ajax",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
+    },
+    {
+      "date": "2027-02-26T20:00:00",
+      "homeTeam": "heracles",
+      "awayTeam": "jong-utrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
+    },
+    {
+      "date": "2027-02-26T20:00:00",
       "homeTeam": "jong-az",
       "awayTeam": "emmen",
       "competition": "Keuken Kampioen Divisie",
       "venue": "AFAS Trainingscomplex"
+    },
+    {
+      "date": "2027-02-26T20:00:00",
+      "homeTeam": "jong-psv",
+      "awayTeam": "vvv-venlo",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "PSV Campus De Herdgang"
     },
     {
       "date": "2027-02-26T20:00:00",
@@ -1369,17 +2156,17 @@
     },
     {
       "date": "2027-02-26T20:00:00",
-      "homeTeam": "roda",
-      "awayTeam": "fc-eindhoven",
-      "competition": "Keuken Kampioen Divisie",
-      "venue": "Parkstad Limburg Stadion"
-    },
-    {
-      "date": "2027-02-26T20:00:00",
       "homeTeam": "rkc",
       "awayTeam": "helmond",
       "competition": "Keuken Kampioen Divisie",
       "venue": "Mandemakers Stadion"
+    },
+    {
+      "date": "2027-02-26T20:00:00",
+      "homeTeam": "roda",
+      "awayTeam": "fc-eindhoven",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Parkstad Limburg Stadion"
     },
     {
       "date": "2027-03-05T20:00:00",
@@ -1390,10 +2177,10 @@
     },
     {
       "date": "2027-03-05T20:00:00",
-      "homeTeam": "volendam",
-      "awayTeam": "rkc",
+      "homeTeam": "fc-eindhoven",
+      "awayTeam": "jong-utrecht",
       "competition": "Keuken Kampioen Divisie",
-      "venue": "Kras Stadion"
+      "venue": "Jan Louwers Stadion"
     },
     {
       "date": "2027-03-05T20:00:00",
@@ -1410,6 +2197,20 @@
       "venue": "Rat Verlegh Stadion"
     },
     {
+      "date": "2027-03-05T20:00:00",
+      "homeTeam": "volendam",
+      "awayTeam": "rkc",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Kras Stadion"
+    },
+    {
+      "date": "2027-03-05T20:00:00",
+      "homeTeam": "vvv-venlo",
+      "awayTeam": "jong-ajax",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
+    },
+    {
       "date": "2027-03-06T16:30:00",
       "homeTeam": "roda",
       "awayTeam": "top-oss",
@@ -1422,6 +2223,20 @@
       "awayTeam": "den-bosch",
       "competition": "Keuken Kampioen Divisie",
       "venue": "GelreDome"
+    },
+    {
+      "date": "2027-03-07T16:45:00",
+      "homeTeam": "almere",
+      "awayTeam": "graafschap",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Yanmar Stadion"
+    },
+    {
+      "date": "2027-03-08T20:00:00",
+      "homeTeam": "jong-psv",
+      "awayTeam": "heracles",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "PSV Campus De Herdgang"
     },
     {
       "date": "2027-03-12T20:00:00",
@@ -1439,10 +2254,24 @@
     },
     {
       "date": "2027-03-12T20:00:00",
+      "homeTeam": "graafschap",
+      "awayTeam": "volendam",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
+    },
+    {
+      "date": "2027-03-12T20:00:00",
       "homeTeam": "helmond",
       "awayTeam": "roda",
       "competition": "Keuken Kampioen Divisie",
       "venue": "GS Staalwerken Stadion"
+    },
+    {
+      "date": "2027-03-12T20:00:00",
+      "homeTeam": "heracles",
+      "awayTeam": "maastricht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
     },
     {
       "date": "2027-03-12T20:00:00",
@@ -1466,6 +2295,20 @@
       "venue": "Sportpark De Toekomst"
     },
     {
+      "date": "2027-03-15T20:00:00",
+      "homeTeam": "jong-az",
+      "awayTeam": "vvv-venlo",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "AFAS Trainingscomplex"
+    },
+    {
+      "date": "2027-03-15T20:00:00",
+      "homeTeam": "jong-utrecht",
+      "awayTeam": "nac",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
+    },
+    {
       "date": "2027-03-19T20:00:00",
       "homeTeam": "almere",
       "awayTeam": "dordrecht",
@@ -1474,17 +2317,24 @@
     },
     {
       "date": "2027-03-19T20:00:00",
+      "homeTeam": "den-bosch",
+      "awayTeam": "heracles",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Stadion De Vliert"
+    },
+    {
+      "date": "2027-03-19T20:00:00",
+      "homeTeam": "emmen",
+      "awayTeam": "vvv-venlo",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "De Oude Meerdijk"
+    },
+    {
+      "date": "2027-03-19T20:00:00",
       "homeTeam": "fc-eindhoven",
       "awayTeam": "helmond",
       "competition": "Keuken Kampioen Divisie",
       "venue": "Jan Louwers Stadion"
-    },
-    {
-      "date": "2027-03-19T20:00:00",
-      "homeTeam": "volendam",
-      "awayTeam": "jong-psv",
-      "competition": "Keuken Kampioen Divisie",
-      "venue": "Kras Stadion"
     },
     {
       "date": "2027-03-19T20:00:00",
@@ -1506,6 +2356,27 @@
       "awayTeam": "jong-ajax",
       "competition": "Keuken Kampioen Divisie",
       "venue": "Parkstad Limburg Stadion"
+    },
+    {
+      "date": "2027-03-19T20:00:00",
+      "homeTeam": "vitesse",
+      "awayTeam": "jong-utrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "GelreDome"
+    },
+    {
+      "date": "2027-03-19T20:00:00",
+      "homeTeam": "volendam",
+      "awayTeam": "jong-psv",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Kras Stadion"
+    },
+    {
+      "date": "2027-03-20T16:30:00",
+      "homeTeam": "maastricht",
+      "awayTeam": "graafschap",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "De Geusselt"
     },
     {
       "date": "2027-04-02T20:00:00",
@@ -1536,11 +2407,32 @@
       "venue": "Frans Heesen Stadion"
     },
     {
-      "date": "2027-04-05T20:00:00",
-      "homeTeam": "jong-psv",
-      "awayTeam": "rkc",
+      "date": "2027-04-02T20:00:00",
+      "homeTeam": "vvv-venlo",
+      "awayTeam": "nac",
       "competition": "Keuken Kampioen Divisie",
-      "venue": "PSV Campus De Herdgang"
+      "venue": ""
+    },
+    {
+      "date": "2027-04-03T16:30:00",
+      "homeTeam": "heracles",
+      "awayTeam": "fc-eindhoven",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
+    },
+    {
+      "date": "2027-04-04T16:45:00",
+      "homeTeam": "graafschap",
+      "awayTeam": "roda",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
+    },
+    {
+      "date": "2027-04-05T20:00:00",
+      "homeTeam": "jong-ajax",
+      "awayTeam": "jong-utrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Sportpark De Toekomst"
     },
     {
       "date": "2027-04-05T20:00:00",
@@ -1548,6 +2440,13 @@
       "awayTeam": "vitesse",
       "competition": "Keuken Kampioen Divisie",
       "venue": "AFAS Trainingscomplex"
+    },
+    {
+      "date": "2027-04-05T20:00:00",
+      "homeTeam": "jong-psv",
+      "awayTeam": "rkc",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "PSV Campus De Herdgang"
     },
     {
       "date": "2027-04-09T20:00:00",
@@ -1572,6 +2471,13 @@
     },
     {
       "date": "2027-04-09T20:00:00",
+      "homeTeam": "emmen",
+      "awayTeam": "vitesse",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "De Oude Meerdijk"
+    },
+    {
+      "date": "2027-04-09T20:00:00",
       "homeTeam": "fc-eindhoven",
       "awayTeam": "top-oss",
       "competition": "Keuken Kampioen Divisie",
@@ -1579,10 +2485,17 @@
     },
     {
       "date": "2027-04-09T20:00:00",
-      "homeTeam": "emmen",
-      "awayTeam": "vitesse",
+      "homeTeam": "graafschap",
+      "awayTeam": "vvv-venlo",
       "competition": "Keuken Kampioen Divisie",
-      "venue": "De Oude Meerdijk"
+      "venue": ""
+    },
+    {
+      "date": "2027-04-10T16:30:00",
+      "homeTeam": "volendam",
+      "awayTeam": "heracles",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Kras Stadion"
     },
     {
       "date": "2027-04-11T16:45:00",
@@ -1599,11 +2512,25 @@
       "venue": "Sportpark De Toekomst"
     },
     {
+      "date": "2027-04-12T20:00:00",
+      "homeTeam": "jong-utrecht",
+      "awayTeam": "jong-az",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
+    },
+    {
       "date": "2027-04-16T20:00:00",
       "homeTeam": "helmond",
       "awayTeam": "den-bosch",
       "competition": "Keuken Kampioen Divisie",
       "venue": "GS Staalwerken Stadion"
+    },
+    {
+      "date": "2027-04-16T20:00:00",
+      "homeTeam": "heracles",
+      "awayTeam": "jong-ajax",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
     },
     {
       "date": "2027-04-16T20:00:00",
@@ -1634,11 +2561,32 @@
       "venue": "GelreDome"
     },
     {
+      "date": "2027-04-17T16:30:00",
+      "homeTeam": "vvv-venlo",
+      "awayTeam": "maastricht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
+    },
+    {
+      "date": "2027-04-19T20:00:00",
+      "homeTeam": "jong-az",
+      "awayTeam": "graafschap",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "AFAS Trainingscomplex"
+    },
+    {
       "date": "2027-04-19T20:00:00",
       "homeTeam": "jong-psv",
       "awayTeam": "roda",
       "competition": "Keuken Kampioen Divisie",
       "venue": "PSV Campus De Herdgang"
+    },
+    {
+      "date": "2027-04-19T20:00:00",
+      "homeTeam": "jong-utrecht",
+      "awayTeam": "volendam",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
     },
     {
       "date": "2027-04-23T20:00:00",
@@ -1663,10 +2611,17 @@
     },
     {
       "date": "2027-04-23T20:00:00",
-      "homeTeam": "volendam",
-      "awayTeam": "roda",
+      "homeTeam": "emmen",
+      "awayTeam": "heracles",
       "competition": "Keuken Kampioen Divisie",
-      "venue": "Kras Stadion"
+      "venue": "De Oude Meerdijk"
+    },
+    {
+      "date": "2027-04-23T20:00:00",
+      "homeTeam": "fc-eindhoven",
+      "awayTeam": "vvv-venlo",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Jan Louwers Stadion"
     },
     {
       "date": "2027-04-23T20:00:00",
@@ -1676,11 +2631,39 @@
       "venue": "De Geusselt"
     },
     {
+      "date": "2027-04-23T20:00:00",
+      "homeTeam": "volendam",
+      "awayTeam": "roda",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Kras Stadion"
+    },
+    {
       "date": "2027-04-24T16:30:00",
       "homeTeam": "helmond",
       "awayTeam": "jong-ajax",
       "competition": "Keuken Kampioen Divisie",
       "venue": "GS Staalwerken Stadion"
+    },
+    {
+      "date": "2027-04-25T12:15:00",
+      "homeTeam": "graafschap",
+      "awayTeam": "vitesse",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
+    },
+    {
+      "date": "2027-04-25T16:45:00",
+      "homeTeam": "rkc",
+      "awayTeam": "jong-utrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Mandemakers Stadion"
+    },
+    {
+      "date": "2027-04-30T20:00:00",
+      "homeTeam": "heracles",
+      "awayTeam": "almere",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
     },
     {
       "date": "2027-04-30T20:00:00",
@@ -1698,10 +2681,24 @@
     },
     {
       "date": "2027-04-30T20:00:00",
+      "homeTeam": "top-oss",
+      "awayTeam": "graafschap",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Frans Heesen Stadion"
+    },
+    {
+      "date": "2027-04-30T20:00:00",
       "homeTeam": "vitesse",
       "awayTeam": "volendam",
       "competition": "Keuken Kampioen Divisie",
       "venue": "GelreDome"
+    },
+    {
+      "date": "2027-05-01T16:30:00",
+      "homeTeam": "vvv-venlo",
+      "awayTeam": "helmond",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
     },
     {
       "date": "2027-05-03T20:00:00",
@@ -1725,18 +2722,18 @@
       "venue": "PSV Campus De Herdgang"
     },
     {
+      "date": "2027-05-03T20:00:00",
+      "homeTeam": "jong-utrecht",
+      "awayTeam": "den-bosch",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
+    },
+    {
       "date": "2027-05-07T20:00:00",
       "homeTeam": "almere",
       "awayTeam": "jong-az",
       "competition": "Keuken Kampioen Divisie",
       "venue": "Yanmar Stadion"
-    },
-    {
-      "date": "2027-05-07T20:00:00",
-      "homeTeam": "helmond",
-      "awayTeam": "vitesse",
-      "competition": "Keuken Kampioen Divisie",
-      "venue": "GS Staalwerken Stadion"
     },
     {
       "date": "2027-05-07T20:00:00",
@@ -1747,6 +2744,13 @@
     },
     {
       "date": "2027-05-07T20:00:00",
+      "homeTeam": "emmen",
+      "awayTeam": "jong-utrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "De Oude Meerdijk"
+    },
+    {
+      "date": "2027-05-07T20:00:00",
       "homeTeam": "fc-eindhoven",
       "awayTeam": "nac",
       "competition": "Keuken Kampioen Divisie",
@@ -1754,10 +2758,24 @@
     },
     {
       "date": "2027-05-07T20:00:00",
-      "homeTeam": "volendam",
-      "awayTeam": "maastricht",
+      "homeTeam": "graafschap",
+      "awayTeam": "jong-psv",
       "competition": "Keuken Kampioen Divisie",
-      "venue": "Kras Stadion"
+      "venue": ""
+    },
+    {
+      "date": "2027-05-07T20:00:00",
+      "homeTeam": "helmond",
+      "awayTeam": "vitesse",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "GS Staalwerken Stadion"
+    },
+    {
+      "date": "2027-05-07T20:00:00",
+      "homeTeam": "heracles",
+      "awayTeam": "dordrecht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
     },
     {
       "date": "2027-05-07T20:00:00",
@@ -1765,6 +2783,20 @@
       "awayTeam": "top-oss",
       "competition": "Keuken Kampioen Divisie",
       "venue": "Sportpark De Toekomst"
+    },
+    {
+      "date": "2027-05-07T20:00:00",
+      "homeTeam": "rkc",
+      "awayTeam": "vvv-venlo",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Mandemakers Stadion"
+    },
+    {
+      "date": "2027-05-07T20:00:00",
+      "homeTeam": "volendam",
+      "awayTeam": "maastricht",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Kras Stadion"
     },
     {
       "date": "2027-05-14T20:00:00",
@@ -1789,10 +2821,24 @@
     },
     {
       "date": "2027-05-14T20:00:00",
+      "homeTeam": "jong-utrecht",
+      "awayTeam": "helmond",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
+    },
+    {
+      "date": "2027-05-14T20:00:00",
       "homeTeam": "maastricht",
       "awayTeam": "fc-eindhoven",
       "competition": "Keuken Kampioen Divisie",
       "venue": "De Geusselt"
+    },
+    {
+      "date": "2027-05-14T20:00:00",
+      "homeTeam": "nac",
+      "awayTeam": "graafschap",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "Rat Verlegh Stadion"
     },
     {
       "date": "2027-05-14T20:00:00",
@@ -1807,6 +2853,20 @@
       "awayTeam": "volendam",
       "competition": "Keuken Kampioen Divisie",
       "venue": "Frans Heesen Stadion"
+    },
+    {
+      "date": "2027-05-14T20:00:00",
+      "homeTeam": "vitesse",
+      "awayTeam": "heracles",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": "GelreDome"
+    },
+    {
+      "date": "2027-05-14T20:00:00",
+      "homeTeam": "vvv-venlo",
+      "awayTeam": "den-bosch",
+      "competition": "Keuken Kampioen Divisie",
+      "venue": ""
     }
   ]
 }
