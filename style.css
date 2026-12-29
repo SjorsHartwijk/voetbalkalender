@@ -10,6 +10,7 @@
     --card-hover:   #1b2a1c;
     --border:       #243828;
     --border-light: #2e4832;
+    --field-line:   #5b7a60;               /* rand: invoerveld, 3:1 op de achtergrond */
     --text:         #e8f5e9;
     --muted:        #86a88a;
     --muted-light:  #a3c2a6;
@@ -21,7 +22,8 @@
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; accent-color: var(--green); }
+  html { scroll-behavior: smooth; accent-color: var(--green); color-scheme: dark; }
+  [hidden] { display: none !important; }
   ::selection { background: var(--green); color: var(--dark); }
 
   :focus-visible {
@@ -110,6 +112,7 @@
     font-weight: 300;
     line-height: 1.65;
     max-width: 460px;
+    text-wrap: balance;
   }
   /* ── STEP LABEL ─────────────────────────────── */
   .step-label {
@@ -141,91 +144,88 @@
     color: var(--muted-light);
   }
 
-  /* ── COMPETITION TABS ───────────────────────── */
-  .comp-tabs {
+  /* ── CLUB ZOEKEN EN FILTEREN ────────────────── */
+  .club-tools {
     display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+
+  .club-search {
+    position: relative;
+    flex: 1 1 260px;
+  }
+
+  .club-search input {
+    width: 100%;
+    min-height: 54px;   /* even hoog als het filter ernaast */
+    padding: 0 48px;
+    appearance: none;
     background: var(--card);
-    border: 1px solid var(--border);
+    border: 1px solid var(--field-line);
     border-radius: 16px;
-    padding: 4px;
-    gap: 4px;
-    margin-bottom: 40px;
+    color: var(--text);
+    font: 500 16px 'DM Sans', sans-serif;   /* vanaf 16px zoomt een iPhone niet in */
+    transition: border-color .15s;
+  }
+  .club-search input::placeholder { color: var(--muted-light); font-weight: 400; opacity: 1; }
+  .club-search input::-webkit-search-cancel-button { display: none; }   /* eigen, grotere wisknop */
+  @media (hover: hover) { .club-search input:hover { border-color: var(--muted); } }
+  .club-search input:focus-visible {
+    border-color: var(--green);
+    outline: 1px solid var(--green);
+    outline-offset: 0;
   }
 
-  .comp-tab {
-    flex: 1;
-    min-width: 0;
-    min-height: 44px;
-    padding: 13px 10px;
-    border-radius: 12px;
-    border: none;
-    background: transparent;
-    cursor: pointer;
-    text-align: center;
-    font-family: 'DM Sans', sans-serif;
-    transition: background .15s;
-  }
-
-  .comp-tab .t-name {
-    display: block;
-    font-size: 13px;
-    font-weight: 600;
+  .club-search-icon {
+    position: absolute;
+    top: 17px;
+    left: 16px;
     color: var(--muted-light);
-    white-space: nowrap;
-    transition: color .2s;
+    pointer-events: none;
   }
 
-  .comp-tab .t-sub {
-    display: block;
-    font-size: 12px;
-    color: var(--muted);
-    margin-top: 2px;
-    white-space: nowrap;
+  .club-search-clear {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border: none;
+    border-radius: 12px;
+    background: none;
+    color: var(--muted-light);
+    cursor: pointer;
+    transition: background .15s, color .15s;
+  }
+  @media (hover: hover) { .club-search-clear:hover { background: var(--card-hover); color: var(--text); } }
+  .club-search-clear:active { background: var(--card-hover); }
+
+  /* het filter is een hulpmiddel, geen stap: rustiger dan de felgroene keuzes */
+  .comp-filter .fsw-btn.active {
+    background: var(--green-tint);
+    color: var(--green);
+    box-shadow: none;
   }
 
-  .comp-tab.active {
-    background: var(--green);
+  .no-clubs {
+    padding: 28px 20px 36px;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--muted-light);
+    overflow-wrap: anywhere;
+    text-wrap: balance;
   }
-
-  .comp-tab.active .t-name { color: var(--dark); font-weight: 700; }
-  .comp-tab.active .t-sub  { color: var(--dark); }
-
-  @media (hover: hover) {
-    .comp-tab:not(.active):hover { background: var(--card-hover); }
-    .comp-tab:not(.active):hover .t-name { color: var(--text); }
-  }
-  .comp-tab:not(.active):active { background: var(--card-hover); }
-
-  /* Vertical tabs on mobile */
-  @media (max-width: 600px) {
-    .comp-tabs {
-      flex-direction: column;
-    }
-
-    .comp-tab {
-      text-align: left;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 13px 16px;
-    }
-
-    .comp-tab .t-name {
-      white-space: normal;
-      flex: 1;
-    }
-
-    .comp-tab .t-sub {
-      margin-top: 0;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-  }
+  .no-clubs .btn-dl { display: inline-flex; margin-top: 14px; }
 
   /* ── CLUBS ──────────────────────────────────── */
   .clubs-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(152px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
     gap: 10px;
     margin-bottom: 16px;
   }
@@ -309,14 +309,14 @@
 
   /* ── FILTER SWITCH ──────────────────────────── */
   .filter-bar {
-    display: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
     margin-bottom: 40px;
     animation: fadeUp .3s var(--ease-out) backwards;
   }
 
   #filter-step-label { margin-top: 40px; scroll-margin-top: 16px; }
-
-  .filter-bar.visible { display: flex; }
 
   .filter-switch {
     display: flex;
@@ -375,8 +375,7 @@
   }
 
   /* ── DOWNLOAD SECTION ───────────────────────── */
-  #dl-section { display: none; animation: fadeUp .3s .06s var(--ease-out) backwards; }
-  #dl-section.visible { display: block; }
+  #dl-section { animation: fadeUp .3s .06s var(--ease-out) backwards; }
   .club-notice {
     margin: -4px 0 16px;
     font-size: 14px;
@@ -569,8 +568,6 @@
   }
   .dl-row + .phone-note { margin: 14px 0 0; }
 
-  .btn-dl[hidden] { display: none; }
-
   .btn-dl {
     display: flex;
     align-items: center;
@@ -690,8 +687,8 @@
 
   /* Hoog contrast (Windows): achtergrondkleuren vallen weg, dus toon de keuze met een rand. */
   @media (forced-colors: active) {
-    .comp-tab, .fsw-btn { border: 1px solid ButtonBorder; }
-    .comp-tab.active, .fsw-btn.active, .club-card.selected { outline: 3px solid Highlight; outline-offset: -3px; }
+    .fsw-btn { border: 1px solid ButtonBorder; }
+    .fsw-btn.active, .club-card.selected { outline: 3px solid Highlight; outline-offset: -3px; }
     .match-row.is-played .match-comp { border: 1px solid; }
   }
 
@@ -715,9 +712,8 @@
 
     .filter-bar { margin-bottom: 32px; }
 
-    .filter-switch {
-      width: 100%;
-    }
+    /* naast elkaar als het past, anders elk een hele regel */
+    .filter-switch { flex: 1 1 auto; }
 
     .fsw-btn {
       flex: 1;
@@ -734,6 +730,13 @@
       font-size: 12px;
       padding: 2px 6px;
     }
+  }
+
+  /* Divisiefilter: twee bij twee zodra vier naast elkaar niet meer past */
+  @media (max-width: 600px) {
+    .club-tools { gap: 10px; }
+    .comp-filter { display: grid; grid-template-columns: auto auto; }
+    .comp-filter .fsw-btn { padding: 6px 8px; white-space: normal; text-align: center; line-height: 1.25; }
   }
 
   /* Mobile (≤ 520px) */
@@ -755,7 +758,9 @@
 
   /* Small mobile (≤ 480px) */
   @media (max-width: 480px) {
-    .clubs-grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+    /* drie clubs naast elkaar, zodat de lijst niet te lang wordt */
+    .clubs-grid { grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 8px; }
+    .club-card { padding: 16px 6px 12px; }
 
     /* datum boven, tijd eronder: elke rij even hoog en de clubnamen op één lijn */
     .match-row {
@@ -773,16 +778,14 @@
 
   }
 
-  /* Filterknoppen passen hier niet meer naast elkaar */
-  @media (max-width: 400px) {
-    .filter-switch { flex-direction: column; }
-    .fsw-btn { flex: none; justify-content: space-between; }
+  /* Alle wedstrijden en Alleen thuis passen hier niet meer naast elkaar */
+  @media (max-width: 350px) {
+    .match-filter { flex-direction: column; }
+    .match-filter .fsw-btn { flex: none; justify-content: space-between; }
   }
 
   /* Very small (≤ 360px) */
   @media (max-width: 360px) {
-    .clubs-grid { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); }
-
     .step-label {
       gap: 8px;
     }

@@ -57,7 +57,32 @@ function isPlayed(m) {
     : m.date <= amsterdam(new Date(Date.now() - 7200000));
 }
 
-const COMPETITIONS = ["eredivisie", "kkd", "vrouwen"];
+// Een abonnement volgt de club: na promotie of degradatie staat die in de andere divisie.
+// Een club moet daarvoor in beide bestanden dezelfde id houden. Links van de site bevatten
+// alleen de club; in oudere abonnementen staat ook de divisie van toen (comp).
+const LEVELS = {
+  eredivisie: ["eredivisie", "kkd"],
+  kkd: ["kkd", "eredivisie"],
+  vrouwen: ["vrouwen"]
+};
+
+function readCompetition(comp) {
+  return JSON.parse(fs.readFileSync(path.join(process.cwd(), `${comp}.json`), "utf8"));
+}
+
+// Staat de club in beide divisies (het ene bestand is al bijgewerkt, het andere nog niet),
+// dan telt het nieuwste seizoen; bij gelijk seizoen de divisie uit de link.
+function findClub(requested, club) {
+  let found = null;
+  for (const comp of LEVELS[requested] ?? Object.keys(LEVELS)) {
+    const data = readCompetition(comp);
+    const team = data.teams.find(t => t.id === club);
+    if (team && (!found || data.competition.season > found.data.competition.season)) {
+      found = { comp, data, team };
+    }
+  }
+  return found;
+}
 
 function buildICS(matches, calendarName, titleSuffix = "") {
 
@@ -117,33 +142,27 @@ function buildICS(matches, calendarName, titleSuffix = "") {
 export default async function handler(req, res) {
 
   const {
-    comp,
+    comp: requested,
     club,
     filter = "all",
     dl
   } = req.query;
 
-  if (!comp || !club) {
+  if (!club) {
     return res.status(400).send("Missing parameters");
   }
 
-  if (!COMPETITIONS.includes(comp)) {
+  if (requested && !Object.hasOwn(LEVELS, requested)) {
     return res.status(404).send("Competition not found");
   }
 
-  const raw = fs.readFileSync(
-    path.join(process.cwd(), `${comp}.json`),
-    "utf8"
-  );
-  const data = JSON.parse(raw);
+  const found = findClub(requested, club);
 
-  const team = data.teams.find(
-    t => t.id === club
-  );
-
-  if (!team) {
+  if (!found) {
     return res.status(404).send("Club not found");
   }
+
+  const { comp, data, team } = found;
 
   const teamName = id =>
     data.teams.find(t => t.id === id)?.name || id;

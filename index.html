@@ -45,45 +45,51 @@
 		<main>
 		<p class="sr-only" id="status" role="status"></p>
 
-		<!-- STAP 1 -->
+		<!-- STAP 1: CLUB -->
 		<div class="step-label">
 			<div class="step-num">1</div>
-			<h3 class="step-title" id="step-comp">Kies een competitie</h3>
-		</div>
-		<div class="comp-tabs" id="comp-tabs" role="group" aria-labelledby="step-comp">
-			<button type="button" class="comp-tab active" data-comp="eredivisie" aria-pressed="true">
-				<span class="t-name">Vriendenloterij Eredivisie</span>
-				<span class="t-sub">Heren</span>
-			</button>
-			<button type="button" class="comp-tab" data-comp="kkd" aria-pressed="false">
-				<span class="t-name">Keuken Kampioen Divisie</span>
-				<span class="t-sub">Heren</span>
-			</button>
-			<button type="button" class="comp-tab" data-comp="vrouwen" aria-pressed="false">
-				<span class="t-name">Eurojackpot Vrouwen Eredivisie</span>
-				<span class="t-sub">Vrouwen</span>
-			</button>
-		</div>
-
-		<!-- STAP 2 -->
-		<div class="step-label">
-			<div class="step-num">2</div>
 			<h3 class="step-title" id="step-club">Kies je club</h3>
 		</div>
+		<search class="club-tools" aria-label="Clubs zoeken en filteren">
+			<form class="club-search" id="club-search">
+				<label class="sr-only" for="club-query">Zoek op club of plaats</label>
+				<input type="search" id="club-query" name="q" placeholder="Zoek op club of plaats" autocomplete="off"
+					autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="search">
+				<svg class="club-search-icon" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M13.4 13.4 17.5 17.5M15 8.75a6.25 6.25 0 1 1-12.5 0 6.25 6.25 0 0 1 12.5 0Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+				<button type="button" class="club-search-clear" id="club-clear" aria-label="Wis zoekopdracht" hidden><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+			</form>
+			<div class="filter-switch comp-filter" id="comp-filter" role="group" aria-label="Divisie">
+				<button type="button" class="fsw-btn active" data-comp="all" aria-pressed="true">Alle clubs</button>
+				<button type="button" class="fsw-btn" data-comp="eredivisie" aria-pressed="false">Eredivisie</button>
+				<button type="button" class="fsw-btn" data-comp="kkd" aria-pressed="false">Keuken Kampioen Divisie</button>
+				<button type="button" class="fsw-btn" data-comp="vrouwen" aria-pressed="false">Vrouwen Eredivisie</button>
+			</div>
+		</search>
 		<p class="club-notice" id="club-notice" hidden></p>
 		<div class="clubs-grid" id="clubs-grid" tabindex="-1" role="group" aria-labelledby="step-club">
 			<div class="spinner">
 				<div class="spin"></div>Clubs laden…
 			</div>
 		</div>
+		<div class="no-clubs" id="no-clubs" hidden>
+			<p id="no-clubs-text"></p>
+			<button type="button" class="btn-dl btn-secondary" id="no-clubs-btn"></button>
+		</div>
 
-		<!-- STAP 3: FILTER -->
-		<div class="step-label" id="filter-step-label" style="display:none">
-			<div class="step-num">3</div>
+		<!-- STAP 2 EN 3: zichtbaar zodra er een club is gekozen -->
+		<div id="club-steps" hidden>
+
+		<!-- STAP 2: WEDSTRIJDEN -->
+		<div class="step-label" id="filter-step-label">
+			<div class="step-num">2</div>
 			<h3 class="step-title" id="step-filter" tabindex="-1">Kies je wedstrijden</h3>
 		</div>
-		<div class="filter-bar" id="filter-bar">
-			<div class="filter-switch" role="group" aria-labelledby="step-filter">
+		<div class="filter-bar">
+			<div class="filter-switch" id="team-switch" role="group" aria-label="Team" hidden>
+				<button type="button" class="fsw-btn active" data-team="men" aria-pressed="true">Mannen</button>
+				<button type="button" class="fsw-btn" data-team="women" aria-pressed="false">Vrouwen</button>
+			</div>
+			<div class="filter-switch match-filter" id="match-filter" role="group" aria-labelledby="step-filter">
 				<button type="button" class="fsw-btn active" data-filter="all" aria-pressed="true" id="fsw-all">
 					Alle wedstrijden
 					<span class="fsw-count" id="fsw-count-all">0</span>
@@ -95,10 +101,10 @@
 			</div>
 		</div>
 
-		<!-- STAP 4: DOWNLOAD -->
+		<!-- STAP 3: AGENDA -->
 		<div id="dl-section">
 			<div class="step-label">
-				<div class="step-num">4</div>
+				<div class="step-num">3</div>
 				<h3 class="step-title">Abonneer of download</h3>
 			</div>
 
@@ -145,6 +151,8 @@
 				informatie op de officiële kanalen van je club.</p>
 		</div>
 
+		</div><!-- /club-steps -->
+
 		</main>
 	</div><!-- /wrap -->
 
@@ -158,29 +166,37 @@
 			vrouwen: '/vrouwen.json',
 		};
 
+		const COMP_LABELS = { eredivisie: 'Eredivisie', kkd: 'Keuken Kampioen Divisie', vrouwen: 'Vrouwen Eredivisie' };
+
 		// ─────────────────────────────────────────────────────────
 		// STATE
 		// ─────────────────────────────────────────────────────────
 		const ST = {
-			comp: 'eredivisie',
-			data: null,     // loaded JSON for current comp
-			club: null,     // selected team object
-			matches: [],       // all matches for selected club
-			filter: 'all',    // 'all' | 'home'
+			data: null,          // de geladen JSON per divisie
+			clubs: [],           // elke club één keer, zie mergeClubs
+			comp: 'all',         // divisiefilter: 'all' of een divisie uit JSON_FILES
+			club: null,          // gekozen club
+			team: 'men',         // 'men' | 'women'
+			matches: [],         // alle wedstrijden van het gekozen team
+			filter: 'all',       // 'all' | 'home'
 			showAll: false,      // alle komende wedstrijden
 			showPlayed: false,   // alle gespeelde wedstrijden
 		};
-
-		const COMP_LABELS = { eredivisie: 'Eredivisie', kkd: 'Keuken Kampioen Divisie', vrouwen: 'Eredivisie Vrouwen' };
 
 		// ─────────────────────────────────────────────────────────
 		// UTILS
 		// ─────────────────────────────────────────────────────────
 		const $ = id => document.getElementById(id);
-		const announce = text => { $('status').textContent = text; };
 		const noCrest = img => { img.onerror = null; img.src = '/favicon.svg'; };   // clublogo ontbreekt
 		const fmt = d => new Date(d).toLocaleDateString('nl-NL', { weekday: 'short', day: 'numeric', month: 'short' });
 		const fmtTime = d => new Date(d).toLocaleTimeString('nl-NL', { hour: '2-digit', minute: '2-digit' });
+
+		// Voor schermlezers. Met een pauze blijft het stil tot iemand klaar is met typen.
+		let announcing;
+		function announce(text, delay = 0) {
+			clearTimeout(announcing);
+			announcing = setTimeout(() => { $('status').textContent = text; }, delay);
+		}
 
 		// Speeldata staan als Nederlandse tijd zonder tijdzone; vergelijk ze daarom als tekst
 		// met de klok in Amsterdam. Zelfde regel als isPlayed in api/calendar.js.
@@ -195,110 +211,142 @@
 			? m.date.slice(0, 10) < amsterdam(new Date()).slice(0, 10)
 			: m.date <= amsterdam(new Date(Date.now() - 2 * 60 * 60 * 1000));
 
+		// Zoektekst zonder hoofdletters, accenten en leestekens; "Willem2" wordt "willem 2".
+		const plain = text => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
+			.replace(/([a-z])(\d)/g, '$1 $2').replace(/[^a-z0-9]+/g, ' ').trim();
+
+		// Knoppengroep bijwerken: data-comp, data-team of data-filter.
+		function setActive(group, value) {
+			document.querySelectorAll(`[data-${group}]`).forEach(btn => {
+				const on = btn.dataset[group] === value;
+				btn.classList.toggle('active', on);
+				btn.setAttribute('aria-pressed', on);
+			});
+		}
+
 		// ─────────────────────────────────────────────────────────
 		// LOAD JSON
 		// ─────────────────────────────────────────────────────────
-		let loading = null;   // lopend verzoek; een nieuwe keuze breekt het vorige af
+		let loaded = null;   // lopend of geslaagd verzoek; na een fout weer leeg
 
-		// Geeft true als de clubs er staan; niets als het mislukt of is ingehaald.
-		async function loadCompetition(comp) {
-			loading?.abort();
-			const request = loading = new AbortController();
+		// Geeft true als de clubs er staan, false als het laden mislukt.
+		function clubsLoaded() {
+			return loaded ??= loadClubs().then(ok => {
+				if (!ok) loaded = null;
+				return ok;
+			});
+		}
+
+		async function loadClubs() {
+			const request = new AbortController();
 			const timeout = setTimeout(() => request.abort(), 15000);
 			const grid = $('clubs-grid');
-			ST.data = null;
-			showClubNotice('');
-			announce('Clubs laden…');
 			grid.innerHTML = '<div class="spinner"><div class="spin"></div>Clubs laden…</div>';
-			hideDownload();
-			hideFilter();
 
 			try {
-				const r = await fetch(JSON_FILES[comp], { signal: request.signal });
-				if (!r.ok) throw new Error(`HTTP ${r.status}`);
-				const data = await r.json();
-				if (request !== loading) return;
-				ST.data = data;
-				renderClubs(ST.data.teams);
-				announce(`${ST.data.teams.length} clubs geladen. Kies je club.`);
+				const files = await Promise.all(Object.entries(JSON_FILES).map(async ([comp, file]) => {
+					const r = await fetch(file, { signal: request.signal });
+					if (!r.ok) throw new Error(`${file}: HTTP ${r.status}`);
+					return [comp, await r.json()];
+				}));
+				ST.data = Object.fromEntries(files);
+				ST.clubs = mergeClubs(ST.data);
+				renderClubs();
+				announce(`${ST.clubs.length} clubs geladen. Kies je club.`);
 				return true;
 			} catch (e) {
-				if (request !== loading) return;   // ingehaald door een nieuwere keuze
+				request.abort();   // de andere bestanden hoeven dan ook niet meer
 				console.error(e);
-				announce('');
 				grid.innerHTML = `<div class="error-card" role="alert">
-      <strong>Het speelschema kan nu niet worden geladen.</strong><br>
+      <strong>De clubs kunnen nu niet worden geladen.</strong><br>
       Controleer je internetverbinding en probeer het opnieuw.<br>
-      <button type="button" class="retry-btn" onclick="retry()">Opnieuw proberen</button>
+      <button type="button" class="retry-btn">Opnieuw proberen</button>
     </div>`;
+				return false;
 			} finally {
 				clearTimeout(timeout);
 			}
 		}
 
-		// De knop verdwijnt bij het laden; houd de toetsenbordfocus op dezelfde plek.
-		function retry() {
-			$('clubs-grid').focus({ preventScroll: true });
-			openFromUrl();
+		// Een club staat één keer in de lijst, met een mannenteam, een vrouwenteam of allebei.
+		// Teams van dezelfde club hebben dezelfde id; bij de vrouwen staat er -v achter.
+		function mergeClubs(data) {
+			const clubs = new Map();
+			for (const [comp, { teams, competition }] of Object.entries(data)) {
+				const side = comp === 'vrouwen' ? 'women' : 'men';
+				for (const t of teams) {
+					const id = side === 'women' ? t.id.replace(/-v$/, '') : t.id;
+					const club = clubs.get(id) ?? { id, name: t.name, city: t.city, crest: t.crest };
+					// Staat een club in beide mannendivisies (het ene bestand is al bijgewerkt, het andere
+					// nog niet), dan telt het nieuwste seizoen. Zelfde regel als findClub in api/calendar.js.
+					if (!club[side] || competition.season > data[club[side].comp].competition.season) {
+						club[side] = { comp, id: t.id };
+					}
+					clubs.set(id, club);
+				}
+			}
+			for (const club of clubs.values()) {
+				club.search = ` ${plain(`${club.name} ${club.city ?? ''} ${club.id} ${club.women ? 'vrouwen' : ''}`)}`;
+			}
+			return [...clubs.values()].sort((a, b) => a.name.localeCompare(b.name, 'nl'));
 		}
 
 		// ─────────────────────────────────────────────────────────
-		// RENDER CLUBS
+		// CLUBS: LIJST, ZOEKEN EN DIVISIEFILTER
 		// ─────────────────────────────────────────────────────────
-		function renderClubs(teams) {
-			const sorted = [...teams].sort((a, b) => a.name.localeCompare(b.name, 'nl'));
-			$('clubs-grid').innerHTML = sorted.map((t, i) => `
-    <button type="button" class="club-card ${ST.club?.id === t.id ? 'selected' : ''}"
-         data-id="${t.id}" aria-pressed="${ST.club?.id === t.id}" onclick="selectClub('${t.id}')">
+		function renderClubs() {
+			$('clubs-grid').innerHTML = ST.clubs.map((c, i) => `
+    <button type="button" class="club-card" data-id="${c.id}" aria-pressed="false">
       <span class="club-crest">
-        ${t.crest
-					? `<img src="${t.crest}" alt="" width="44" height="44"${i < 10 ? '' : ' loading="lazy"'} decoding="async" onerror="noCrest(this)">`
-					: '<img src="/favicon.svg" alt="" width="44" height="44">'}
+        <img src="${c.crest || '/favicon.svg'}" alt="" width="44" height="44"${i < 12 ? '' : ' loading="lazy"'} decoding="async" onerror="noCrest(this)">
       </span>
-      <span class="club-name">${t.name}</span>
-      ${t.city ? `<span class="club-city">${t.city}</span>` : ''}
+      <span class="club-name">${c.name}</span>
+      ${c.city ? `<span class="club-city">${c.city}</span>` : ''}
       <span class="club-check" aria-hidden="true"><svg viewBox="0 0 12 12" width="10" height="10"><path d="M2 6.5 4.8 9 10 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
     </button>`).join('');
+			filterClubs();
 		}
 
-		// ─────────────────────────────────────────────────────────
-		// SELECT CLUB
-		// ─────────────────────────────────────────────────────────
-		function selectClub(id, { filter = 'all', fromUrl = false, scroll = true } = {}) {
-			if (!ST.data) return;
-			ST.club = ST.data.teams.find(t => t.id === id);
+		const inComp = (club, comp) => comp === 'all' || club.men?.comp === comp || club.women?.comp === comp;
 
-			ST.filter = filter;
-			ST.showAll = ST.showPlayed = false;
-			if (!ST.club) return;
+		// Verbergt kaarten in plaats van ze opnieuw te maken: clublogo's en focus blijven staan.
+		function filterClubs() {
+			const query = $('club-query').value.trim();
+			$('club-clear').hidden = !query;
+			if (!ST.data) return [];
 
-			markClub(id);
-			showClubNotice('');
-			if (!fromUrl) saveUrl('pushState');
+			const words = plain(query).split(' ').filter(Boolean);
+			const found = ST.clubs.filter(c => words.every(w => c.search.includes(` ${w}`)));
+			const shown = found.filter(c => inComp(c, ST.comp));
+			const ids = new Set(shown.map(c => c.id));
+			document.querySelectorAll('.club-card').forEach(el => { el.hidden = !ids.has(el.dataset.id); });
 
-			// gather matches for this club
-			ST.matches = ST.data.fixtures
-				.filter(f => f.homeTeam === id || f.awayTeam === id)
-				.map(f => ({
-					date: f.date,
-					home: teamName(f.homeTeam),
-					away: teamName(f.awayTeam),
-					homeId: f.homeTeam,
-					awayId: f.awayTeam,
-					competition: f.competition,
-					venue: f.venue || '',
-					timeTbd: !!f.timeTbd,
-					isHome: f.homeTeam === id,
-					played: isPlayed(f),
-				}))
-				.sort((a, b) => new Date(a.date) - new Date(b.date));
+			$('no-clubs').hidden = shown.length > 0;
+			if (!shown.length) {
+				const where = ST.comp === 'all' ? '' : ` in de ${COMP_LABELS[ST.comp]}`;
+				$('no-clubs-text').textContent = `Geen club gevonden voor “${query}”${where}.`;
+				$('no-clubs-btn').textContent = found.length ? 'Zoek in alle divisies' : 'Toon alle clubs';
+				$('no-clubs-btn').dataset.keepQuery = found.length > 0;
+			}
+			return shown;
+		}
 
-			updateFilterBar();
-			showDownload();
+		function setComp(comp) {
+			ST.comp = comp;
+			setActive('comp', comp);
+			markClub();
+			return filterClubs();
+		}
 
-			// Zo gaat het toetsenbord verder bij stap 3 in plaats van bij de volgende club.
-			if (!fromUrl) $('step-filter').focus({ preventScroll: true });
-			if (scroll) setTimeout(() => $('filter-step-label').scrollIntoView({ block: 'start' }), 100);
+		// De gekozen club krijgt een vinkje. Een divisie toont alleen het team dat daarin speelt: heb je de
+		// mannen van Ajax gekozen, dan is Ajax in het filter Vrouwen Eredivisie dus nog niet gekozen.
+		function markClub() {
+			document.querySelectorAll('.club-card').forEach(el => {
+				const on = ST.club?.id === el.dataset.id
+					&& (ST.comp === 'all' || ST.club[ST.team].comp === ST.comp);
+				el.classList.toggle('selected', on);
+				el.setAttribute('aria-pressed', on);
+			});
 		}
 
 		function showClubNotice(text) {
@@ -306,61 +354,143 @@
 			$('club-notice').hidden = !text;
 		}
 
-		function markClub(id) {
-			document.querySelectorAll('.club-card').forEach(el => {
-				el.classList.toggle('selected', el.dataset.id === id);
-				el.setAttribute('aria-pressed', el.dataset.id === id);
-			});
+		const countClubs = n => n === 1 ? '1 club' : `${n || 'Geen'} clubs`;
+
+		$('comp-filter').addEventListener('click', e => {
+			const btn = e.target.closest('[data-comp]');
+			if (!btn || btn.dataset.comp === ST.comp) return;
+			const shown = setComp(btn.dataset.comp);
+			showClubNotice('');
+			saveUrl('replaceState');
+			if (ST.data) announce(`${btn.textContent}: ${countClubs(shown.length)}.`);
+		});
+
+		$('club-query').addEventListener('input', () => {
+			const shown = filterClubs();
+			if (ST.data) announce(`${countClubs(shown.length)} gevonden.`, 600);
+		});
+
+		// Enter: bij één resultaat meteen kiezen, anders op een telefoon het toetsenbord wegklappen.
+		$('club-search').addEventListener('submit', e => {
+			e.preventDefault();
+			const shown = filterClubs();
+			if (shown.length === 1) selectClub(shown[0].id);
+			else if (matchMedia('(pointer: coarse)').matches) $('club-query').blur();
+		});
+
+		$('club-clear').addEventListener('click', () => {
+			$('club-query').value = '';
+			announce(`${countClubs(filterClubs().length)}.`);
+			$('club-query').focus();
+		});
+
+		$('no-clubs-btn').addEventListener('click', e => {
+			if (e.currentTarget.dataset.keepQuery !== 'true') $('club-query').value = '';
+			const shown = setComp('all');
+			saveUrl('replaceState');
+			announce(`${countClubs(shown.length)} gevonden.`);
+			$('clubs-grid').focus({ preventScroll: true });   // deze knop verdwijnt
+		});
+
+		$('clubs-grid').addEventListener('click', e => {
+			if (e.target.closest('.retry-btn')) {
+				$('clubs-grid').focus({ preventScroll: true });   // deze knop verdwijnt
+				openFromUrl();
+				return;
+			}
+			const card = e.target.closest('.club-card');
+			if (!card) return;
+			if (card.classList.contains('selected')) goToSteps();   // al gekozen: alleen terug naar stap 2
+			else selectClub(card.dataset.id);
+		});
+
+		// ─────────────────────────────────────────────────────────
+		// SELECT CLUB
+		// ─────────────────────────────────────────────────────────
+		function selectClub(id, { team, filter = 'all', fromUrl = false, scroll = true } = {}) {
+			const club = ST.clubs.find(c => c.id === id);
+			if (!club) return;
+
+			ST.club = club;
+			// Het mannenteam, tenzij je op vrouwen filtert of zoekt ("ajax vrouwen") of de club alleen vrouwen heeft.
+			const women = ST.comp === 'vrouwen' || /\bvrouw/.test(plain($('club-query').value));
+			ST.team = team ?? (club.women && (women || !club.men) ? 'women' : 'men');
+			ST.filter = filter;
+			showClubNotice('');
+			if (!fromUrl) saveUrl('pushState');
+			showTeam();
+			$('club-steps').hidden = false;
+			if (scroll) goToSteps({ focus: !fromUrl });
+		}
+
+		// Met focus gaat het toetsenbord verder bij stap 2 in plaats van bij de volgende club.
+		function goToSteps({ focus = true } = {}) {
+			if (focus) $('step-filter').focus({ preventScroll: true });
+			setTimeout(() => $('filter-step-label').scrollIntoView({ block: 'start' }), 100);
+		}
+
+		// Alles onder de clubkeuze bijwerken voor het gekozen team.
+		function showTeam() {
+			const { comp, id } = ST.club[ST.team];
+			const { teams, fixtures } = ST.data[comp];
+			const teamName = teamId => teams.find(t => t.id === teamId)?.name ?? teamId;
+
+			ST.showAll = ST.showPlayed = false;
+			ST.matches = fixtures
+				.filter(f => f.homeTeam === id || f.awayTeam === id)
+				.map(f => ({
+					date: f.date,
+					home: teamName(f.homeTeam),
+					away: teamName(f.awayTeam),
+					timeTbd: !!f.timeTbd,
+					isHome: f.homeTeam === id,
+					played: isPlayed(f),
+				}))
+				.sort((a, b) => new Date(a.date) - new Date(b.date));
+
+			markClub();
+			$('team-switch').hidden = !(ST.club.men && ST.club.women);
+			setActive('team', ST.team);
+			updateFilterBar();
+			showDownload();
+		}
+
+		function hideSteps() {
+			$('club-steps').hidden = true;
+			ST.club = null;
+			ST.matches = [];
+			markClub();
 		}
 
 		// Veel clubs spelen in beide eredivisies onder dezelfde naam. Zelfde regel in api/calendar.js.
-		const clubLabel = () => ST.club.name + (ST.comp === 'vrouwen' ? ' Vrouwen' : '');
-
-		function teamName(id) {
-			const t = ST.data?.teams.find(t => t.id === id);
-			return t ? t.name : id;
-		}
+		const clubLabel = () => ST.club.name + (ST.team === 'women' ? ' Vrouwen' : '');
 
 		// ─────────────────────────────────────────────────────────
-		// FILTER BAR
+		// TEAM EN WEDSTRIJDEN KIEZEN
 		// ─────────────────────────────────────────────────────────
 		function updateFilterBar() {
-			const homeCount = ST.matches.filter(m => m.isHome && !m.played).length;
-			const allCount = ST.matches.filter(m => !m.played).length;
-
-			$('fsw-count-all').textContent = allCount;
-			$('fsw-count-home').textContent = homeCount;
-
-			// sync active state
-			['all', 'home'].forEach(f => {
-				const btn = document.querySelector(`[data-filter="${f}"]`);
-				btn.classList.toggle('active', ST.filter === f);
-				btn.setAttribute('aria-pressed', ST.filter === f);
-			});
-
-			showFilter();
+			$('fsw-count-all').textContent = ST.matches.filter(m => !m.played).length;
+			$('fsw-count-home').textContent = ST.matches.filter(m => m.isHome && !m.played).length;
+			setActive('filter', ST.filter);
 		}
 
-		function showFilter() {
-			$('filter-bar').classList.add('visible');
-			$('filter-step-label').style.display = 'flex';
-		}
+		$('team-switch').addEventListener('click', e => {
+			const btn = e.target.closest('[data-team]');
+			if (!btn || btn.dataset.team === ST.team) return;
+			ST.team = btn.dataset.team;
+			saveUrl('replaceState');
+			showTeam();
+		});
 
-		function hideFilter() {
-			$('filter-bar').classList.remove('visible');
-			$('filter-step-label').style.display = 'none';
-		}
-
-		// filter switch clicks
-		document.querySelectorAll('.fsw-btn').forEach(btn => {
-			btn.addEventListener('click', () => {
-				ST.filter = btn.dataset.filter;
-				ST.showAll = ST.showPlayed = false;
-				saveUrl('replaceState');
-				updateFilterBar();
-				renderMatches();
-				updateSelStat();
-			});
+		$('match-filter').addEventListener('click', e => {
+			const btn = e.target.closest('[data-filter]');
+			if (!btn || btn.dataset.filter === ST.filter) return;
+			ST.filter = btn.dataset.filter;
+			ST.showAll = ST.showPlayed = false;
+			saveUrl('replaceState');
+			updateFilterBar();
+			renderMatches();
+			updateSelStat();
 		});
 
 		// ─────────────────────────────────────────────────────────
@@ -435,8 +565,7 @@
 		// DOWNLOAD SECTION
 		// ─────────────────────────────────────────────────────────
 		function showDownload() {
-			const dl = $('dl-section');
-			dl.classList.add('visible');
+			const { comp } = ST.club[ST.team];
 
 			// crest
 			const sc = $('sel-crest');
@@ -445,7 +574,7 @@
 				: '<img src="/favicon.svg" alt="" width="52" height="52">';
 
 			$('sel-name').textContent = clubLabel();
-			$('sel-meta').textContent = `${COMP_LABELS[ST.comp]} · ${ST.data.competition.season}`;
+			$('sel-meta').textContent = `${COMP_LABELS[comp]} · ${ST.data[comp].competition.season}`;
 
 			updateSelStat();
 			renderMatches();
@@ -459,24 +588,14 @@
 			announce(`${clubLabel()}: ${n} ${ST.filter === 'home' ? 'thuiswedstrijden' : 'wedstrijden'} nog te spelen.`);
 		}
 
-		function hideDownload() {
-			$('dl-section').classList.remove('visible');
-			ST.club = null;
-			ST.matches = [];
-		}
-
 		// ─────────────────────────────────────────────────────────
 		// CALENDAR LINKS
 		// ─────────────────────────────────────────────────────────
 		// Links naar de agenda-feed (/api/calendar). Abonneren = agenda-app haalt
-		// wijzigingen zelf op; downloaden = eenmalige kopie.
+		// wijzigingen zelf op; downloaden = eenmalige kopie. De divisie staat er bewust niet in:
+		// een abonnement volgt de club.
 		function updateCalendarLinks() {
-			if (!ST.club) return;
-
-			const query =
-				`comp=${encodeURIComponent(ST.comp)}` +
-				`&club=${encodeURIComponent(ST.club.id)}` +
-				`&filter=${encodeURIComponent(ST.filter)}`;
+			const query = `club=${encodeURIComponent(ST.club[ST.team].id)}&filter=${ST.filter}`;
 
 			const feed = `${location.origin}/api/calendar?${query}`;
 			const webcal = feed.replace(/^https?:/, 'webcal:');
@@ -524,38 +643,18 @@
 		});
 
 		// ─────────────────────────────────────────────────────────
-		// COMPETITION TABS
+		// ADRES EN START
 		// ─────────────────────────────────────────────────────────
-		$('comp-tabs').addEventListener('click', e => {
-			const tab = e.target.closest('.comp-tab');
-			if (!tab) return;
-			const comp = tab.dataset.comp;
-			if (comp === ST.comp) return;
-
-			setCompetition(comp);
-			saveUrl('pushState');
-		});
-
-		function setCompetition(comp) {
-			document.querySelectorAll('.comp-tab').forEach(t => {
-				t.classList.toggle('active', t.dataset.comp === comp);
-				t.setAttribute('aria-pressed', t.dataset.comp === comp);
-			});
-			ST.comp = comp;
-			return loadCompetition(comp);
-		}
-
-		// ─────────────────────────────────────────────────────────
-		// INIT
-		// ─────────────────────────────────────────────────────────
-		// Het adres volgt de keuze, bijvoorbeeld /kkd/roda of /kkd/roda?wedstrijden=thuis
+		// Het adres volgt de keuze: /kkd (filter), /ajax, /ajax/vrouwen of /ajax?wedstrijden=thuis
 		// (zie rewrites in vercel.json). Verversen, delen en de terugknop werken daardoor.
+		// De divisie staat er niet in, dus een link blijft kloppen na promotie of degradatie.
 		const PAGE_TITLE = document.title;
 
 		function clubPath() {
-			return `/${ST.comp}`
-				+ (ST.club ? `/${ST.club.id}` : '')
-				+ (ST.club && ST.filter === 'home' ? '?wedstrijden=thuis' : '');
+			if (!ST.club) return ST.comp === 'all' ? '/' : `/${ST.comp}`;
+			return `/${ST.club.id}`
+				+ (ST.team === 'women' ? '/vrouwen' : '')
+				+ (ST.filter === 'home' ? '?wedstrijden=thuis' : '');
 		}
 
 		function updateTitle() {
@@ -568,21 +667,46 @@
 		}
 
 		async function openFromUrl({ scroll = true } = {}) {
-			const [linkComp, linkClub] = location.pathname.split('/').filter(Boolean);
-			const comp = Object.hasOwn(JSON_FILES, linkComp ?? '') ? linkComp : 'eredivisie';
-			const filter = new URLSearchParams(location.search).get('wedstrijden') === 'thuis' ? 'home' : 'all';
+			if (!await clubsLoaded()) return;
 
-			if ((comp !== ST.comp || !ST.data) && !await setCompetition(comp)) return;
-			if (linkClub) selectClub(linkClub, { filter, fromUrl: true, scroll });
-			if (!linkClub || !ST.club) {
-				hideDownload();
-				hideFilter();
-				markClub(null);
-				const text = linkClub ? `Deze club speelt dit seizoen niet in de ${COMP_LABELS[comp]}. Kies hieronder je club.` : '';
-				showClubNotice(text);
-				if (text) announce(text);
+			// Oude links beginnen met de divisie, zoals /kkd/roda en /vrouwen/ajax-v.
+			const parts = location.pathname.toLowerCase().split('/').filter(Boolean);
+			const comp = Object.hasOwn(JSON_FILES, parts[0] ?? '') ? parts.shift() : 'all';
+			const [link, linkTeam] = parts;
+
+			if (!link) {
+				hideSteps();
+				showClubNotice('');
+				setComp(comp);
+				updateTitle();
+				return;
 			}
-			updateTitle();
+
+			const club = ST.clubs.find(c => c.id === link.replace(/-v$/, ''));
+			const women = comp === 'vrouwen' || linkTeam === 'vrouwen' || link.endsWith('-v');
+			if (!club || (women && !club.women)) {
+				hideSteps();
+				setComp('all');
+				showClubNotice(club
+					? `${club.name} speelt dit seizoen niet in de Vrouwen Eredivisie. Kies hieronder je club.`
+					: 'Deze club speelt dit seizoen niet in de Eredivisie, Keuken Kampioen Divisie of Vrouwen Eredivisie. Kies hieronder je club.');
+				announce($('club-notice').textContent);
+				updateTitle();
+				return;
+			}
+
+			selectClub(club.id, {
+				team: women || !club.men ? 'women' : 'men',
+				filter: new URLSearchParams(location.search).get('wedstrijden') === 'thuis' ? 'home' : 'all',
+				fromUrl: true,
+				scroll,
+			});
+			// Verbergt het filter of de zoekopdracht de gekozen club, toon dan weer alle clubs.
+			if (!document.querySelector('.club-card.selected:not([hidden])')) {
+				$('club-query').value = '';
+				setComp('all');
+			}
+			saveUrl('replaceState');   // een oude link krijgt het nieuwe adres
 		}
 
 		window.addEventListener('popstate', () => openFromUrl({ scroll: false }));
