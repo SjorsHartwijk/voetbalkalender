@@ -2,7 +2,7 @@ name: Speelschema bijwerken
 
 on:
   schedule:
-    - cron: "0 4 1,15 * *" # op de 1e en 15e van de maand, 04:00 UTC
+    - cron: "0 4 */3 * *" # elke 3 dagen (dag 1, 4, 7, ... van de maand), 04:00 UTC
   workflow_dispatch:
     inputs:
       dry_run:
