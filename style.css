@@ -377,6 +377,13 @@
   /* ── DOWNLOAD SECTION ───────────────────────── */
   #dl-section { display: none; animation: fadeUp .3s .06s var(--ease-out) backwards; }
   #dl-section.visible { display: block; }
+  .club-notice {
+    margin: -4px 0 16px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--text);
+  }
+
   .clubs-grid:focus { outline: none; }   /* krijgt alleen focus via "Opnieuw proberen" */
 
   .sel-bar {
@@ -405,6 +412,15 @@
     max-height: 100%;
     object-fit: contain;
     filter: drop-shadow(0 2px 6px rgba(0,0,0,.5));
+  }
+
+  #sel-name {
+    display: block;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 32px;
+    line-height: 1;
+    letter-spacing: .5px;
+    color: var(--white);
   }
 
   .sel-info p {
@@ -442,16 +458,33 @@
   }
 
   .match-table-head {
-    padding: 13px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 46px;
+    padding: 0 20px;
     border-bottom: 1px solid var(--border);
     color: var(--muted-light);
   }
 
   .match-table-head h4 { font-size: 14px; font-weight: 600; }
 
+  .played-btn {
+    min-height: 44px;
+    border: none;
+    background: none;
+    color: var(--red);
+    font: 500 13px 'DM Sans', sans-serif;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+  }
+  @media (hover: hover) { .played-btn:hover { color: var(--white); } }
+
   .match-row {
     display: grid;
-    grid-template-columns: 94px 1fr auto;
+    grid-template-columns: 94px 34px 1fr auto;
     align-items: center;
     gap: 12px;
     padding: 12px 20px;
@@ -465,10 +498,9 @@
   .match-time { color: var(--muted); }
 
   .match-teams { min-width: 0; overflow-wrap: anywhere; }
-  .match-teams .home { color: var(--text); font-weight: 500; }
+  .match-side { color: var(--muted-light); font-size: 12px; }
   .match-teams .vs   { color: var(--muted); font-size: 12px; margin: 0 5px; }
-  .match-teams .away { color: var(--muted-light); }
-  .match-teams .home.is-home-club { color: var(--green); }
+  .match-teams .is-own { color: var(--green); font-weight: 600; }
 
   .match-comp {
     font-size: 12px;
@@ -484,6 +516,7 @@
   }
   .match-row.is-played .match-date,
   .match-row.is-played .match-time,
+  .match-row.is-played .match-side,
   .match-row.is-played .match-teams span { color: var(--red); }
   .match-row.is-played .match-comp {
     background: var(--red-tint);
@@ -573,17 +606,23 @@
   .btn-secondary:active { background: var(--card-hover); }
 
   .hint {
-    text-align: center;
+    display: grid;
+    gap: 6px;
+    max-width: 68ch;
     font-size: 14px;
+    line-height: 1.5;
     color: var(--muted-light);
-    padding: 14px 0 28px;
+    padding: 16px 0 28px;
     text-wrap: pretty;
   }
+  .hint strong { color: var(--text); font-weight: 600; }
+  .hint a { color: var(--green); text-underline-offset: 3px; }
   .disclaimer {
     text-align: center;
     font-size: 14px;
     color: var(--muted-light);
     padding: 8px 0 0;
+    text-wrap: pretty;
   }
 
   /* ── LOADER / ERROR ─────────────────────────── */
@@ -686,7 +725,7 @@
     }
 
     .match-row {
-      grid-template-columns: 90px 1fr auto;
+      grid-template-columns: 90px 34px 1fr auto;
       gap: 8px;
       padding: 12px 16px;
     }
@@ -706,13 +745,12 @@
       gap: 12px;
     }
 
-    .sel-info #sel-name {
-      font-size: 22px;
-    }
+    #sel-name { font-size: 28px; }
 
-    .match-table-head {
-      padding: 11px 16px;
-    }
+    header { margin-bottom: 36px; }
+    .tagline { margin-top: 12px; }
+
+    .match-table-head { padding: 0 16px; }
   }
 
   /* Small mobile (≤ 480px) */
@@ -721,7 +759,7 @@
 
     /* datum boven, tijd eronder: elke rij even hoog en de clubnamen op één lijn */
     .match-row {
-      grid-template-columns: 78px 1fr;
+      grid-template-columns: 74px 34px 1fr;
       gap: 6px;
       padding: 10px 14px;
       font-size: 14px;

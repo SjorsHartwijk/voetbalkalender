@@ -35,8 +35,7 @@
 		<header>
 			<h1 class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 48" class="vk-logo" aria-hidden="true"><defs><clipPath id="vk-ball"><circle cx="24" cy="24" r="24"/></clipPath></defs><g fill="#00e676"><g clip-path="url(#vk-ball)"><polygon points="26.21,16.31 32,23.72 26.74,31.52 17.7,28.93 17.37,19.53"/><polygon points="27.68,11.15 19.45,3.3 25.5,-3.84 37.48,-0.4 38.83,8.86"/><polygon points="37.36,23.53 42.28,13.27 50.94,16.82 51.38,29.28 42.98,33.42"/><polygon points="28.57,36.56 39.85,38.07 39.15,47.4 27.44,51.67 20.9,44.97"/><polygon points="13.47,32.23 15.52,43.42 6.42,45.64 -1.25,35.82 3.1,27.53"/><polygon points="12.92,16.52 2.91,21.93 -2.01,13.97 4.96,3.64 14.18,5.22"/></g><path d="M39.37 0H88.62Q92 0 92 3.38V7.18Q92 10.56 88.62 10.56H49.13A28.5 28.5 0 0 0 39.37 0Z"/><path d="M52.01 18.72H78.62Q82 18.72 82 22.1V25.9Q82 29.28 78.62 29.28H52.01A28.5 28.5 0 0 0 52.01 18.72Z"/><path d="M49.13 37.44H84.62Q88 37.44 88 40.82V44.62Q88 48 84.62 48H39.37A28.5 28.5 0 0 0 49.13 37.44Z"/></g></svg><span>Voetbalkalender</span></h1>
 			<h2><span>Jouw club</span> jouw schema</h2>
-			<p class="tagline">Alle competitiewedstrijden van jouw club in je agenda, uit de Eredivisie, de Keuken
-				Kampioen Divisie en de Vrouwen Eredivisie.</p>
+			<p class="tagline">Alle competitiewedstrijden van jouw club in je agenda.</p>
 		</header>
 
 		<noscript>
@@ -71,6 +70,7 @@
 			<div class="step-num">2</div>
 			<h3 class="step-title" id="step-club">Kies je club</h3>
 		</div>
+		<p class="club-notice" id="club-notice" hidden></p>
 		<div class="clubs-grid" id="clubs-grid" tabindex="-1" role="group" aria-labelledby="step-club">
 			<div class="spinner">
 				<div class="spin"></div>Clubs laden…
@@ -80,7 +80,7 @@
 		<!-- STAP 3: FILTER -->
 		<div class="step-label" id="filter-step-label" style="display:none">
 			<div class="step-num">3</div>
-			<h3 class="step-title" id="step-filter">Kies je wedstrijden</h3>
+			<h3 class="step-title" id="step-filter" tabindex="-1">Kies je wedstrijden</h3>
 		</div>
 		<div class="filter-bar" id="filter-bar">
 			<div class="filter-switch" role="group" aria-labelledby="step-filter">
@@ -120,15 +120,21 @@
 				<a class="btn-dl btn-primary" id="btn-google" target="_blank" rel="noopener">Abonneer in Google Agenda</a>
 				<button type="button" class="btn-dl btn-secondary" id="btn-copy" hidden>Kopieer link voor Google Agenda</button>
 				<a class="btn-dl btn-secondary" id="btn-apple">Abonneer in Apple Agenda</a>
-				<a class="btn-dl btn-secondary" id="btn-outlook" target="_blank" rel="noopener">Abonneer in Outlook</a>
-				<a class="btn-dl btn-secondary" id="btn-download">Download .ics</a>
+				<a class="btn-dl btn-secondary" id="btn-outlook" target="_blank" rel="noopener">Abonneer in Outlook.com</a>
+				<a class="btn-dl btn-secondary" id="btn-download">Download bestand (.ics)</a>
 			</div>
-			<p class="hint">Een abonnement werkt gewijzigde speeldata en aftraptijden vanzelf bij.
-				Een gedownload .ics-bestand is een eenmalige kopie. Bekerwedstrijden en Europees voetbal zitten er niet in.</p>
+			<div class="hint">
+				<p><strong>Abonneren:</strong> je agenda-app vraagt eerst om een bevestiging. Daarna werkt hij gewijzigde
+					speeldata en aftraptijden vanzelf bij. Stoppen? Verwijder de agenda in die app.</p>
+				<p><strong>Downloaden:</strong> een eenmalige kopie, ook voor andere agenda-apps. Wijzigingen komen er niet in.</p>
+				<p><strong>Outlook van je werk of school?</strong> <a id="link-outlook-work" target="_blank" rel="noopener">Abonneer via Microsoft 365</a>.</p>
+				<p>Bekerwedstrijden en Europees voetbal zitten er niet in.</p>
+			</div>
 
 			<div class="match-table">
 				<div class="match-table-head">
 					<h4>Wedstrijden</h4>
+					<button type="button" class="played-btn" id="played-btn" aria-controls="match-list" hidden></button>
 				</div>
 				<div id="match-list" role="list"></div>
 			</div>
@@ -161,8 +167,11 @@
 			club: null,     // selected team object
 			matches: [],       // all matches for selected club
 			filter: 'all',    // 'all' | 'home'
-			showAll: false,
+			showAll: false,      // alle komende wedstrijden
+			showPlayed: false,   // alle gespeelde wedstrijden
 		};
+
+		const COMP_LABELS = { eredivisie: 'Eredivisie', kkd: 'Keuken Kampioen Divisie', vrouwen: 'Eredivisie Vrouwen' };
 
 		// ─────────────────────────────────────────────────────────
 		// UTILS
@@ -198,6 +207,7 @@
 			const timeout = setTimeout(() => request.abort(), 15000);
 			const grid = $('clubs-grid');
 			ST.data = null;
+			showClubNotice('');
 			announce('Clubs laden…');
 			grid.innerHTML = '<div class="spinner"><div class="spin"></div>Clubs laden…</div>';
 			hideDownload();
@@ -236,7 +246,8 @@
 		// RENDER CLUBS
 		// ─────────────────────────────────────────────────────────
 		function renderClubs(teams) {
-			$('clubs-grid').innerHTML = teams.map((t, i) => `
+			const sorted = [...teams].sort((a, b) => a.name.localeCompare(b.name, 'nl'));
+			$('clubs-grid').innerHTML = sorted.map((t, i) => `
     <button type="button" class="club-card ${ST.club?.id === t.id ? 'selected' : ''}"
          data-id="${t.id}" aria-pressed="${ST.club?.id === t.id}" onclick="selectClub('${t.id}')">
       <span class="club-crest">
@@ -258,10 +269,11 @@
 			ST.club = ST.data.teams.find(t => t.id === id);
 
 			ST.filter = filter;
-			ST.showAll = false;
+			ST.showAll = ST.showPlayed = false;
 			if (!ST.club) return;
 
 			markClub(id);
+			showClubNotice('');
 			if (!fromUrl) saveUrl('pushState');
 
 			// gather matches for this club
@@ -284,7 +296,14 @@
 			updateFilterBar();
 			showDownload();
 
+			// Zo gaat het toetsenbord verder bij stap 3 in plaats van bij de volgende club.
+			if (!fromUrl) $('step-filter').focus({ preventScroll: true });
 			if (scroll) setTimeout(() => $('filter-step-label').scrollIntoView({ block: 'start' }), 100);
+		}
+
+		function showClubNotice(text) {
+			$('club-notice').textContent = text;
+			$('club-notice').hidden = !text;
 		}
 
 		function markClub(id) {
@@ -336,7 +355,7 @@
 		document.querySelectorAll('.fsw-btn').forEach(btn => {
 			btn.addEventListener('click', () => {
 				ST.filter = btn.dataset.filter;
-				ST.showAll = false;
+				ST.showAll = ST.showPlayed = false;
 				saveUrl('replaceState');
 				updateFilterBar();
 				renderMatches();
@@ -355,11 +374,17 @@
 
 		function renderMatches() {
 			const matches = filteredMatches();
+			const past = matches.filter(m => m.played);
+			const next = matches.filter(m => !m.played);
+			const played = past.length;
 			// Ingeklapt: de laatste twee gespeelde wedstrijden en wat daarna komt.
 			const PREVIEW = 7;
-			const played = matches.filter(m => m.played).length;
-			const from = Math.max(0, Math.min(played - 2, matches.length - PREVIEW));
-			const visible = ST.showAll ? matches : matches.slice(from, from + PREVIEW);
+			const pastShown = Math.min(played, Math.max(2, PREVIEW - next.length));
+			const nextShown = Math.min(next.length, PREVIEW - pastShown);
+			const visible = [
+				...(ST.showPlayed ? past : past.slice(played - pastShown)),
+				...(ST.showAll ? next : next.slice(0, nextShown)),
+			];
 			$('played-note').hidden = !played;
 			$('played-note').textContent = played === matches.length
 				? 'Alle wedstrijden zijn gespeeld. Je agenda blijft leeg tot het nieuwe speelschema er is.'
@@ -368,31 +393,42 @@
 			if (!matches.length) {
 				$('match-list').innerHTML = `<div class="no-matches">Geen wedstrijden gevonden voor dit filter.</div>`;
 				$('show-more-btn').style.display = 'none';
+				$('played-btn').hidden = true;
 				return;
 			}
 
 			$('match-list').innerHTML = visible.map(m => `
     <div class="match-row${m.played ? ' is-played' : ''}" role="listitem">
       <div class="match-date">${m.played ? '<span class="sr-only">Gespeeld: </span>' : ''}${fmt(m.date)} <span class="match-time">${!m.timeTbd ? fmtTime(m.date) : m.played ? '' : 'tijd volgt'}</span></div>
+      <div class="match-side">${m.isHome ? 'Thuis' : 'Uit'}</div>
       <div class="match-teams">
-        <span class="home ${m.isHome ? 'is-home-club' : ''}">${m.home}</span>
+        <span class="${m.isHome ? 'is-own' : ''}">${m.home}</span>
         <span class="vs">vs</span>
-        <span class="away">${m.away}</span>
+        <span class="${m.isHome ? '' : 'is-own'}">${m.away}</span>
       </div>
       ${m.played ? '<div class="match-comp" aria-hidden="true">Gespeeld</div>' : ''}
     </div>`).join('');
 
-			const more = matches.length > PREVIEW;
 			const btn = $('show-more-btn');
-			btn.style.display = more ? 'block' : 'none';
+			btn.style.display = next.length > nextShown ? 'block' : 'none';
 			btn.setAttribute('aria-expanded', ST.showAll);
-			btn.textContent = ST.showAll ? 'Toon minder wedstrijden' : `Toon alle ${matches.length} wedstrijden`;
+			btn.textContent = ST.showAll ? 'Toon minder wedstrijden' : `Toon alle ${next.length} komende wedstrijden`;
+
+			const playedBtn = $('played-btn');
+			playedBtn.hidden = played <= pastShown;
+			playedBtn.setAttribute('aria-expanded', ST.showPlayed);
+			playedBtn.textContent = ST.showPlayed ? 'Toon minder gespeelde' : `Toon alle ${played} gespeelde`;
 		}
 
 		$('show-more-btn').addEventListener('click', () => {
 			ST.showAll = !ST.showAll;
 			renderMatches();
 			if (!ST.showAll) $('show-more-btn').scrollIntoView({ block: 'center' });
+		});
+
+		$('played-btn').addEventListener('click', () => {
+			ST.showPlayed = !ST.showPlayed;
+			renderMatches();
 		});
 
 		// ─────────────────────────────────────────────────────────
@@ -408,9 +444,8 @@
 				? `<img src="${ST.club.crest}" alt="" width="52" height="52" onerror="noCrest(this)">`
 				: '<img src="/favicon.svg" alt="" width="52" height="52">';
 
-			const compLabels = { eredivisie: 'Eredivisie · Heren', kkd: 'Keuken Kampioen Divisie', vrouwen: 'Eredivisie Vrouwen' };
 			$('sel-name').textContent = clubLabel();
-			$('sel-meta').textContent = `${compLabels[ST.comp]} · ${ST.data.competition.season}`;
+			$('sel-meta').textContent = `${COMP_LABELS[ST.comp]} · ${ST.data.competition.season}`;
 
 			updateSelStat();
 			renderMatches();
@@ -449,8 +484,9 @@
 
 			$('btn-google').href = `https://calendar.google.com/calendar/render?cid=${encodeURIComponent(webcal)}`;
 			$('btn-apple').href = webcal;
-			$('btn-outlook').href =
-				`https://outlook.live.com/calendar/0/addfromweb?url=${encodeURIComponent(feed)}&name=${encodeURIComponent(name)}`;
+			const outlook = `/calendar/0/addfromweb?url=${encodeURIComponent(feed)}&name=${encodeURIComponent(name)}`;
+			$('btn-outlook').href = `https://outlook.live.com${outlook}`;
+			$('link-outlook-work').href = `https://outlook.office.com${outlook}`;
 			$('btn-download').href = `/api/calendar?${query}&dl=1`;
 		}
 
@@ -542,6 +578,9 @@
 				hideDownload();
 				hideFilter();
 				markClub(null);
+				const text = linkClub ? `Deze club speelt dit seizoen niet in de ${COMP_LABELS[comp]}. Kies hieronder je club.` : '';
+				showClubNotice(text);
+				if (text) announce(text);
 			}
 			updateTitle();
 		}
