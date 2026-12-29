@@ -528,6 +528,16 @@
     gap: 10px;
   }
 
+  .phone-note {
+    margin-bottom: 14px;
+    font-size: 14px;
+    color: var(--muted-light);
+    overflow-wrap: anywhere;
+  }
+  .dl-row + .phone-note { margin: 14px 0 0; }
+
+  .btn-dl[hidden] { display: none; }
+
   .btn-dl {
     display: flex;
     align-items: center;
@@ -566,7 +576,8 @@
     text-align: center;
     font-size: 14px;
     color: var(--muted-light);
-    padding: 14px 0 0;
+    padding: 14px 0 28px;
+    text-wrap: pretty;
   }
   .disclaimer {
     text-align: center;

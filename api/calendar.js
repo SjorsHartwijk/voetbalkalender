@@ -59,7 +59,7 @@ function isPlayed(m) {
 
 const COMPETITIONS = ["eredivisie", "kkd", "vrouwen"];
 
-function buildICS(matches, calendarName) {
+function buildICS(matches, calendarName, titleSuffix = "") {
 
   const nowStamp = toICSUTC(new Date());
 
@@ -98,7 +98,7 @@ function buildICS(matches, calendarName) {
       `UID:${m.uid}@voetbalkalender.nl`,
       `DTSTAMP:${nowStamp}`,
       ...when,
-      `SUMMARY:${escapeICS(`${m.home} - ${m.away}`)}`,
+      `SUMMARY:${escapeICS(`${m.home} - ${m.away}${titleSuffix}`)}`,
       `DESCRIPTION:${escapeICS(m.competition)}`
     );
 
@@ -171,11 +171,14 @@ export default async function handler(req, res) {
     // Pas na het nummeren filteren, anders verschuiven de UID's.
     .filter(m => !isPlayed(m));
 
+  // Veel clubs spelen in beide eredivisies onder dezelfde naam. Zelfde regel als clubLabel in index.html.
+  const women = comp === "vrouwen";
+  const label = team.name + (women ? " Vrouwen" : "");
   const calendarName = filter === "home"
-    ? `${team.name} Thuiswedstrijden`
-    : `${team.name} Speelschema`;
+    ? `${label} Thuiswedstrijden`
+    : `${label} Speelschema`;
 
-  const ics = buildICS(matches, calendarName);
+  const ics = buildICS(matches, calendarName, women ? " (vrouwen)" : "");
 
   res.setHeader("Content-Type", "text/calendar; charset=utf-8");
 

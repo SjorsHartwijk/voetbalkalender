@@ -6,7 +6,7 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Voetbalkalender | Wedstrijddata van jouw favoriete voetbalclub</title>
 	<meta name="description"
-		content="Download het speelschema van jouw favoriete voetbalclub direct naar je agenda. Voeg alle wedstrijden eenvoudig toe aan Google Agenda, Apple Agenda, Outlook of andere agenda-apps.">
+		content="Download het speelschema van jouw favoriete voetbalclub direct naar je agenda. Voeg alle competitiewedstrijden eenvoudig toe aan Google Agenda, Apple Agenda, Outlook of andere agenda-apps.">
 	<meta name="keywords"
 		content="voetbal, kalender, agenda, speelschema, Nederland, Eredivisie, Keuken Kampioen Divisie, Vrouwen Eredivisie">
 	<meta name="author" content="Sjors Hartwijk">
@@ -35,7 +35,7 @@
 		<header>
 			<h1 class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 48" class="vk-logo" aria-hidden="true"><defs><clipPath id="vk-ball"><circle cx="24" cy="24" r="24"/></clipPath></defs><g fill="#00e676"><g clip-path="url(#vk-ball)"><polygon points="26.21,16.31 32,23.72 26.74,31.52 17.7,28.93 17.37,19.53"/><polygon points="27.68,11.15 19.45,3.3 25.5,-3.84 37.48,-0.4 38.83,8.86"/><polygon points="37.36,23.53 42.28,13.27 50.94,16.82 51.38,29.28 42.98,33.42"/><polygon points="28.57,36.56 39.85,38.07 39.15,47.4 27.44,51.67 20.9,44.97"/><polygon points="13.47,32.23 15.52,43.42 6.42,45.64 -1.25,35.82 3.1,27.53"/><polygon points="12.92,16.52 2.91,21.93 -2.01,13.97 4.96,3.64 14.18,5.22"/></g><path d="M39.37 0H88.62Q92 0 92 3.38V7.18Q92 10.56 88.62 10.56H49.13A28.5 28.5 0 0 0 39.37 0Z"/><path d="M52.01 18.72H78.62Q82 18.72 82 22.1V25.9Q82 29.28 78.62 29.28H52.01A28.5 28.5 0 0 0 52.01 18.72Z"/><path d="M49.13 37.44H84.62Q88 37.44 88 40.82V44.62Q88 48 84.62 48H39.37A28.5 28.5 0 0 0 49.13 37.44Z"/></g></svg><span>Voetbalkalender</span></h1>
 			<h2><span>Jouw club</span> jouw schema</h2>
-			<p class="tagline">Alle wedstrijden van jouw club in je agenda, uit de Eredivisie, de Keuken
+			<p class="tagline">Alle competitiewedstrijden van jouw club in je agenda, uit de Eredivisie, de Keuken
 				Kampioen Divisie en de Vrouwen Eredivisie.</p>
 		</header>
 
@@ -114,6 +114,18 @@
 				</div>
 			</div>
 
+			<p class="phone-note" id="phone-note" hidden>Abonneren in Google Agenda kan alleen op een computer.
+				Kopieer de link en open hem daar. Daarna staan de wedstrijden ook in de app op je telefoon.</p>
+			<div class="dl-row" id="dl-row">
+				<a class="btn-dl btn-primary" id="btn-google" target="_blank" rel="noopener">Abonneer in Google Agenda</a>
+				<button type="button" class="btn-dl btn-secondary" id="btn-copy" hidden>Kopieer link voor Google Agenda</button>
+				<a class="btn-dl btn-secondary" id="btn-apple">Abonneer in Apple Agenda</a>
+				<a class="btn-dl btn-secondary" id="btn-outlook" target="_blank" rel="noopener">Abonneer in Outlook</a>
+				<a class="btn-dl btn-secondary" id="btn-download">Download .ics</a>
+			</div>
+			<p class="hint">Een abonnement werkt gewijzigde speeldata en aftraptijden vanzelf bij.
+				Een gedownload .ics-bestand is een eenmalige kopie. Bekerwedstrijden en Europees voetbal zitten er niet in.</p>
+
 			<div class="match-table">
 				<div class="match-table-head">
 					<h4>Wedstrijden</h4>
@@ -123,14 +135,6 @@
 			<p class="played-note" id="played-note" hidden>Rood is gespeeld. Die wedstrijden komen niet in je agenda.</p>
 			<button type="button" class="show-more-btn" id="show-more-btn" aria-controls="match-list" style="display:none"></button>
 
-			<div class="dl-row">
-				<a class="btn-dl btn-primary" id="btn-google" target="_blank" rel="noopener">Abonneer in Google Agenda</a>
-				<a class="btn-dl btn-secondary" id="btn-apple">Abonneer in Apple Agenda</a>
-				<a class="btn-dl btn-secondary" id="btn-outlook" target="_blank" rel="noopener">Abonneer in Outlook</a>
-				<a class="btn-dl btn-secondary" id="btn-download">Download .ics</a>
-			</div>
-			<p class="hint">Een abonnement werkt gewijzigde speeldata en aftraptijden vanzelf bij.
-				Een gedownload .ics-bestand is een eenmalige kopie.</p>
 			<p class="disclaimer">Speeldata en aftraptijden kunnen altijd wijzigen. Kijk voor de laatste
 				informatie op de officiële kanalen van je club.</p>
 		</div>
@@ -187,6 +191,7 @@
 		// ─────────────────────────────────────────────────────────
 		let loading = null;   // lopend verzoek; een nieuwe keuze breekt het vorige af
 
+		// Geeft true als de clubs er staan; niets als het mislukt of is ingehaald.
 		async function loadCompetition(comp) {
 			loading?.abort();
 			const request = loading = new AbortController();
@@ -206,6 +211,7 @@
 				ST.data = data;
 				renderClubs(ST.data.teams);
 				announce(`${ST.data.teams.length} clubs geladen. Kies je club.`);
+				return true;
 			} catch (e) {
 				if (request !== loading) return;   // ingehaald door een nieuwere keuze
 				console.error(e);
@@ -223,7 +229,7 @@
 		// De knop verdwijnt bij het laden; houd de toetsenbordfocus op dezelfde plek.
 		function retry() {
 			$('clubs-grid').focus({ preventScroll: true });
-			loadCompetition(ST.comp);
+			openFromUrl();
 		}
 
 		// ─────────────────────────────────────────────────────────
@@ -247,20 +253,16 @@
 		// ─────────────────────────────────────────────────────────
 		// SELECT CLUB
 		// ─────────────────────────────────────────────────────────
-		function selectClub(id) {
+		function selectClub(id, { filter = 'all', fromUrl = false, scroll = true } = {}) {
 			if (!ST.data) return;
 			ST.club = ST.data.teams.find(t => t.id === id);
 
-			ST.filter = 'all';
+			ST.filter = filter;
 			ST.showAll = false;
 			if (!ST.club) return;
 
-			// highlight
-			document.querySelectorAll('.club-card')
-				.forEach(el => {
-					el.classList.toggle('selected', el.dataset.id === id);
-					el.setAttribute('aria-pressed', el.dataset.id === id);
-				});
+			markClub(id);
+			if (!fromUrl) saveUrl('pushState');
 
 			// gather matches for this club
 			ST.matches = ST.data.fixtures
@@ -282,8 +284,18 @@
 			updateFilterBar();
 			showDownload();
 
-			setTimeout(() => $('filter-step-label').scrollIntoView({ block: 'start' }), 100);
+			if (scroll) setTimeout(() => $('filter-step-label').scrollIntoView({ block: 'start' }), 100);
 		}
+
+		function markClub(id) {
+			document.querySelectorAll('.club-card').forEach(el => {
+				el.classList.toggle('selected', el.dataset.id === id);
+				el.setAttribute('aria-pressed', el.dataset.id === id);
+			});
+		}
+
+		// Veel clubs spelen in beide eredivisies onder dezelfde naam. Zelfde regel in api/calendar.js.
+		const clubLabel = () => ST.club.name + (ST.comp === 'vrouwen' ? ' Vrouwen' : '');
 
 		function teamName(id) {
 			const t = ST.data?.teams.find(t => t.id === id);
@@ -325,6 +337,7 @@
 			btn.addEventListener('click', () => {
 				ST.filter = btn.dataset.filter;
 				ST.showAll = false;
+				saveUrl('replaceState');
 				updateFilterBar();
 				renderMatches();
 				updateSelStat();
@@ -396,7 +409,7 @@
 				: '<img src="/favicon.svg" alt="" width="52" height="52">';
 
 			const compLabels = { eredivisie: 'Eredivisie · Heren', kkd: 'Keuken Kampioen Divisie', vrouwen: 'Eredivisie Vrouwen' };
-			$('sel-name').textContent = ST.club.name;
+			$('sel-name').textContent = clubLabel();
 			$('sel-meta').textContent = `${compLabels[ST.comp]} · ${ST.data.competition.season}`;
 
 			updateSelStat();
@@ -408,7 +421,7 @@
 			const n = filteredMatches().filter(m => !m.played).length;
 			$('sel-count').textContent = n;
 			$('sel-count-lbl').textContent = ST.filter === 'home' ? 'Thuis nog te spelen' : 'Nog te spelen';
-			announce(`${ST.club.name}: ${n} ${ST.filter === 'home' ? 'thuiswedstrijden' : 'wedstrijden'} nog te spelen.`);
+			announce(`${clubLabel()}: ${n} ${ST.filter === 'home' ? 'thuiswedstrijden' : 'wedstrijden'} nog te spelen.`);
 		}
 
 		function hideDownload() {
@@ -432,7 +445,7 @@
 
 			const feed = `${location.origin}/api/calendar?${query}`;
 			const webcal = feed.replace(/^https?:/, 'webcal:');
-			const name = `${ST.club.name} ${ST.filter === 'home' ? 'Thuiswedstrijden' : 'Speelschema'}`;
+			const name = `${clubLabel()} ${ST.filter === 'home' ? 'Thuiswedstrijden' : 'Speelschema'}`;
 
 			$('btn-google').href = `https://calendar.google.com/calendar/render?cid=${encodeURIComponent(webcal)}`;
 			$('btn-apple').href = webcal;
@@ -440,6 +453,39 @@
 				`https://outlook.live.com/calendar/0/addfromweb?url=${encodeURIComponent(feed)}&name=${encodeURIComponent(name)}`;
 			$('btn-download').href = `/api/calendar?${query}&dl=1`;
 		}
+
+		// Google laat je alleen in een computerbrowser op een nieuwe agenda abonneren
+		// (support.google.com/calendar/answer/37100). Op een telefoon komt daar dus een
+		// link voor in de plaats; op iPhone en iPad staat Apple Agenda voorop.
+		const isAndroid = /Android/i.test(navigator.userAgent);
+		const isApple = /iPhone|iPad|iPod/.test(navigator.userAgent)
+			|| (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);   // iPad meldt zich als Mac
+
+		if (isAndroid || isApple) {
+			const primary = isApple ? $('btn-apple') : $('btn-copy');
+			$('btn-google').hidden = true;
+			$('btn-copy').hidden = false;
+			$('phone-note').hidden = false;
+			primary.classList.replace('btn-secondary', 'btn-primary');
+			$('dl-row').prepend(primary);
+			if (isApple) $('dl-row').after($('phone-note'));
+		}
+
+		let copyReset;
+		$('btn-copy').addEventListener('click', async () => {
+			const btn = $('btn-copy');
+			const link = location.origin + clubPath();
+			try {
+				await navigator.clipboard.writeText(link);
+				btn.textContent = 'Link gekopieerd';
+				announce('Link gekopieerd. Open hem op je computer.');
+				clearTimeout(copyReset);
+				copyReset = setTimeout(() => { btn.textContent = 'Kopieer link voor Google Agenda'; }, 3000);
+			} catch {
+				$('phone-note').textContent = `Kopiëren lukte niet. Open deze link op je computer: ${link}`;
+				announce($('phone-note').textContent);
+			}
+		});
 
 		// ─────────────────────────────────────────────────────────
 		// COMPETITION TABS
@@ -451,6 +497,7 @@
 			if (comp === ST.comp) return;
 
 			setCompetition(comp);
+			saveUrl('pushState');
 		});
 
 		function setCompetition(comp) {
@@ -465,10 +512,42 @@
 		// ─────────────────────────────────────────────────────────
 		// INIT
 		// ─────────────────────────────────────────────────────────
-		// Directe link naar een club, bijvoorbeeld /kkd/roda (zie rewrites in vercel.json).
-		const [linkComp, linkClub] = location.pathname.split('/').filter(Boolean);
-		setCompetition(Object.hasOwn(JSON_FILES, linkComp ?? '') ? linkComp : 'eredivisie')
-			.then(() => linkClub && selectClub(linkClub));
+		// Het adres volgt de keuze, bijvoorbeeld /kkd/roda of /kkd/roda?wedstrijden=thuis
+		// (zie rewrites in vercel.json). Verversen, delen en de terugknop werken daardoor.
+		const PAGE_TITLE = document.title;
+
+		function clubPath() {
+			return `/${ST.comp}`
+				+ (ST.club ? `/${ST.club.id}` : '')
+				+ (ST.club && ST.filter === 'home' ? '?wedstrijden=thuis' : '');
+		}
+
+		function updateTitle() {
+			document.title = ST.club ? `${clubLabel()} speelschema | Voetbalkalender` : PAGE_TITLE;
+		}
+
+		function saveUrl(method) {
+			if (clubPath() !== location.pathname + location.search) history[method](null, '', clubPath());
+			updateTitle();
+		}
+
+		async function openFromUrl({ scroll = true } = {}) {
+			const [linkComp, linkClub] = location.pathname.split('/').filter(Boolean);
+			const comp = Object.hasOwn(JSON_FILES, linkComp ?? '') ? linkComp : 'eredivisie';
+			const filter = new URLSearchParams(location.search).get('wedstrijden') === 'thuis' ? 'home' : 'all';
+
+			if ((comp !== ST.comp || !ST.data) && !await setCompetition(comp)) return;
+			if (linkClub) selectClub(linkClub, { filter, fromUrl: true, scroll });
+			if (!linkClub || !ST.club) {
+				hideDownload();
+				hideFilter();
+				markClub(null);
+			}
+			updateTitle();
+		}
+
+		window.addEventListener('popstate', () => openFromUrl({ scroll: false }));
+		openFromUrl();
 	</script>
 </body>
 

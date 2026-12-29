@@ -1,11 +1,23 @@
 {
   "rewrites": [
     {
+      "source": "/eredivisie",
+      "destination": "/"
+    },
+    {
       "source": "/eredivisie/:slug",
       "destination": "/"
     },
     {
+      "source": "/kkd",
+      "destination": "/"
+    },
+    {
       "source": "/kkd/:slug",
+      "destination": "/"
+    },
+    {
+      "source": "/vrouwen",
       "destination": "/"
     },
     {
