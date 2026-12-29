@@ -13,11 +13,20 @@
 	<meta property="og:title" content="Voetbalkalender - Jouw Club, Jouw Schema">
 	<meta property="og:description"
 		content="Kies je favoriete voetbalclub en download direct het speelschema naar je agenda.">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://voetbalkalender.vercel.app/">
+	<meta property="og:image" content="https://voetbalkalender.vercel.app/images/og.png">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="Voetbalkalender: jouw club, jouw schema">
+	<meta name="twitter:card" content="summary_large_image">
 	<meta name="theme-color" content="#0d1a0f">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap"
 		rel="stylesheet">
-	<link rel="stylesheet" href="style.css">
-	<link rel="icon" href="favicon.svg" type="image/svg+xml">
+	<link rel="stylesheet" href="/style.css">
+	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
 
 <body>
@@ -27,40 +36,38 @@
 			<h1 class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 48" class="vk-logo" aria-hidden="true"><defs><clipPath id="vk-ball"><circle cx="24" cy="24" r="24"/></clipPath></defs><g fill="#00e676"><g clip-path="url(#vk-ball)"><polygon points="26.21,16.31 32,23.72 26.74,31.52 17.7,28.93 17.37,19.53"/><polygon points="27.68,11.15 19.45,3.3 25.5,-3.84 37.48,-0.4 38.83,8.86"/><polygon points="37.36,23.53 42.28,13.27 50.94,16.82 51.38,29.28 42.98,33.42"/><polygon points="28.57,36.56 39.85,38.07 39.15,47.4 27.44,51.67 20.9,44.97"/><polygon points="13.47,32.23 15.52,43.42 6.42,45.64 -1.25,35.82 3.1,27.53"/><polygon points="12.92,16.52 2.91,21.93 -2.01,13.97 4.96,3.64 14.18,5.22"/></g><path d="M39.37 0H88.62Q92 0 92 3.38V7.18Q92 10.56 88.62 10.56H49.13A28.5 28.5 0 0 0 39.37 0Z"/><path d="M52.01 18.72H78.62Q82 18.72 82 22.1V25.9Q82 29.28 78.62 29.28H52.01A28.5 28.5 0 0 0 52.01 18.72Z"/><path d="M49.13 37.44H84.62Q88 37.44 88 40.82V44.62Q88 48 84.62 48H39.37A28.5 28.5 0 0 0 49.13 37.44Z"/></g></svg><span>Voetbalkalender</span></h1>
 			<h2><span>Jouw club</span> jouw schema</h2>
 			<p class="tagline">Elke wedstrijd uit de Eredivisie, de Keuken Kampioen Divisie en de Vrouwen
-				Eredivisie in je agenda. Kies je club, filter op thuis- of uitwedstrijden en abonneer je.</p>
-			<!-- <div class="info-banner">
-				De wedstrijddata zijn momenteel gebaseerd op de conceptprogramma's zoals gepubliceerd door de
-				KNVB.<br /><strong>Maandag 15 juni</strong> wordt het competitieprogramma definitief vastgesteld en deze
-				website bijgewerkt.
-			</div> -->
+				Eredivisie in je agenda. Kies je club, kies alle wedstrijden of alleen thuis en abonneer je.</p>
 		</header>
+
+		<main>
+		<p class="sr-only" id="status" role="status"></p>
 
 		<!-- STAP 1 -->
 		<div class="step-label" style="animation:fadeUp .5s .05s ease both">
 			<div class="step-num">1</div>
-			<h3 class="step-title">Kies een competitie</h3>
+			<h3 class="step-title" id="step-comp">Kies een competitie</h3>
 		</div>
-		<div class="comp-tabs" id="comp-tabs">
-			<button class="comp-tab active" data-comp="eredivisie">
-				<div class="t-name">Vriendenloterij Eredivisie</div>
-				<div class="t-sub">Heren</div>
+		<div class="comp-tabs" id="comp-tabs" role="group" aria-labelledby="step-comp">
+			<button type="button" class="comp-tab active" data-comp="eredivisie" aria-pressed="true">
+				<span class="t-name">Vriendenloterij Eredivisie</span>
+				<span class="t-sub">Heren</span>
 			</button>
-			<button class="comp-tab" data-comp="kkd">
-				<div class="t-name">Keuken Kampioen Divisie</div>
-				<div class="t-sub">Heren</div>
+			<button type="button" class="comp-tab" data-comp="kkd" aria-pressed="false">
+				<span class="t-name">Keuken Kampioen Divisie</span>
+				<span class="t-sub">Heren</span>
 			</button>
-			<button class="comp-tab" data-comp="vrouwen">
-				<div class="t-name">Eurojackpot Vrouwen Eredivisie</div>
-				<div class="t-sub">Vrouwen</div>
+			<button type="button" class="comp-tab" data-comp="vrouwen" aria-pressed="false">
+				<span class="t-name">Eurojackpot Vrouwen Eredivisie</span>
+				<span class="t-sub">Vrouwen</span>
 			</button>
 		</div>
 
 		<!-- STAP 2 -->
 		<div class="step-label" style="animation:fadeUp .5s .1s ease both">
 			<div class="step-num">2</div>
-			<h3 class="step-title">Kies je club</h3>
+			<h3 class="step-title" id="step-club">Kies je club</h3>
 		</div>
-		<div class="clubs-grid" id="clubs-grid">
+		<div class="clubs-grid" id="clubs-grid" role="group" aria-labelledby="step-club">
 			<div class="spinner">
 				<div class="spin"></div>Laden…
 			</div>
@@ -69,19 +76,19 @@
 		<!-- STAP 3: FILTER -->
 		<div class="step-label" id="filter-step-label" style="display:none; margin-top:32px">
 			<div class="step-num">3</div>
-			<h3 class="step-title">Wedstrijden filteren</h3>
+			<h3 class="step-title" id="step-filter">Wedstrijden filteren</h3>
 		</div>
 		<div class="filter-bar" id="filter-bar">
 			<div class="filter-info">
 				<div class="filter-dot"></div>
 				Wedstrijden
 			</div>
-			<div class="filter-switch">
-				<button class="fsw-btn active" data-filter="all" id="fsw-all">
+			<div class="filter-switch" role="group" aria-labelledby="step-filter">
+				<button type="button" class="fsw-btn active" data-filter="all" aria-pressed="true" id="fsw-all">
 					Alle wedstrijden
 					<span class="fsw-count" id="fsw-count-all">0</span>
 				</button>
-				<button class="fsw-btn" data-filter="home" id="fsw-home">
+				<button type="button" class="fsw-btn" data-filter="home" aria-pressed="false" id="fsw-home">
 					Alleen thuis
 					<span class="fsw-count" id="fsw-count-home">0</span>
 				</button>
@@ -94,7 +101,7 @@
 		<div id="dl-section">
 			<div class="step-label">
 				<div class="step-num">4</div>
-				<h3 class="step-title">Download je kalender</h3>
+				<h3 class="step-title">Abonneer of download</h3>
 			</div>
 
 			<div class="sel-bar">
@@ -114,10 +121,10 @@
 					<div class="match-table-head-left">Wedstrijden</div>
 					<div class="match-mode-tag" id="mode-tag">Alle</div>
 				</div>
-				<div id="match-list"></div>
+				<div id="match-list" role="list"></div>
 			</div>
 			<p class="played-note" id="played-note" hidden>Rood is gespeeld. Die wedstrijden komen niet in je agenda.</p>
-			<button class="show-more-btn" id="show-more-btn" style="display:none"></button>
+			<button type="button" class="show-more-btn" id="show-more-btn" style="display:none"></button>
 
 			<div class="dl-row">
 				<a class="btn-dl btn-primary" id="btn-google" target="_blank" rel="noopener">Abonneer in Google Agenda</a>
@@ -132,6 +139,7 @@
 				club voor de meest up-to-date informatie.</p>
 		</div>
 
+		</main>
 	</div><!-- /wrap -->
 
 	<script>
@@ -139,9 +147,9 @@
 		// CONFIG — pas deze paden aan naar jouw server/locatie
 		// ─────────────────────────────────────────────────────────
 		const JSON_FILES = {
-			eredivisie: 'eredivisie.json',
-			kkd: 'kkd.json',
-			vrouwen: 'vrouwen.json',
+			eredivisie: '/eredivisie.json',
+			kkd: '/kkd.json',
+			vrouwen: '/vrouwen.json',
 		};
 
 		// ─────────────────────────────────────────────────────────
@@ -160,6 +168,7 @@
 		// UTILS
 		// ─────────────────────────────────────────────────────────
 		const $ = id => document.getElementById(id);
+		const announce = text => { $('status').textContent = text; };
 		const fmt = d => new Date(d).toLocaleDateString('nl-NL', { weekday: 'short', day: 'numeric', month: 'short' });
 		const fmtTime = d => new Date(d).toLocaleTimeString('nl-NL', { hour: '2-digit', minute: '2-digit' });
 
@@ -190,12 +199,15 @@
 				if (!r.ok) throw new Error(`HTTP ${r.status}`);
 				ST.data = await r.json();
 				renderClubs(ST.data.teams);
+				announce(`${ST.data.teams.length} clubs geladen. Kies je club.`);
 			} catch (e) {
-				grid.innerHTML = `<div class="error-card">
-      <strong>Kon ${JSON_FILES[comp]} niet laden.</strong><br>
-      Zorg dat het JSON bestand in dezelfde map staat als dit HTML bestand.<br>
-      <small style="opacity:.6">${e.message}</small>
+				console.error(e);
+				grid.innerHTML = `<div class="error-card" role="alert">
+      <strong>Het speelschema kan nu niet worden geladen.</strong><br>
+      Controleer je internetverbinding en probeer het opnieuw.<br>
+      <button type="button" class="retry-btn" onclick="loadCompetition(ST.comp)">Opnieuw proberen</button>
     </div>`;
+
 			}
 		}
 
@@ -204,17 +216,17 @@
 		// ─────────────────────────────────────────────────────────
 		function renderClubs(teams) {
 			$('clubs-grid').innerHTML = teams.map(t => `
-    <div class="club-card ${ST.club?.id === t.id ? 'selected' : ''}"
-         data-id="${t.id}" onclick="selectClub('${t.id}')">
-      <div class="club-crest">
+    <button type="button" class="club-card ${ST.club?.id === t.id ? 'selected' : ''}"
+         data-id="${t.id}" aria-pressed="${ST.club?.id === t.id}" onclick="selectClub('${t.id}')">
+      <span class="club-crest">
         ${t.crest
-					? `<img src="${t.crest}" alt="logo ${t.name}" title="${t.name}" onerror="this.parentElement.innerHTML='<div class=club-crest-fb>⚽</div>'">`
-					: '<div class="club-crest-fb">⚽</div>'}
-      </div>
-      <div class="club-name">${t.name}</div>
-      ${t.city ? `<div class="club-city">${t.city}</div>` : ''}
-      <div class="club-check">✓</div>
-    </div>`).join('');
+					? `<img src="${t.crest}" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.parentElement.innerHTML='<span class=club-crest-fb>⚽</span>'">`
+					: '<span class="club-crest-fb">⚽</span>'}
+      </span>
+      <span class="club-name">${t.name}</span>
+      ${t.city ? `<span class="club-city">${t.city}</span>` : ''}
+      <span class="club-check" aria-hidden="true">✓</span>
+    </button>`).join('');
 		}
 
 		// ─────────────────────────────────────────────────────────
@@ -230,7 +242,10 @@
 
 			// highlight
 			document.querySelectorAll('.club-card')
-				.forEach(el => el.classList.toggle('selected', el.dataset.id === id));
+				.forEach(el => {
+					el.classList.toggle('selected', el.dataset.id === id);
+					el.setAttribute('aria-pressed', el.dataset.id === id);
+				});
 
 			// gather matches for this club
 			ST.matches = ST.data.fixtures
@@ -252,7 +267,7 @@
 			updateFilterBar();
 			showDownload();
 
-			setTimeout(() => $('filter-bar').scrollIntoView({ behavior: 'smooth', block: 'start' }), 100);
+			setTimeout(() => $('filter-bar').scrollIntoView({ block: 'start' }), 100);
 		}
 
 		function teamName(id) {
@@ -272,8 +287,9 @@
 
 			// sync active state
 			['all', 'home'].forEach(f => {
-				document.querySelector(`[data-filter="${f}"]`)
-					.classList.toggle('active', ST.filter === f);
+				const btn = document.querySelector(`[data-filter="${f}"]`);
+				btn.classList.toggle('active', ST.filter === f);
+				btn.setAttribute('aria-pressed', ST.filter === f);
 			});
 
 			showFilter();
@@ -325,14 +341,14 @@
 			}
 
 			$('match-list').innerHTML = visible.map(m => `
-    <div class="match-row${m.played ? ' is-played' : ''}">
-      <div class="match-date">${fmt(m.date)} <span class="match-time">${!m.timeTbd ? fmtTime(m.date) : m.played ? '' : 'tijd nnb'}</span></div>
+    <div class="match-row${m.played ? ' is-played' : ''}" role="listitem">
+      <div class="match-date">${m.played ? '<span class="sr-only">Gespeeld: </span>' : ''}${fmt(m.date)} <span class="match-time">${!m.timeTbd ? fmtTime(m.date) : m.played ? '' : 'tijd nnb'}</span></div>
       <div class="match-teams">
         <span class="home ${m.isHome ? 'is-home-club' : ''}">${m.home}</span>
         <span class="vs">vs</span>
         <span class="away">${m.away}</span>
       </div>
-      <div class="match-comp">${m.played ? 'Gespeeld' : m.competition}</div>
+      <div class="match-comp"${m.played ? ' aria-hidden="true"' : ''}>${m.played ? 'Gespeeld' : m.competition}</div>
     </div>`).join('');
 
 			const more = matches.length > PREVIEW;
@@ -359,7 +375,7 @@
 			// crest
 			const sc = $('sel-crest');
 			sc.innerHTML = ST.club.crest
-				? `<img src="${ST.club.crest}" alt="${ST.club.name}" onerror="this.outerHTML='<span style=font-size:40px>⚽</span>'" style="max-width:52px;max-height:52px;object-fit:contain">`
+				? `<img src="${ST.club.crest}" alt="" width="52" height="52" onerror="this.outerHTML='<span style=font-size:40px>⚽</span>'" style="max-width:52px;max-height:52px;object-fit:contain">`
 				: '<span style="font-size:40px">⚽</span>';
 
 			const compLabels = { eredivisie: 'Eredivisie · Heren', kkd: 'Keuken Kampioen Divisie', vrouwen: 'Eredivisie Vrouwen' };
@@ -375,6 +391,7 @@
 			const n = filteredMatches().filter(m => !m.played).length;
 			$('sel-count').textContent = n;
 			$('sel-count-lbl').textContent = ST.filter === 'home' ? 'Thuis nog te spelen' : 'Nog te spelen';
+			announce(`${ST.club.name}: ${n} ${ST.filter === 'home' ? 'thuiswedstrijden' : 'wedstrijden'} nog te spelen.`);
 		}
 
 		function hideDownload() {
@@ -384,167 +401,8 @@
 		}
 
 		// ─────────────────────────────────────────────────────────
-		// ICS GENERATOR (RFC5545 compatible)
+		// CALENDAR LINKS
 		// ─────────────────────────────────────────────────────────
-
-		function pz(n) {
-			return String(n).padStart(2, '0');
-		}
-
-		// UTC timestamp (voor DTSTAMP)
-		function toICSUTC(date) {
-			return (
-				date.getUTCFullYear() +
-				pz(date.getUTCMonth() + 1) +
-				pz(date.getUTCDate()) +
-				'T' +
-				pz(date.getUTCHours()) +
-				pz(date.getUTCMinutes()) +
-				pz(date.getUTCSeconds()) +
-				'Z'
-			);
-		}
-
-		// Lokale tijd Europe/Amsterdam
-		function toICSLocal(date) {
-			return (
-				date.getFullYear() +
-				pz(date.getMonth() + 1) +
-				pz(date.getDate()) +
-				'T' +
-				pz(date.getHours()) +
-				pz(date.getMinutes()) +
-				pz(date.getSeconds())
-			);
-		}
-
-		// RFC5545 escaping
-		function escapeICS(text = '') {
-			return String(text)
-				.replace(/\\/g, '\\\\')
-				.replace(/;/g, '\\;')
-				.replace(/,/g, '\\,')
-				.replace(/\r?\n/g, '\\n');
-		}
-
-		// RFC5545 line folding (75 octets)
-		function foldLine(line) {
-			if (!line) return '';
-
-			const maxLength = 73;
-			let result = '';
-
-			while (line.length > maxLength) {
-				result += line.slice(0, maxLength) + '\r\n ';
-				line = line.slice(maxLength);
-			}
-
-			result += line;
-
-			return result;
-		}
-
-		function buildICS(matches, clubName, filterLabel) {
-
-			const calendarName =
-				filterLabel === 'home'
-					? `${clubName} Thuiswedstrijden`
-					: `${clubName} Speelschema`;
-
-			const nowStamp = toICSUTC(new Date());
-
-			const lines = [
-				'BEGIN:VCALENDAR',
-				'VERSION:2.0',
-				'PRODID:-//Voetbalkalender//NL',
-				'CALSCALE:GREGORIAN',
-				'METHOD:PUBLISH',
-
-				`X-WR-CALNAME:${escapeICS(calendarName)}`,
-				'X-WR-TIMEZONE:Europe/Amsterdam',
-
-				// Timezone
-				'BEGIN:VTIMEZONE',
-				'TZID:Europe/Amsterdam',
-				'X-LIC-LOCATION:Europe/Amsterdam',
-
-				'BEGIN:DAYLIGHT',
-				'TZOFFSETFROM:+0100',
-				'TZOFFSETTO:+0200',
-				'TZNAME:CEST',
-				'DTSTART:19700329T020000',
-				'RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU',
-				'END:DAYLIGHT',
-
-				'BEGIN:STANDARD',
-				'TZOFFSETFROM:+0200',
-				'TZOFFSETTO:+0100',
-				'TZNAME:CET',
-				'DTSTART:19701025T030000',
-				'RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU',
-				'END:STANDARD',
-
-				'END:VTIMEZONE'
-			];
-
-			matches.forEach((m, index) => {
-
-				const start = new Date(m.date);
-
-				// standaard wedstrijdduur
-				const end = new Date(start.getTime() + (2 * 60 * 60 * 1000));
-
-				const uid =
-					`${clubName.replace(/[^a-z0-9]/gi, '-')}-${start.getTime()}-${index}@voetbalkalender.nl`;
-
-				const eventLines = [
-					'BEGIN:VEVENT',
-
-					`UID:${uid}`,
-					`DTSTAMP:${nowStamp}`,
-
-					// aftraptijd nog niet bekend: hele-dag-afspraak in plaats van 00:00
-					...(m.timeTbd
-						? [
-							`DTSTART;VALUE=DATE:${toICSLocal(start).slice(0, 8)}`,
-							`DTEND;VALUE=DATE:${toICSLocal(new Date(start.getTime() + 86400000)).slice(0, 8)}`,
-						]
-						: [
-							`DTSTART;TZID=Europe/Amsterdam:${toICSLocal(start)}`,
-							`DTEND;TZID=Europe/Amsterdam:${toICSLocal(end)}`,
-						]),
-
-					`SUMMARY:${escapeICS(`${m.home} - ${m.away}`)}`,
-
-					`DESCRIPTION:${escapeICS(
-						`${m.competition}${m.venue ? ' | ' + m.venue : ''}`
-					)}`,
-
-					`CATEGORIES:${escapeICS(`Voetbal,${m.competition}`)}`,
-
-					'STATUS:CONFIRMED',
-					'TRANSP:OPAQUE',
-				];
-
-				if (m.venue) {
-					eventLines.push(
-						`LOCATION:${escapeICS(m.venue)}`
-					);
-				}
-
-				eventLines.push('END:VEVENT');
-
-				eventLines.forEach(line => {
-					lines.push(foldLine(line));
-				});
-
-			});
-
-			lines.push('END:VCALENDAR');
-
-			return lines.join('\r\n');
-		}
-
 		// Links naar de agenda-feed (/api/calendar). Abonneren = agenda-app haalt
 		// wijzigingen zelf op; downloaden = eenmalige kopie.
 		function updateCalendarLinks() {
@@ -575,17 +433,25 @@
 			const comp = tab.dataset.comp;
 			if (comp === ST.comp) return;
 
-			document.querySelectorAll('.comp-tab').forEach(t => t.classList.remove('active'));
-			tab.classList.add('active');
-			ST.comp = comp;
-
-			loadCompetition(comp);
+			setCompetition(comp);
 		});
+
+		function setCompetition(comp) {
+			document.querySelectorAll('.comp-tab').forEach(t => {
+				t.classList.toggle('active', t.dataset.comp === comp);
+				t.setAttribute('aria-pressed', t.dataset.comp === comp);
+			});
+			ST.comp = comp;
+			return loadCompetition(comp);
+		}
 
 		// ─────────────────────────────────────────────────────────
 		// INIT
 		// ─────────────────────────────────────────────────────────
-		loadCompetition('eredivisie');
+		// Directe link naar een club, bijvoorbeeld /kkd/roda (zie rewrites in vercel.json).
+		const [linkComp, linkClub] = location.pathname.split('/').filter(Boolean);
+		setCompetition(Object.hasOwn(JSON_FILES, linkComp ?? '') ? linkComp : 'eredivisie')
+			.then(() => linkClub && selectClub(linkClub));
 	</script>
 </body>
 

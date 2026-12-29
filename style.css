@@ -11,11 +11,30 @@
     --text:         #e8f5e9;
     --muted:        #86a88a;
     --muted-light:  #a3c2a6;
-    --accent:       #ffeb3b;
+    --red:          #ff8a80;
+    --red-tint:     rgba(255,82,82,.12);
+    --red-line:     rgba(255,82,82,.3);
+    --ease-out:     cubic-bezier(.16,1,.3,1);
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; accent-color: var(--green); }
+  ::selection { background: var(--green); color: var(--dark); }
+
+  :focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+  }
+
+  /* alleen voor schermlezers */
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
 
   body {
     font-family: 'DM Sans', sans-serif;
@@ -57,7 +76,8 @@
 
   h1, h2 {
     font-family: 'Bebas Neue', sans-serif;
-    font-size: clamp(58px, 12vw, 110px);
+    /* onder 415px schaalt de naam mee, zodat VOETBALKALENDER op één regel past */
+    font-size: clamp(40px, max(12vw, min(14vw, 58px)), 110px);
     line-height: .91;
     letter-spacing: 1px;
     color: #fff;
@@ -89,17 +109,6 @@
     line-height: 1.65;
     max-width: 460px;
   }
-  .info-banner{
-  margin:16px 0 24px;
-  padding:12px 16px;
-  border-radius:8px;
-  background:#e1ffeb;
-  border:1px solid #8cff82;
-  color:#000000;
-  font-size:0.95rem;
-  line-height:1.5;
-}
-
   /* ── STEP LABEL ─────────────────────────────── */
   .step-label {
     display: flex;
@@ -145,6 +154,7 @@
   .comp-tab {
     flex: 1;
     min-width: 0;
+    min-height: 44px;
     padding: 13px 10px;
     border-radius: 12px;
     border: none;
@@ -156,6 +166,7 @@
   }
 
   .comp-tab .t-name {
+    display: block;
     font-size: 13px;
     font-weight: 600;
     color: var(--muted-light);
@@ -164,6 +175,7 @@
   }
 
   .comp-tab .t-sub {
+    display: block;
     font-size: 12px;
     color: var(--muted);
     margin-top: 2px;
@@ -222,7 +234,8 @@
     padding: 20px 14px 16px;
     cursor: pointer;
     text-align: center;
-    transition: all .22s cubic-bezier(.34,1.56,.64,1);
+    font-family: inherit;
+    transition: transform .22s var(--ease-out), border-color .22s, box-shadow .22s;
     position: relative;
     overflow: hidden;
   }
@@ -283,6 +296,7 @@
   }
 
   .club-name {
+    display: block;
     font-size: 13px;
     font-weight: 600;
     color: var(--text);
@@ -290,6 +304,7 @@
   }
 
   .club-city {
+    display: block;
     font-size: 12px;
     color: var(--muted);
     margin-top: 3px;
@@ -324,6 +339,7 @@
     border-radius: 14px;
     padding: 12px 18px;
     margin-bottom: 16px;
+    scroll-margin-top: 16px;
     animation: fadeUp .35s ease both;
     flex-wrap: wrap;
   }
@@ -359,6 +375,7 @@
   }
 
   .fsw-btn {
+    min-height: 44px;
     padding: 7px 16px;
     border-radius: 8px;
     border: none;
@@ -446,13 +463,6 @@
     max-height: 100%;
     object-fit: contain;
     filter: drop-shadow(0 2px 6px rgba(0,0,0,.5));
-  }
-
-  .sel-info h2 {
-    font-family: 'Bebas Neue', sans-serif;
-    font-size: 30px;
-    letter-spacing: .5px;
-    color: #fff;
   }
 
   .sel-info p {
@@ -562,19 +572,19 @@
 
   /* gespeelde wedstrijd */
   .match-row.is-played {
-    background: rgba(255,82,82,.12);
+    background: var(--red-tint);
   }
   .match-row.is-played .match-date,
   .match-row.is-played .match-time,
-  .match-row.is-played .match-teams span { color: #ff8a80; }
+  .match-row.is-played .match-teams span { color: var(--red); }
   .match-row.is-played .match-comp {
-    background: rgba(255,82,82,.14);
-    color: #ff8a80;
+    background: var(--red-tint);
+    color: var(--red);
   }
 
   .played-note {
     font-size: 12px;
-    color: #ff8a80;
+    color: var(--red);
     margin-bottom: 10px;
   }
 
@@ -587,6 +597,7 @@
 
   .show-more-btn {
     width: 100%;
+    min-height: 44px;
     padding: 12px;
     background: transparent;
     border: 1px solid var(--border);
@@ -608,8 +619,6 @@
     gap: 10px;
   }
 
-  @media(max-width:520px) { .dl-row { grid-template-columns: 1fr; } }
-
   .btn-dl {
     display: flex;
     align-items: center;
@@ -624,7 +633,7 @@
     font-weight: 600;
     text-align: center;
     text-decoration: none;
-    transition: all .22s cubic-bezier(.34,1.56,.64,1);
+    transition: transform .22s var(--ease-out), background .22s, border-color .22s, color .22s;
   }
 
   .btn-primary {
@@ -649,8 +658,6 @@
     color: var(--green);
     transform: translateY(-2px);
   }
-
-  .btn-icon { font-size: 18px; }
 
   .hint {
     text-align: center;
@@ -687,15 +694,29 @@
   }
 
   .error-card {
-    background: rgba(255,80,80,.06);
-    border: 1px solid rgba(255,80,80,.18);
+    background: var(--red-tint);
+    border: 1px solid var(--red-line);
     border-radius: 14px;
     padding: 18px 22px;
-    color: #ff9090;
+    color: var(--red);
     font-size: 13px;
     line-height: 1.6;
     grid-column: 1 / -1;
   }
+
+  .retry-btn {
+    min-height: 44px;
+    margin-top: 12px;
+    padding: 0 18px;
+    border: 1px solid var(--red-line);
+    border-radius: 10px;
+    background: transparent;
+    color: var(--text);
+    font: 600 14px 'DM Sans', sans-serif;
+    cursor: pointer;
+  }
+
+  .retry-btn:hover { border-color: var(--red); }
 
   /* ── ANIMATIONS ─────────────────────────────── */
   @keyframes fadeDown { from { opacity:0; transform:translateY(-20px); } to { opacity:1; transform:none; } }
@@ -705,6 +726,17 @@
   ::-webkit-scrollbar { width:6px; height:6px; }
   ::-webkit-scrollbar-track { background:var(--dark); }
   ::-webkit-scrollbar-thumb { background:var(--border); border-radius:3px; }
+
+  /* Minder beweging: niets verschuift nog; blokken en de laadindicator vervagen rustig. */
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    @keyframes fadeDown { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes fadeUp   { from { opacity: 0; } to { opacity: 1; } }
+    .spin { animation: pulse 1.6s ease-in-out infinite alternate; }
+    .club-card, .club-card:hover, .club-card.selected,
+    .btn-dl, .btn-dl:hover { transform: none; }
+  }
+  @keyframes pulse { from { opacity: .4; } to { opacity: 1; } }
 
   /* ── RESPONSIVE BREAKPOINTS ─────────────────── */
 
@@ -783,6 +815,12 @@
 
     .hint { font-size: 12px; }
     .disclaimer { font-size: 13px; }
+  }
+
+  /* Filterknoppen passen hier niet meer naast elkaar */
+  @media (max-width: 400px) {
+    .filter-switch { flex-direction: column; }
+    .fsw-btn { flex: none; justify-content: space-between; }
   }
 
   /* Very small (≤ 360px) */
