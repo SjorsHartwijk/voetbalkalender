@@ -111,11 +111,12 @@
 
 			<div class="match-table">
 				<div class="match-table-head">
-					<div class="match-table-head-left">Aankomende wedstrijden</div>
+					<div class="match-table-head-left">Wedstrijden</div>
 					<div class="match-mode-tag" id="mode-tag">Alle</div>
 				</div>
 				<div id="match-list"></div>
 			</div>
+			<p class="played-note" id="played-note" hidden>Rood is gespeeld. Die wedstrijden komen niet in je agenda.</p>
 			<button class="show-more-btn" id="show-more-btn" style="display:none"></button>
 
 			<div class="dl-row">
@@ -161,6 +162,19 @@
 		const $ = id => document.getElementById(id);
 		const fmt = d => new Date(d).toLocaleDateString('nl-NL', { weekday: 'short', day: 'numeric', month: 'short' });
 		const fmtTime = d => new Date(d).toLocaleTimeString('nl-NL', { hour: '2-digit', minute: '2-digit' });
+
+		// Speeldata staan als Nederlandse tijd zonder tijdzone; vergelijk ze daarom als tekst
+		// met de klok in Amsterdam. Zelfde regel als isPlayed in api/calendar.js.
+		const amsterdam = d => new Intl.DateTimeFormat('sv-SE', {
+			timeZone: 'Europe/Amsterdam', hourCycle: 'h23',
+			year: 'numeric', month: '2-digit', day: '2-digit',
+			hour: '2-digit', minute: '2-digit', second: '2-digit',
+		}).format(d).replace(' ', 'T');
+
+		// Gespeeld: twee uur na de aftrap, of de dag erna als de aftraptijd onbekend is.
+		const isPlayed = m => m.timeTbd
+			? m.date.slice(0, 10) < amsterdam(new Date()).slice(0, 10)
+			: m.date <= amsterdam(new Date(Date.now() - 2 * 60 * 60 * 1000));
 
 		// ─────────────────────────────────────────────────────────
 		// LOAD JSON
@@ -231,6 +245,7 @@
 					venue: f.venue || '',
 					timeTbd: !!f.timeTbd,
 					isHome: f.homeTeam === id,
+					played: isPlayed(f),
 				}))
 				.sort((a, b) => new Date(a.date) - new Date(b.date));
 
@@ -249,8 +264,8 @@
 		// FILTER BAR
 		// ─────────────────────────────────────────────────────────
 		function updateFilterBar() {
-			const homeCount = ST.matches.filter(m => m.isHome).length;
-			const allCount = ST.matches.length;
+			const homeCount = ST.matches.filter(m => m.isHome && !m.played).length;
+			const allCount = ST.matches.filter(m => !m.played).length;
 
 			$('fsw-count-all').textContent = allCount;
 			$('fsw-count-home').textContent = homeCount;
@@ -296,7 +311,12 @@
 
 		function renderMatches() {
 			const matches = filteredMatches();
-			const visible = ST.showAll ? matches : matches.slice(0, 7);
+			// Ingeklapt: de laatste twee gespeelde wedstrijden en wat daarna komt.
+			const PREVIEW = 7;
+			const played = matches.filter(m => m.played).length;
+			const from = Math.max(0, Math.min(played - 2, matches.length - PREVIEW));
+			const visible = ST.showAll ? matches : matches.slice(from, from + PREVIEW);
+			$('played-note').hidden = !played;
 
 			if (!matches.length) {
 				$('match-list').innerHTML = `<div class="no-matches">Geen wedstrijden gevonden voor dit filter.</div>`;
@@ -305,17 +325,17 @@
 			}
 
 			$('match-list').innerHTML = visible.map(m => `
-    <div class="match-row">
-      <div class="match-date">${fmt(m.date)} <span class="match-time">${m.timeTbd ? 'tijd nnb' : fmtTime(m.date)}</span></div>
+    <div class="match-row${m.played ? ' is-played' : ''}">
+      <div class="match-date">${fmt(m.date)} <span class="match-time">${!m.timeTbd ? fmtTime(m.date) : m.played ? '' : 'tijd nnb'}</span></div>
       <div class="match-teams">
         <span class="home ${m.isHome ? 'is-home-club' : ''}">${m.home}</span>
         <span class="vs">vs</span>
         <span class="away">${m.away}</span>
       </div>
-      <div class="match-comp">${m.competition}</div>
+      <div class="match-comp">${m.played ? 'Gespeeld' : m.competition}</div>
     </div>`).join('');
 
-			const more = matches.length > 7;
+			const more = matches.length > PREVIEW;
 			const btn = $('show-more-btn');
 			btn.style.display = more && !ST.showAll ? 'block' : 'none';
 			btn.textContent = `Toon alle ${matches.length} wedstrijden ↓`;
@@ -352,9 +372,9 @@
 
 		function updateSelStat() {
 			updateCalendarLinks();
-			const n = filteredMatches().length;
+			const n = filteredMatches().filter(m => !m.played).length;
 			$('sel-count').textContent = n;
-			$('sel-count-lbl').textContent = ST.filter === 'home' ? 'Thuiswedstrijden' : 'Wedstrijden';
+			$('sel-count-lbl').textContent = ST.filter === 'home' ? 'Thuis nog te spelen' : 'Nog te spelen';
 		}
 
 		function hideDownload() {

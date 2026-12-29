@@ -39,6 +39,24 @@ function escapeICS(text = "") {
 }
 
 
+// Speeldata staan als Nederlandse tijd zonder tijdzone; vergelijk ze daarom als tekst
+// met de klok in Amsterdam (de server zelf draait op UTC).
+function amsterdam(date) {
+  return new Intl.DateTimeFormat("sv-SE", {
+    timeZone: "Europe/Amsterdam", hourCycle: "h23",
+    year: "numeric", month: "2-digit", day: "2-digit",
+    hour: "2-digit", minute: "2-digit", second: "2-digit"
+  }).format(date).replace(" ", "T");
+}
+
+// Gespeeld: twee uur na de aftrap, of de dag erna als de aftraptijd onbekend is.
+// Zelfde regel als isPlayed in index.html.
+function isPlayed(m) {
+  return m.timeTbd
+    ? m.date.slice(0, 10) < amsterdam(new Date()).slice(0, 10)
+    : m.date <= amsterdam(new Date(Date.now() - 7200000));
+}
+
 const COMPETITIONS = ["eredivisie", "kkd", "vrouwen"];
 
 function buildICS(matches, calendarName) {
@@ -149,7 +167,9 @@ export default async function handler(req, res) {
         isHome: f.homeTeam === club
       };
     })
-    .filter(m => filter !== "home" || m.isHome);
+    .filter(m => filter !== "home" || m.isHome)
+    // Pas na het nummeren filteren, anders verschuiven de UID's.
+    .filter(m => !isPlayed(m));
 
   const calendarName = filter === "home"
     ? `${team.name} Thuiswedstrijden`
